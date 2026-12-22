@@ -6,12 +6,17 @@
   "scripts": {
     "dev": "astro dev",
     "build": "python3 scripts/write_category_aliases.py && astro build && python3 scripts/decode_static_paths.py",
-    "preview": "astro preview",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "cf-typegen": "wrangler types",
     "copy-media": "python3 scripts/copy_media.py"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",
     "@astrojs/sitemap": "^3.2.1",
     "astro": "^5.7.10"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.2"
   }
 }
