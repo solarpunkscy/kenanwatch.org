@@ -15,4 +15,4 @@ Thank you for standing with Kenan Ayas and for every contribution that made this
 
 Nothing is currently needed.
 
-[Read the current update](/news/press-releases/kenan-was-released-from-prison-the-struggle-continues-freedom-for-cyprus-freedom-for-kurdistan)
+The Observatory's public record stays on this site. Read the [release update](/news/press-releases/kenan-was-released-from-prison-the-struggle-continues-freedom-for-cyprus-freedom-for-kurdistan), or start from the [archive home](/).

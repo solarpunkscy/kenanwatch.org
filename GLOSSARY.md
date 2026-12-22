@@ -28,6 +28,10 @@ _Avoid_: Category Archive URL
 The ordered ancestor chain of **Categories** for a **Post**, shown as links to each **Category Archive**.
 _Avoid_: Breadcrumb (unless we later mean a fuller page path including Home)
 
+**Post Neighbors**:
+The newer and older **Posts** beside a **Post** in the same leaf **Category Archive**, following that archive’s reverse-chronological order.
+_Avoid_: Previous post, next post (as sequential labels)
+
 **Post**:
 A published article in one language, with one canonical hierarchical URL.
 _Avoid_: Article (as the content type name), entry
@@ -48,6 +52,10 @@ _Avoid_: Missing locale, incomplete translation (as the gap name)
 Leftover Markdown, HTML, or CMS text from the WordPress conversion that is not part of the published **Post** or **Page** wording.
 _Avoid_: Migration junk, WP residue
 
+**Home**:
+The language landing page of the archive: `/` in English, `/el` in Greek, and `/de` in German.
+_Avoid_: Index, front page, blog home
+
 **Primary Nav**:
 The language-local header menu matching the live curated tree: Home, Trial and News (with their live submenus), and About. Language switching stays outside this menu.
 _Avoid_: Divi menu, top-menu (as the product name)
@@ -57,5 +65,5 @@ The header, **Site Footer**, and in-article control that moves to the equivalent
 _Avoid_: Locale picker, WPML switcher
 
 **Site Footer**:
-The page footer with About, How you can help, RSS, **Language Switcher** links, and the same curated Trial/News **Category** links as **Primary Nav**, without site contact email.
+The page footer with About, How you can help, RSS, **Language Switcher** links, the curated Trial and News **Category** links from **Primary Nav**, and the Media **Category Archive**, without site contact email.
 _Avoid_: Widget area

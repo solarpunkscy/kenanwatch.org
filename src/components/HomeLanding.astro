@@ -1,0 +1,59 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import PostList from "./PostList.astro";
+import { excerptFromMarkdown, homeDoors, homeSelection } from "../lib/archive";
+import { formatDate, HOME_ALTERNATES, UI, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const ui = UI[lang];
+const posts = await getCollection("posts");
+const { lead, more } = homeSelection(posts, lang);
+const doors = homeDoors(lang);
+const leadExcerpt = lead?.body ? excerptFromMarkdown(lead.body) : "";
+---
+<Base lang={lang} title={ui.home} description={ui.tagline} path={ui.homePath} alternates={HOME_ALTERNATES}>
+  <section class="home-status">
+    <h1>{ui.siteTitle}</h1>
+    <p>{ui.status}</p>
+  </section>
+
+  {lead && (
+    <article class="lead-post">
+      {lead.data.featuredImage ? (
+        <a href={lead.data.path}>
+          <img
+            src={lead.data.featuredImage}
+            alt={lead.data.featuredImageAlt ?? ""}
+            width="800"
+            height="600"
+            fetchpriority="high"
+          />
+        </a>
+      ) : null}
+      <div>
+        <p class="meta">{formatDate(lead.data.date, lang)}</p>
+        <h2><a href={lead.data.path}>{lead.data.title}</a></h2>
+        {leadExcerpt && <p class="excerpt">{leadExcerpt}</p>}
+      </div>
+    </article>
+  )}
+
+  <section class="more-posts">
+    <h2>{ui.latest}</h2>
+    <PostList posts={more} lang={lang} />
+  </section>
+
+  <section class="archive-doors">
+    <h2>{ui.archiveDoors}</h2>
+    <ul>
+      {doors.map((door) => (
+        <li><a href={door.path}>{door.name}</a></li>
+      ))}
+    </ul>
+  </section>
+</Base>

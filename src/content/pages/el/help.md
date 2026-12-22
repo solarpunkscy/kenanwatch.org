@@ -15,4 +15,4 @@ wpId: "232708"
 
 Αυτή τη στιγμή δεν χρειάζεται κάτι.
 
-[Διαβάστε την τρέχουσα ενημέρωση](/el/nea/deltia-tupou/o-kenan-apofylakistike-o-agonas-synechizetai-eleytheria-stin-kypro-eleytheria-sto-koyrdistan)
+Το δημόσιο αρχείο του Παρατηρητηρίου μένει σε αυτόν τον ιστότοπο. Διαβάστε την [ενημέρωση για την αποφυλάκιση](/el/nea/deltia-tupou/o-kenan-apofylakistike-o-agonas-synechizetai-eleytheria-stin-kypro-eleytheria-sto-koyrdistan) ή ξεκινήστε από την [αρχική του αρχείου](/el).

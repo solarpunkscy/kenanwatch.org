@@ -15,4 +15,4 @@ Danke, dass ihr zu Kenan Ayas gestanden habt und für jeden Beitrag, der diese A
 
 Derzeit wird nichts benötigt.
 
-[Aktuelle Mitteilung lesen](/de/nachrichten/presseerklaerungen/kenan-wurde-aus-der-haft-entlassen-der-kampf-geht-weiter-freiheit-fur-zypern-freiheit-fur-kurdistan)
+Das öffentliche Archiv der Beobachtungsstelle bleibt auf dieser Website. Lest die [Mitteilung zur Entlassung](/de/nachrichten/presseerklaerungen/kenan-wurde-aus-der-haft-entlassen-der-kampf-geht-weiter-freiheit-fur-zypern-freiheit-fur-kurdistan) oder beginnt auf der [Archivstartseite](/de).

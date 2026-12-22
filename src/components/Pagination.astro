@@ -1,0 +1,26 @@
+---
+import { categoryPagePath } from "../lib/archive";
+import { UI, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  categoryPath: string;
+  page: number;
+  totalPages: number;
+}
+
+const { lang, categoryPath, page, totalPages } = Astro.props;
+const ui = UI[lang];
+const pageStatus = `${ui.pageLabel} ${page} ${ui.ofLabel} ${totalPages}`;
+---
+{totalPages > 1 && (
+  <nav class="pager" aria-label={ui.pageLabel}>
+    {page > 1 && (
+      <a href={categoryPagePath(categoryPath, page - 1)}>{ui.newerPage}</a>
+    )}
+    <span>{pageStatus}</span>
+    {page < totalPages && (
+      <a href={categoryPagePath(categoryPath, page + 1)}>{ui.olderPage}</a>
+    )}
+  </nav>
+)}

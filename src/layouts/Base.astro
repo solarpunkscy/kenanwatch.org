@@ -25,10 +25,13 @@ const footerColumns = footerCategoryColumns(lang);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f3f1" />
     <title>{title} | {ui.siteTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/wp-content/uploads/2023/09/cropped-Kenan-Logo-Black-Transparent-512p-x-512p.png" />
+    <link rel="preload" href="/fonts/Literata.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/fonts/SourceSans3.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="alternate" type="application/rss+xml" title={ui.siteTitle} href={ui.feedPath} />
     {switcher.map((item) => (
       <link rel="alternate" hreflang={item.lang} href={new URL(item.path === "/" ? "/" : item.path, Astro.site)} />
@@ -36,12 +39,18 @@ const footerColumns = footerCategoryColumns(lang);
     <link rel="alternate" hreflang="x-default" href={new URL("/", Astro.site)} />
   </head>
   <body>
+    <a class="skip" href="#content">{ui.skip}</a>
     <header class="site-header">
       <div class="wrap header-row">
         <a class="brand" href={ui.homePath}>
-          <img src="/wp-content/uploads/2023/09/Kenan-Logo-Black-Transparent.png" alt={ui.logoAlt} />
+          <img
+            src="/wp-content/uploads/2023/09/cropped-Kenan-Logo-Black-Transparent-512p-x-512p.png"
+            alt={ui.logoAlt}
+            width="48"
+            height="48"
+          />
           <span>
-            <strong>{ui.siteTitle}</strong>
+            <strong translate="no">{ui.siteTitle}</strong>
             <span>{ui.tagline}</span>
           </span>
         </a>
@@ -53,13 +62,13 @@ const footerColumns = footerCategoryColumns(lang);
         </nav>
       </div>
     </header>
-    <main class="wrap">
+    <main class="wrap" id="content">
       <slot />
     </main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
         <div class="footer-col">
-          <strong>{ui.siteTitle}</strong>
+          <strong translate="no">{ui.siteTitle}</strong>
           <ul>
             <li><a href={ui.aboutPath}>{ui.about}</a></li>
             <li><a href={ui.helpPath}>{ui.help}</a></li>

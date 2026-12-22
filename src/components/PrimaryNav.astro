@@ -18,7 +18,7 @@ function isCurrent(href: string): boolean {
   return currentPath === href || currentPath.startsWith(`${href}/`);
 }
 ---
-<nav class="primary" aria-label="Primary" data-primary-nav>
+<nav class="primary" aria-label={ui.primaryNav} data-primary-nav>
   <button
     type="button"
     class="nav-toggle"

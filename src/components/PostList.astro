@@ -1,7 +1,9 @@
 ---
-import { formatDate, type Lang } from "../lib/site";
+import { excerptFromMarkdown } from "../lib/archive";
+import { formatDate, UI, type Lang } from "../lib/site";
 
 interface Post {
+  body?: string;
   data: {
     title: string;
     path: string;
@@ -15,24 +17,40 @@ interface Post {
 interface Props {
   posts: Post[];
   lang: Lang;
+  priorityFirst?: boolean;
 }
 
-const { posts, lang } = Astro.props;
+const { posts, lang, priorityFirst = false } = Astro.props;
+const ui = UI[lang];
 ---
+{posts.length === 0 ? (
+  <p class="empty-archive">{ui.emptyArchive}</p>
+) : (
 <div class="post-list">
-  {posts.map((post) => (
-    <article class="post-card">
-      {post.data.featuredImage ? (
-        <a href={post.data.path}>
-          <img src={post.data.featuredImage} alt={post.data.featuredImageAlt ?? ""} />
-        </a>
-      ) : (
-        <div></div>
-      )}
-      <div>
-        <p class="meta">{formatDate(post.data.date, lang)}</p>
-        <h2><a href={post.data.path}>{post.data.title}</a></h2>
-      </div>
-    </article>
-  ))}
+  {posts.map((post, index) => {
+    const excerpt = post.body ? excerptFromMarkdown(post.body) : "";
+    const hasImage = !!post.data.featuredImage;
+    const eager = priorityFirst && index === 0;
+    return (
+      <article class:list={["post-row", { "no-image": !hasImage }]}>
+        {hasImage ? (
+          <a href={post.data.path}>
+            <img
+              src={post.data.featuredImage}
+              alt={post.data.featuredImageAlt ?? ""}
+              width="136"
+              height="98"
+              loading={eager ? "eager" : "lazy"}
+            />
+          </a>
+        ) : null}
+        <div>
+          <p class="meta">{formatDate(post.data.date, lang)}</p>
+          <h2><a href={post.data.path}>{post.data.title}</a></h2>
+          {excerpt && <p class="excerpt">{excerpt}</p>}
+        </div>
+      </article>
+    );
+  })}
 </div>
+)}

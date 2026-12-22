@@ -1,10 +1,21 @@
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../layouts/Base.astro";
+import Pagination from "../components/Pagination.astro";
 import PostList from "../components/PostList.astro";
 import {
+  categoryArchivePaths,
+  categoryPageAlternates,
+  categoryPageCount,
+  categoryPagePath,
+  childCategories,
+  paginatePosts,
+  postNeighbors,
+  postsForCategory,
+  type PostEntry,
+} from "../lib/archive";
+import {
   allCategories,
-  categoryAlternates,
   categoryTrailFor,
   formatDate,
   sortAlternates,
@@ -23,23 +34,23 @@ export async function getStaticPaths() {
     .filter((post) => !reserved.has(stripPath(post.data.path)))
     .map((post) => ({
       params: { path: stripPath(post.data.path) },
-      props: { kind: "post" as const, id: post.id },
+      props: { kind: "post" as const, id: post.id, page: 1 },
     }));
 
   const pagePaths = pages.map((page) => ({
     params: { path: stripPath(page.data.path) },
-    props: { kind: "page" as const, id: page.id },
+    props: { kind: "page" as const, id: page.id, page: 1 },
   }));
 
-  const categoryPaths = allCategories.map((category) => ({
-    params: { path: stripPath(category.path) },
-    props: { kind: "category" as const, id: String(category.id) },
+  const categoryPaths = categoryArchivePaths(posts).map((entry) => ({
+    params: { path: stripPath(entry.path) },
+    props: { kind: "category" as const, id: entry.id, page: entry.page },
   }));
 
   return [...postPaths, ...pagePaths, ...categoryPaths];
 }
 
-const { kind, id } = Astro.props;
+const { kind, id, page = 1 } = Astro.props;
 const posts = await getCollection("posts");
 const pages = await getCollection("pages");
 
@@ -60,8 +71,13 @@ let alternates: Alternate[] = [];
 let content: any = null;
 let categoryPosts: typeof posts = [];
 let categoryName = "";
+let categoryPath = "/";
+let totalPages = 1;
+let children: { name: string; path: string }[] = [];
 let date = "";
 let categoryTrail: { name: string; path: string }[] = [];
+let newerPost: PostEntry | undefined;
+let olderPost: PostEntry | undefined;
 
 if (kind === "post") {
   const post = posts.find((entry) => entry.id === id)!;
@@ -72,56 +88,53 @@ if (kind === "post") {
   categoryTrail = categoryTrailFor(lang, post.data.categories);
   alternates = translationsFor(post.data.translationKey, lang, path);
   content = await render(post);
+  ({ newer: newerPost, older: olderPost } = postNeighbors(posts, post));
 } else if (kind === "page") {
-  const page = pages.find((entry) => entry.id === id)!;
-  lang = page.data.lang;
-  title = page.data.title;
-  path = page.data.path;
+  const pageEntry = pages.find((entry) => entry.id === id)!;
+  lang = pageEntry.data.lang;
+  title = pageEntry.data.title;
+  path = pageEntry.data.path;
   const pageMatches = pages
-    .filter((entry) => entry.data.translationKey === page.data.translationKey)
+    .filter((entry) => entry.data.translationKey === pageEntry.data.translationKey)
     .map((entry) => ({ lang: entry.data.lang, path: entry.data.path }));
   alternates = sortAlternates(pageMatches);
-  content = await render(page);
+  content = await render(pageEntry);
 } else {
   const category = allCategories.find((entry) => String(entry.id) === id)!;
   lang = category.lang;
   title = category.name;
-  path = category.path;
   categoryName = category.name;
-  categoryPosts = posts
-    .filter((post) => post.data.lang === lang && category.slugs.every((slug) => post.data.categories.includes(slug)))
-    .sort((a, b) => b.data.date.localeCompare(a.data.date));
-  alternates = categoryAlternates(category);
+  categoryPath = category.path;
+  path = categoryPagePath(category.path, page);
+  const allInCategory = postsForCategory(posts, category);
+  totalPages = categoryPageCount(allInCategory.length);
+  categoryPosts = paginatePosts(allInCategory, page);
+  children = childCategories(category, posts).map((child) => ({ name: child.name, path: child.path }));
+  alternates = categoryPageAlternates(category, page, posts);
 }
 
 const ui = UI[lang];
 const Content = content?.Content;
+const archiveTitle = page > 1 ? `${categoryName} · ${ui.pageLabel} ${page}` : title;
 ---
-<Base lang={lang} title={title} path={path} alternates={alternates}>
+<Base lang={lang} title={kind === "category" ? archiveTitle : title} path={path} alternates={alternates}>
   {kind === "category" ? (
     <section class="archive">
-      <p class="meta">{ui.category}</p>
       <h1>{categoryName}</h1>
-      <PostList posts={categoryPosts} lang={lang} />
-    </section>
-  ) : (
-    <article class="post">
-      {kind === "post" && (
-        <p class="meta">
-          {formatDate(date, lang)} · {ui.published}
-          {categoryTrail.length > 0 && (
-            <span class="category-trail">
-              {" · "}
-              {categoryTrail.map((item, index) => (
-                <span>
-                  {index > 0 && <span aria-hidden="true"> → </span>}
-                  <a href={item.path}>{item.name}</a>
-                </span>
-              ))}
-            </span>
-          )}
-        </p>
+      {children.length > 0 && (
+        <nav class="child-nav" aria-label={ui.childCategories}>
+          <ul>
+            {children.map((child) => (
+              <li><a href={child.path}>{child.name}</a></li>
+            ))}
+          </ul>
+        </nav>
       )}
+      <PostList posts={categoryPosts} lang={lang} priorityFirst />
+      <Pagination lang={lang} categoryPath={categoryPath} page={page} totalPages={totalPages} />
+    </section>
+  ) : kind === "page" ? (
+    <article class="page">
       <h1>{title}</h1>
       {alternates.length > 1 && (
         <nav class="switcher" aria-label={ui.language}>
@@ -133,6 +146,50 @@ const Content = content?.Content;
       <div class="content">
         {Content && <Content />}
       </div>
+    </article>
+  ) : (
+    <article class="post">
+      <p class="meta">
+        {formatDate(date, lang)}
+        {categoryTrail.length > 0 && (
+          <span class="category-trail">
+            {" · "}
+            {categoryTrail.map((item, index) => (
+              <span>
+                {index > 0 && <span aria-hidden="true"> · </span>}
+                <a href={item.path}>{item.name}</a>
+              </span>
+            ))}
+          </span>
+        )}
+      </p>
+      <h1>{title}</h1>
+      {alternates.length > 1 && (
+        <nav class="switcher" aria-label={ui.language}>
+          {alternates.map((item) => (
+            <a href={item.path}>{item.lang.toUpperCase()}</a>
+          ))}
+        </nav>
+      )}
+      <div class="content">
+        {Content && <Content />}
+      </div>
+      {(newerPost || olderPost) && (
+        <nav class="post-nav" aria-label={ui.postNeighbors}>
+          {newerPost && (
+            <a class="newer" href={newerPost.data.path}>
+              <span>{ui.newerPost}</span>
+              {newerPost.data.title}
+            </a>
+          )}
+          {olderPost && (
+            <a class="older" href={olderPost.data.path}>
+              <span>{ui.olderPost}</span>
+              {olderPost.data.title}
+            </a>
+          )}
+        </nav>
+      )}
     </article>
   )}
 </Base>

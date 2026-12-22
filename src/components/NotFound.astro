@@ -12,7 +12,7 @@ const { lang, path, redirectPrefixedMisses = false } = Astro.props;
 const ui = UI[lang];
 ---
 <Base lang={lang} title={ui.notFoundTitle} path={path} alternates={NOT_FOUND_ALTERNATES}>
-  <article class="post">
+  <article class="not-found">
     <h1>{ui.notFoundTitle}</h1>
     <p>{ui.notFoundBody}</p>
     <p><a href={ui.homePath}>{ui.home}</a></p>

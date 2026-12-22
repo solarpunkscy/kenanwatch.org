@@ -1,4 +1,4 @@
-import type { Lang } from "./site";
+import { allCategories, type Lang } from "./site";
 
 export type NavLink = {
   label: string;
@@ -115,7 +115,13 @@ export const PRIMARY_NAV: Record<Lang, NavLink[]> = {
   ],
 };
 
-/** Footer category columns: Trial tree + News tree (including Events placement from Primary Nav). */
+/** Footer category columns: Trial, News, and Media. */
 export function footerCategoryColumns(lang: Lang): NavLink[] {
-  return PRIMARY_NAV[lang].filter((item) => item.children?.length);
+  const trialNews = PRIMARY_NAV[lang].filter((item) => item.children?.length);
+  const media = allCategories.find((category) => category.lang === lang && category.trid === 330);
+  if (!media) return trialNews;
+  const children = allCategories
+    .filter((category) => category.lang === lang && category.parent === media.id)
+    .map((category) => ({ label: category.name, href: category.path }));
+  return [...trialNews, { label: media.name, href: media.path, children }];
 }
