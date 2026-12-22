@@ -621,7 +621,9 @@ main { padding: 2.1rem 0 3.2rem; }
     padding: 0;
     border: 0;
     flex-direction: column;
+    flex-wrap: nowrap;
     align-items: stretch;
+    justify-content: flex-start;
     gap: 0;
   }
 
