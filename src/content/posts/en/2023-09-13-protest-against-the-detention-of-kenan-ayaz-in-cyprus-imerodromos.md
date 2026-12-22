@@ -9,10 +9,12 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg"
+featuredImageAlt: "A masked protester with a raised fist holds a flyer showing Kenan Ayaz and the words Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "299"
 ---
-![ ](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
+
+![A masked protester with a raised fist holds a flyer showing Kenan Ayaz and the words Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
 
 Last Thursday, May 4, a protest was held in Nicosia against the extradition of Kenan Ayas to Germany. On the same day, the Kurdish fighter detained in Cyprus started an indefinite hunger strike.
 

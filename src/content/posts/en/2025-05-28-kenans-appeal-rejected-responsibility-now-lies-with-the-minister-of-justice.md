@@ -8,10 +8,12 @@ date: "2025-05-28 13:48:50"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg"
+featuredImageAlt: "Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235935"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
+
+![Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
 
 The German Federal Court has issued its decision on the appeal of Kurdish activist Kenan Ayas. Kenan, who was sentenced to four years and three months in prison by the Higher Regional Court of Hamburg on September 2, 2024, appealed because the only charge against him, namely participation in a terrorist organization, was not substantiated in any of the hearings.
 
@@ -21,6 +23,6 @@ Kenan Ayas continues to serve his sentence in a Hamburg prison, and responsibili
 
 At the same time, his defense counsel in Germany, Antonia von der Behrens, will apply to the German Ministry of Justice for the issuance of a certificate justifying the implementation of the above condition. Now diplomacy must “speak” so that the Kurdish activist Kenan Ayas, who was recognized as a political refugee in the Republic of Cyprus and who has never stopped repeating the need for the liberation of Cyprus and Kurdistan, does not have to spend any more days in such appalling conditions of detention.
 
-Observatory on the trial of Kenan Ayas
+### Observatory on the trial of Kenan Ayas
 
 May 28, 2025

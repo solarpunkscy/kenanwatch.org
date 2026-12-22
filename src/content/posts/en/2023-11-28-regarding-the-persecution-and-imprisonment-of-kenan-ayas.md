@@ -9,10 +9,12 @@ categories:
   - "news"
   - "six-articles-for-kenan"
 featuredImage: "/wp-content/uploads/2023/05/2-scaled.jpg"
+featuredImageAlt: "Protesters carry a large Greek banner for Kenan's freedom along a sunny street lined with shops"
 author: "Kenan Observatory"
 wpId: "233998"
 ---
-![ ](/wp-content/uploads/2023/05/2-scaled.jpg)
+
+![Protesters carry a large Greek banner for Kenan's freedom along a sunny street lined with shops](/wp-content/uploads/2023/05/2-scaled.jpg)
 
 Kenan Ayas was extradited by the cypriot to the german state, where he is now being charged for being involved with a terrorist organisation. Kenan was not late in realising the brutal reality of injustice and dominance, since from his teenage years he was displaced by the fascist Turkish state, while he saw members of his family and his comrades be martyred. He himself was imprisoned in Turkey, where for 20 years, as a political prisoner, he was put through brutal torture for his ideas and political beliefs. This being the main reason why Kenan requested and received political asylum in cyprus where he has been living since 2010- while continuing his political and ideological work in Europe.
 

@@ -9,10 +9,12 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2024/06/gangma.jpg"
+featuredImageAlt: "Eine ältere Frau im Rollstuhl mit Sonnenbrille und grün-gelb-rotem Schal hält ein Schild Freiheit für Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235388"
 ---
-![ ](/wp-content/uploads/2024/06/gangma.jpg)
+
+![Eine ältere Frau im Rollstuhl mit Sonnenbrille und grün-gelb-rotem Schal hält ein Schild Freiheit für Kenan Ayaz](/wp-content/uploads/2024/06/gangma.jpg)
 
 Im Prozess gegen den kurdischen Aktivisten Kenan Ayaz in Hamburg fordert die Bundesanwaltschaft viereinhalb Jahre Freiheitsstrafe. Beobachter:innen fühlen sich wie in der Türkei
 
@@ -40,11 +42,11 @@ Bei der Strafzumessung gebe es strafmildernde Gründe, Ayaz habe der kurdischen 
 
 Straferschwerend käme aber hinzu, dass Ayaz trotz der Hafterfahrung „sehenden Auges weitergemacht“ habe. Ebenso habe er kein Geständnis abgelegt. Absitzen werde er seine Haft in Zypern, wenn der Prozess abgeschlossen sei. Letztendlich forderte Simons vier Jahre und sechs Monate Haft für Kenan Ayaz.
 
-Prozessbeobachterin: „Ich fühle mich wie in der Türkei“
+### Prozessbeobachterin: „Ich fühle mich wie in der Türkei“
 
 Prozessbeobachter:innen und Mitglieder der Komitees „FreeKenan“ zeigten sich bestürzt über die Höhe des geforderten Strafmaßes. Die gesamte Begründung und das Verfahren unterschieden sich in keiner Weise von der Türkei. „Ich fühle mich wie vor einem Gericht in der Türkei“, erklärte eine Beobachterin mit eigenen Verfolgungserfahrungen. Auch wenn es natürlich einen großen Unterschied mache, ob fünf oder 5000 Menschen im Jahr verurteilt würden, wecke der Umgang mit Kenan Ayaz böse Erinnerungen an ihre Erlebnisse in der Türkei.
 
-Plädoyer der Verteidigung am 2. Juli
+### Plädoyer der Verteidigung am 2. Juli
 
 Am 2. Juli wird die Verteidigung von Kenan Ayaz ihr Plädoyer halten. Vermutlich wird am 9. Juli die Verteidigungsrede von Kenan Ayaz beginnen.
 
@@ -58,7 +60,7 @@ Holstenglacis 3
 
 20355 Hamburg
 
-Spendenkonto:
+### Spendenkonto:
 
 Rote Hilfe e.V. OG Hamburg
 

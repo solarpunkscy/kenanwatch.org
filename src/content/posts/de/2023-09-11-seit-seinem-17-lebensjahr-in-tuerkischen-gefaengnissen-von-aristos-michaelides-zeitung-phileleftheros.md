@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/09/17869.jpg"
+featuredImageAlt: "Eine Menge vor einem modernen Gerichtsgebäude hält Fahnen, darunter eine gelbe Fahne mit dem Porträt von Abdullah Öcalan"
 author: "Kenan Observatory"
 wpId: "fill-de-251"
 ---
-![ ](/wp-content/uploads/2023/09/17869.jpg)
+
+![Eine Menge vor einem modernen Gerichtsgebäude hält Fahnen, darunter eine gelbe Fahne mit dem Porträt von Abdullah Öcalan](/wp-content/uploads/2023/09/17869.jpg)
 
 Er wurde erstmals 1991 im Alter von 17 Jahren wegen der Teilnahme an einer Demonstration festgenommen. Es war eine Zeit, in der die PKK in den Bergen und in den Städten aktiv war, eine Zeit, in der die kurdische Bewegung geeint und unerbittlich war. Öcalan war es gelungen, kurdische Männer und Frauen zu vereinen und eine starke Bewegung zu schaffen – ob bewaffnet oder nicht –, die sich sowohl für die kurdische Unabhängigkeit als auch für soziale Emanzipation einsetzte. Es war eine Zeit, in der die Kurdische Arbeiterpartei noch nicht auf der Liste der terroristischen Organisationen stand. Die Europäische Union nahm sie erst 2004 – törichterweise – in ihre eigene Liste auf, fünf Jahre nach der Festnahme von Abdullah Öcalan.
 

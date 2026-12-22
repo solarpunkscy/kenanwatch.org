@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg"
+featuredImageAlt: "A long street march with yellow portrait flags, Kurdish flags, and banners calling for freedom for Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "210"
 ---
-![ ](/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg)
+
+![A long street march with yellow portrait flags, Kurdish flags, and banners calling for freedom for Kenan Ayaz](/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg)
 
 THE EXTRADITION OF KENAN AYAS IS THE PARTICIPATION OF THE CYPRIOT STATE IN THE GENOCIDE OF THE KURDISH PEOPLE AND THE SILENCING OF THE ANTI-SYSTEMIC MOVEMENTS
 

@@ -8,14 +8,16 @@ date: "2024-01-06 19:45:56"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_003.jpeg"
+featuredImageAlt: "A hand holds a stack of red leaflets titled Für die Freilassung von Kenan Ayaz in front of a solidarity banner"
 author: "Kenan Observatory"
 wpId: "234671"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_003.jpeg)
+
+![A hand holds a stack of red leaflets titled Für die Freilassung von Kenan Ayaz in front of a solidarity banner](/wp-content/uploads/2023/12/signal-2023-12-19-234011_003.jpeg)
 
 On Thursday 4 January, representatives of the Observatory for the Kurdish fighter Kenan Ayas had a meeting with the German Ambassador to Cyprus. The following statement is issued regarding the meeting:
 
-STATEMENT BY THE KENAN AYAZ WATCH
+### STATEMENT BY THE KENAN AYAZ WATCH
 
 AKEL's press spokesman and MP, George Koukumas and the President of the Ecologists' Movement - Citizens' Co-operation, George Perdikis had a meeting with the German Ambassador to Cyprus, Anke Slim, yesterday, Thursday 4 January 2024, on the ongoing trial of Kurdish militant Kenan Ayaz in Hamburg, Germany.
 

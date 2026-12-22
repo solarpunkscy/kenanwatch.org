@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/11/signal-2023-11-03-08-40-20-036-4.jpg"
+featuredImageAlt: "Nachts vor einem beleuchteten Gebäude halten Menschen Transparente mit Bring Kenan back und Kenan Ayaz Enas Apo Mas"
 author: "Kenan Observatory"
 wpId: "fill-de-233788"
 ---
-![ ](/wp-content/uploads/2023/11/signal-2023-11-03-08-40-20-036-4.jpg)
+
+![Nachts vor einem beleuchteten Gebäude halten Menschen Transparente mit Bring Kenan back und Kenan Ayaz Enas Apo Mas](/wp-content/uploads/2023/11/signal-2023-11-03-08-40-20-036-4.jpg)
 
 Heute Abend fand in Nikosia eine spontane Kundgebung aus Solidarität mit dem kurdischen Kämpfer Kenan Ayas statt. Anlässlich des morgigen (3.11.) Beginns des Gerichtsverfahrens vor dem Landgericht Hamburg versammelten sich Kurden und Zyprioten vor der deutschen Botschaft in der Nähe des Präsidentenpalasts.
 Durch das Aufhängen symbolischer Transparente und Slogans wie „Kenan Ayas ist einer von uns“ und „Freiheit für Kenan“ vermittelten sie die Botschaft, dass Zypern das Verfahren verfolgt und dass der Fall des kurdischen politischen Flüchtlings mit seiner Auslieferung im vergangenen Juni noch nicht abgeschlossen ist.

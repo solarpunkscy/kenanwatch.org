@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "157"
 ---
+
 The absolute truth is that the persecution of Kenan Ayas is political. Nothing else. Politics. What was presented against him by Germany, which issued the warrant, and Turkey, which is the first persecutor, are the pretexts and expedients that give legitimacy.
 
 The tragedy is that the Cypriot State, from the government and parliament to the judiciary and the citizens, know this absolute truth. But, they closed their eyes to pretend to be the serious state, the legitimate, the European state. But this is hypocrisy. The worst kind of theatrics. Which will now be paid for by a suffering man, who believed that he had found in Cyprus a refuge to continue his life (and his political struggle for the rights of his people) without the fear of being in the dungeons again.

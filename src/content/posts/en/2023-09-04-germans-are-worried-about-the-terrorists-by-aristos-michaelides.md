@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "238"
 ---
+
 *Aristos Michaelides*
 
 The head of Germany's intelligence and internal security service, Thomas Haldenweg, said the other day that the jihadist arm of the Islamic State jihadist group in Afghanistan has been of increasing concern to the agency recently. "The strengthening of this organization is escalating the threat to Germany," he said. The Islamic State - Khorasan Province, although at war with the Taliban in Afghanistan, is at the same time keeping its eyes "on the direction of Europe" and is seeking to launch attacks against "infidels in the West".

@@ -9,13 +9,14 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg"
+featuredImageAlt: "Protesters on stone steps hold a Cyprus flag and a German banner reading against the criminalization of the Kurdish movement, freedom for Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "233730"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
 
-G.Koukumas: Ayas accused for his political activity - Christodoulides' government is exposed
+![Protesters on stone steps hold a Cyprus flag and a German banner reading against the criminalization of the Kurdish movement, freedom for Kenan Ayaz](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
 
+**G.Koukumas: Ayas accused for his political activity - Christodoulides' government is exposed**
 
 Kurdish activist Kenan Ayaz is on trial today on terrorism charges at the Supreme Regional Court in Hamburg, Germany.
 The trial at the German Court is being attended by AKEL MP and Vice-Chairman of the Parliamentary Human Rights Committee, George Koukumas.

@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-205"
 ---
+
 Mit Unklarheiten, juristischen Spitzfindigkeiten und kommunikativen Tricks versucht die zyprische Regierung, den Blick auf die Sachlage zu verschleiern und die Einwände sowie Reaktionen der zyprischen Gesellschaft im Zusammenhang mit der Entscheidung der zyprischen Justiz, den kurdischen politischen Flüchtling und Freiheitskämpfer Kenan Ayas an Deutschland auszuliefern, zu untergraben.
 
 Am Dienstag, dem 16. Mai, lehnte der Oberste Gerichtshof inmitten eines beispiellosen Schweigens der Regierung einstimmig die Berufung des Kurden ab und wies laut Medienberichten auf die Richtigkeit der Entscheidung des erstinstanzlichen Gerichts hin, wobei er die deutschen Unterlagen über dessen Mitgliedschaft in der Arbeiterpartei Kurdistans (PKK) akzeptierte und somit die Auffassung, dass es sich um eine terroristische Organisation handelt. Dies geschah ungeachtet des Nichtgeständnisses des Angeklagten hinsichtlich der Vorwürfe und des Mangels an Beweisen für strafbare Handlungen. Nun wird die Verteidigung von Ayas eine neue Beschwerde beim EGMR einlegen und hat einen Antrag auf Verlängerung des Auslieferungsverfahrens gestellt, das innerhalb von zehn Tagen ab dem Datum des Urteils festgelegt wurde, wobei er im Zentralgefängnis inhaftiert ist.

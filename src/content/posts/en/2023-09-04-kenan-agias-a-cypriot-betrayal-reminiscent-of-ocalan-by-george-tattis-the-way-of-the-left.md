@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "205"
 ---
+
 With ambiguities, legalisms and communication gimmicks, the Cypriot government seeks to obscure the landscape and to bend the objections and reactions of the Cypriot society, in relation to the decision of the Cypriot judiciary to extradite the Kurdish political refugee and freedom fighter Kenan Ayas to Germany.
 
 On Tuesday 16/5, amidst an unprecedented government silence, the Supreme Court unanimously rejected the Kurd's appeal and, according to media reports, pointed out the correctness of the decision of the first instance court, accepting the German documents on his membership of the Kurdistan Workers' Party (PKK) and therefore, the position that it is a terrorist organisation. This is despite the defendant's non-admission to the charges and the lack of evidence of criminal acts. Now, the support of Ayas will file a new appeal to the ECHR, and has filed a request for an extension to the extradition procedure, which was set within ten days from the date of the judgment, with him being detained in the Central Prison.

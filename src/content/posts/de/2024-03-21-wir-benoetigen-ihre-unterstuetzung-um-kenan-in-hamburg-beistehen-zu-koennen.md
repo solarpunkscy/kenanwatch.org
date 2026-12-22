@@ -9,10 +9,12 @@ categories:
   - "medien"
   - "kampagnen"
 featuredImage: "/wp-content/uploads/2024/03/h-kenan.jpg"
+featuredImageAlt: "Grüne Kenan-Ayaz-Watch-Grafik mit Friedenszeichen-Silhouette, Fernglas-Logo und dem Text Cyprus 2023"
 author: "Kenan Observatory"
 wpId: "fill-de-234936"
 ---
-![ ](/wp-content/uploads/2024/03/h-kenan.jpg)
+
+![Grüne Kenan-Ayaz-Watch-Grafik mit Friedenszeichen-Silhouette, Fernglas-Logo und dem Text Cyprus 2023](/wp-content/uploads/2024/03/h-kenan.jpg)
 
 [**FireFund**](https://www.firefund.net/kenan)
 
@@ -20,9 +22,9 @@ Die „Beobachtungsstelle zum Prozess gegen Kenan Ayas“ übernimmt die Aufgabe
 
 Im Sommer 2023 haben die Staaten Deutschland, Türkei und Zypern zusammengearbeitet und damit ein weiteres Verbrechen gegen die Freiheit der Völker begangen. Der türkische Staat erteilte Deutschland den Auftrag, den kurdischen Politiker Kenan Ayas, Mitglied der Kurdischen Freiheitsbewegung, festzunehmen. Kenan ist rechtmäßig in Zypern ansässig, und die Republik Zypern hat dem Antrag Deutschlands stattgegeben und Kenan zur Verhandlung und Inhaftierung nach Deutschland überstellt.
 
-[KenanWatch](https://kenanwatch.org/) ist eine Initiative, die im Rahmen des Widerstands der zyprischen Gesellschaft gegen die Entscheidung und die Zusammenarbeit der drei Staaten ins Leben gerufen wurde. [KenanWatch](https://kenanwatch.org/) setzt sich aus Zyprioten und Kurden, Politikern, Aktivisten und Rechtsanwälten zusammen und hat sich zum Ziel gesetzt, die Öffentlichkeit in Zypern, Griechenland und der Türkei über den Fall Kenan zu informieren, um die Undurchsichtigkeit zu verhindern, die die Behörden in diesem Verfahren durchsetzen wollen. Die Ziele von [KenanWatch](https://kenanwatch.org/) sind der sofortige Freispruch von Kenan Ayaz und seine Rückkehr nach Zypern, was die deutschen Behörden zugesichert haben, unabhängig davon, ob Kenan verurteilt oder freigesprochen wird.
+[KenanWatch](/de) ist eine Initiative, die im Rahmen des Widerstands der zyprischen Gesellschaft gegen die Entscheidung und die Zusammenarbeit der drei Staaten ins Leben gerufen wurde. [KenanWatch](/de) setzt sich aus Zyprioten und Kurden, Politikern, Aktivisten und Rechtsanwälten zusammen und hat sich zum Ziel gesetzt, die Öffentlichkeit in Zypern, Griechenland und der Türkei über den Fall Kenan zu informieren, um die Undurchsichtigkeit zu verhindern, die die Behörden in diesem Verfahren durchsetzen wollen. Die Ziele von [KenanWatch](/de) sind der sofortige Freispruch von Kenan Ayaz und seine Rückkehr nach Zypern, was die deutschen Behörden zugesichert haben, unabhängig davon, ob Kenan verurteilt oder freigesprochen wird.
 
-[KenanWatch](https://kenanwatch.org/) beschränkt sich jedoch nicht nur auf die Informationsvermittlung und die Arbeit im Internet. Seine Anwälte reisen regelmäßig nach Hamburg, wo Kenan vor Gericht steht, zusammen mit Mitgliedern von [KenanWatch](https://kenanwatch.org/) und weiteren gesellschaftlichen Unterstützern. Damit wollen sie Kenan Kraft geben, den internationalistischen Charakter des Kampfes und die internationalen Aspekte des Falles zu wahren sowie den deutschen Behörden zu verdeutlichen, dass die zyprische Gesellschaft Kenans Freilassung und seine Rückkehr wünscht. Das Hamburger Gericht hat versucht, uns finanziell zu zermürben, indem es Verhandlungstermine absagte, verschob oder zusätzliche Termine ansetzte.
+[KenanWatch](/de) beschränkt sich jedoch nicht nur auf die Informationsvermittlung und die Arbeit im Internet. Seine Anwälte reisen regelmäßig nach Hamburg, wo Kenan vor Gericht steht, zusammen mit Mitgliedern von [KenanWatch](/de) und weiteren gesellschaftlichen Unterstützern. Damit wollen sie Kenan Kraft geben, den internationalistischen Charakter des Kampfes und die internationalen Aspekte des Falles zu wahren sowie den deutschen Behörden zu verdeutlichen, dass die zyprische Gesellschaft Kenans Freilassung und seine Rückkehr wünscht. Das Hamburger Gericht hat versucht, uns finanziell zu zermürben, indem es Verhandlungstermine absagte, verschob oder zusätzliche Termine ansetzte.
 
 Mit unserem eigenen Geld, durch Solidaritätskonzerte sowie mit der Unterstützung der kurdischen Solidaritätsbewegung haben wir bisher einen großen Teil der kostspieligen Reisen von Zypern nach Hamburg gedeckt. Dies reicht jedoch nicht aus, und vor uns liegen noch weitere, sehr wichtige Gerichtsverfahren, vielleicht sogar die letzten.
 

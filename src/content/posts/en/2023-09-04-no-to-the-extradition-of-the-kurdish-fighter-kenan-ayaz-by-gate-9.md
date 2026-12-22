@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "215"
 ---
+
 Kurdish fighter Kenan Ayaz was arrested Thursday at Larnaca airport as he was about to travel to Austria and then Sweden to be reunited with his family.
 
 Kenan is a recognised political refugee in Cyprus and has been here for at least 13 years. His arrest at Larnaca airport was made by Cypriot police on the basis of a warrant issued by the German state, which accused him of involvement in a terrorist organisation.

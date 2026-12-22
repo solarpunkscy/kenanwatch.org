@@ -7,6 +7,7 @@ interface Post {
     path: string;
     date: string;
     featuredImage?: string | null;
+    featuredImageAlt?: string;
     lang: Lang;
   };
 }
@@ -23,7 +24,7 @@ const { posts, lang } = Astro.props;
     <article class="post-card">
       {post.data.featuredImage ? (
         <a href={post.data.path}>
-          <img src={post.data.featuredImage} alt="" />
+          <img src={post.data.featuredImage} alt={post.data.featuredImageAlt ?? ""} />
         </a>
       ) : (
         <div></div>

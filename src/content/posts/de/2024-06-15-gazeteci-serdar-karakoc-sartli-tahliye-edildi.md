@@ -8,10 +8,12 @@ date: "2024-06-15 19:47:01"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2024/06/serdar.jpg"
+featuredImageAlt: "Gelbe Grafik mit Porträt des Journalisten Serdar Karakoç und türkischem Text, der Freiheit für ihn fordert"
 author: "Kenan Observatory"
 wpId: "235379"
 ---
-![ ](/wp-content/uploads/2024/06/serdar.jpg)
+
+![Gelbe Grafik mit Porträt des Journalisten Serdar Karakoç und türkischem Text, der Freiheit für ihn fordert](/wp-content/uploads/2024/06/serdar.jpg)
 
 ## Almanya’nın iade talebiyle Hollanda’da gözaltına alınan gazeteci Serdar Karakoç bugün çıkarıldığı mahkeme tarafından şartlı tahliye edildi.
 

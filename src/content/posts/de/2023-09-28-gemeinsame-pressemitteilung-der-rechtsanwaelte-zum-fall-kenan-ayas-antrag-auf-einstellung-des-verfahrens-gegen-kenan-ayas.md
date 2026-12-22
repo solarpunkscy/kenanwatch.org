@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg"
+featuredImageAlt: "Nahaufnahme eines Flugblatts mit dem Porträt von Kenan Ayaz und den Zeilen Don't extradite Kenan Ayaz und Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-233188"
 ---
-![ ](/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg)
+
+![Nahaufnahme eines Flugblatts mit dem Porträt von Kenan Ayaz und den Zeilen Don't extradite Kenan Ayaz und Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg)
 
 Am 25. September reichte die Verteidigung von Kenan Ayas beim Landgericht Hamburg einen Antrag auf Einstellung des Verfahrens und Freilassung von Kenan Ayas aus der Untersuchungshaft ein.
 
@@ -24,13 +26,9 @@ Sollte das Gericht die Anklagepunkte nicht abweisen, hat die Verteidigung zudem 
 
 Sie argumentiert, dass die Haft für ihn besonders belastend gewesen sei und dass nach mehr als sechs Monaten Haft der Grundsatz der Verhältnismäßigkeit seine Freilassung rechtfertige. In dem Antrag gab die Verteidigung dem Gericht einen kurzen Überblick über die schwere Verfolgung, die Kenan Ayas in der Türkei erlitten hat. Sie wiesen darauf hin, dass die erneute Inhaftierung für ihn als Überlebenden von Folter, der in der Türkei bereits in sehr jungen Jahren zu Unrecht inhaftiert wurde, sehr schwer zu ertragen sei. Sie betonten die äußerst harten Haftbedingungen im Hamburger Gefängnis, denen er ausgesetzt war. Darüber hinaus argumentierte die Verteidigung, dass Kenan Ayas im Falle seiner Freilassung nicht vor dem Verfahren fliehen würde, sondern sich in Hamburg vor Gericht stellen würde, mit dem Ziel, so bald wie möglich nach Zypern zurückzukehren. Jeder Versuch, aus Deutschland zu fliehen, wäre für ihn gefährlich, da er an die Türkei ausgeliefert werden könnte. Es gibt Hinweise darauf, dass die Türkei Interpol gebeten hat, eine „Red Notice“ gegen ihn zu erlassen, was zu einer Festnahme in jedem beliebigen Land und zu einer Auslieferung an die Türkei führen könnte, wo ihm schwere politische Verfolgung drohen würde. Nur Deutschland wird ihn nicht an die Türkei ausliefern, da es Zypern versichert hat, dass es keine Auslieferung von Kenan Ayas an die Türkei geben wird. Das Gericht muss auch über diesen Antrag entscheiden.
 
-
-
 Berlin, Frankfurt, Nikosia, 28. September
 
-
-
-Verteidiger von Kenan Ayas:
+### Verteidiger von Kenan Ayas:
 
 Rechtsanwältin Antonia von der Behrens, Berlin/Deutschland
 

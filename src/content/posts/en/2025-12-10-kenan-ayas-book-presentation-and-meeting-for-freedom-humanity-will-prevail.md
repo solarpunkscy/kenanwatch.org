@@ -10,10 +10,12 @@ categories:
   - "campaigns"
   - "events"
 featuredImage: "/wp-content/uploads/2025/12/book.jpg"
+featuredImageAlt: "Red poster for Kenan Ayaz's book presentation, with Greek text, stacked copies of the book, and event details for 15 December 2025"
 author: "Kenan Observatory"
 wpId: "236055"
 ---
-![ ](/wp-content/uploads/2025/12/book.jpg)
+
+![Red poster for Kenan Ayaz's book presentation, with Greek text, stacked copies of the book, and event details for 15 December 2025](/wp-content/uploads/2025/12/book.jpg)
 
 With a large meeting for resistance and freedom, the defense of Kurdish activist Kenan Ayas is presented, published in a book to remain in the collective memory of our peoples and to redefine the common destiny marked by the hero Theophilos Georgiadis.
 

@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-215"
 ---
+
 Der kurdische Kämpfer Kenan Ayaz wurde am Donnerstag am Flughafen Larnaca festgenommen, als er gerade im Begriff war, nach Österreich und anschließend nach Schweden zu reisen, um sich dort mit seiner Familie zu vereinen.
 
 Kenan ist ein anerkannter politischer Flüchtling in Zypern und hält sich seit mindestens 13 Jahren hier auf. Seine Festnahme am Flughafen Larnaca erfolgte durch die zyprische Polizei auf der Grundlage eines vom deutschen Staat ausgestellten Haftbefehls, in dem ihm die Beteiligung an einer terroristischen Vereinigung vorgeworfen wird.

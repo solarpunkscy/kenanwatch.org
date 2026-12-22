@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "interviews-de"
 featuredImage: "/wp-content/uploads/2023/03/kenan-court.jpg"
+featuredImageAlt: "Kenan Ayaz hebt im Gerichtssaal zwei Finger, vor ihm ein Mann im Anzug und ein dicker gebundener Band"
 author: "Kenan Observatory"
 wpId: "fill-de-173"
 ---
-![ ](/wp-content/uploads/2023/03/kenan-court.jpg)
+
+![Kenan Ayaz hebt im Gerichtssaal zwei Finger, vor ihm ein Mann im Anzug und ein dicker gebundener Band](/wp-content/uploads/2023/03/kenan-court.jpg)
 
 Der kurdische Intellektuelle und Aktivist Kenan Ayas spricht aus dem Zentralgefängnis mit „S“, während er sich auf das Berufungsverfahren vorbereitet, das in den nächsten 25 Tagen stattfinden und im Wesentlichen über sein Leben entscheiden wird. Aufgrund eines europäischen Haftbefehls, der von Deutschland in Absprache mit der Türkei gegen ihn erlassen wurde, wurde er am 15. März am Flughafen Larnaca festgenommen. Am vergangenen Mittwoch beschloss das Bezirksgericht Larnaca, ihn an die deutschen Behörden zu überstellen, unter der Bedingung, dass diese ihn nicht an die Türkei ausliefern und ihm gestatten, eine eventuelle Haftstrafe in Zypern zu verbüßen. Bedingungen, die im Grunde genommen keine bindende Form haben und daher die Sicherheit von Herrn Ayas in Frage stellen, der – wie er im Folgenden erläutert – davon ausgeht, dass er, sollten die zyprischen Behörden ihn ausliefern, in die Hände der Türken geraten wird. Warum glaubt er, dass die Deutschen und die Türken hinter ihm her sind? Was erwartet er vom Berufungsgericht, und welche Botschaft richtet er aus dem Gefängnis, in dem er festgehalten wird, an das zyprische und das kurdische Volk?
 

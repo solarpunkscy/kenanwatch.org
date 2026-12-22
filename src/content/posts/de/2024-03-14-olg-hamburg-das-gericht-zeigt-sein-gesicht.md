@@ -9,10 +9,12 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2024/08/judges.jpg"
+featuredImageAlt: "Tuschezeichnung dreier Richter in Roben, zwei mit Brille, in dunkelblauen Linien auf Weiß"
 author: "Kenan Observatory"
 wpId: "234868"
 ---
-![ ](/wp-content/uploads/2024/08/judges.jpg)
+
+![Tuschezeichnung dreier Richter in Roben, zwei mit Brille, in dunkelblauen Linien auf Weiß](/wp-content/uploads/2024/08/judges.jpg)
 
 Im Prozess gegen Kenan Ayaz vor dem Hamburger Oberlandesgericht macht die Vorsitzende Richterin Wende-Spohrs deutlich, was sie mit diesem Verfahren erreichen will: Sie demonstriert ihre Machtposition - sowohl gegenüber Kenan Ayaz, seiner Verteidigung als auch gegenüber den Besuchern.
 
@@ -24,9 +26,9 @@ Wie an vielen anderen Prozesstagen auch, solidarisierten sich zahlreiche Mensche
 
 Es mutet grotesk, fast wie eine Realsatire an, wenn man sich vorstellt, was dann geschah: Die Richterin reagierte auf die oben erwähnte Ankündigung mit dem Zuruf, dass die Person im Publikum still zu sein habe. Schließlich hatte sie die Akustik des Raumes selbst getestet. Sie sagte nicht, unter welchen Umständen sie dies getan hatte. Auf jeden Fall war sie an diesem Morgen nicht zu hören. Das liegt wahrscheinlich daran, dass die Technik unzureichend ist und die Besucher hinter einer Glasscheibe sitzen müssen. Die Zuhörer wiesen erneut auf das Lautstärkeproblem hin. Der Richter nahm dies zum Anlass, ihnen eine Geldstrafe anzudrohen, falls sie weiterreden würden. Daraufhin ergriff ein Mitglied des Verteidigungsteams das Wort und wurde prompt von Wende-Spohrs lautstark unterbrochen. Sie entzog dem Anwalt das Rederecht und sagte, er dürfe ihre Verlesung der Entscheidung nicht unterbrechen. Da der Anwalt nur darauf hinweisen wollte, dass das Publikum nicht richtig hören könne, kritisierte der zweite Verteidiger, dass er nicht sprechen dürfe. Daraufhin wies die Richterin lautstark darauf hin, dass auch sie in diesem Moment nicht das Wort habe und warf ihr vor, schwerhörig zu sein. Doch damit nicht genug! Nachdem die Anwältin erneut beanstandet hatte, dass ihr Kollege nicht sprechen dürfe, brüllte die Richterin sie an: "Sie halten jetzt den Mund!" Die andere Anwältin verstand dies zu Recht als Beleidigung, artikulierte sie und beantragte eine Unterbrechung. Wende-Spohrs schrie das Verteidigungsteam erneut an, dass sie nicht das Wort hätten.
 
-Gericht entzieht Kenan Ayaz das Rederecht Die Richterin
+### Gericht entzieht Kenan Ayaz das Rederecht
 
-verlas dann den Gerichtsbeschluss, der Kenan Ayaz verbot, die restlichen Seiten seiner Aussage zu verlesen, die sich mit der Aussage des Sachverständigen Dr. Seufert befassten. Dieser Teil ihrer Verlesung war nun besser zu verstehen, offenbar waren die Interventionen des Publikums gehört worden und die Richterin bemühte sich, laut und deutlich zu sprechen. Bereits am Vortag hatte die vorsitzende Richterin Kenan Ayaz angedroht, ihm das Wort zu entziehen. Der Richter behauptete, Kenan Ayaz' habe in seiner Aussage seine eigene Meinung geäußert und sein eigenes Wissen über den kurdisch-türkischen Konflikt dargelegt, anstatt sich nur mit der Aussage des Sachverständigen zu befassen. Doch auch der Vertreter der Bundesanwaltschaft plädierte dafür, Kenan Ayaz weiter aussagen zu lassen. Dies tat die Staatsanwaltschaft in der Hoffnung, dass "weitere Aussagen konkret auf das Gutachten Bezug nehmen würden".
+Die Richterin verlas dann den Gerichtsbeschluss, der Kenan Ayaz verbot, die restlichen Seiten seiner Aussage zu verlesen, die sich mit der Aussage des Sachverständigen Dr. Seufert befassten. Dieser Teil ihrer Verlesung war nun besser zu verstehen, offenbar waren die Interventionen des Publikums gehört worden und die Richterin bemühte sich, laut und deutlich zu sprechen. Bereits am Vortag hatte die vorsitzende Richterin Kenan Ayaz angedroht, ihm das Wort zu entziehen. Der Richter behauptete, Kenan Ayaz' habe in seiner Aussage seine eigene Meinung geäußert und sein eigenes Wissen über den kurdisch-türkischen Konflikt dargelegt, anstatt sich nur mit der Aussage des Sachverständigen zu befassen. Doch auch der Vertreter der Bundesanwaltschaft plädierte dafür, Kenan Ayaz weiter aussagen zu lassen. Dies tat die Staatsanwaltschaft in der Hoffnung, dass "weitere Aussagen konkret auf das Gutachten Bezug nehmen würden".
 
 Aber wieder einmal war die Haltung des Gerichts härter als die der Staatsanwaltschaft und erlaubte Kenan nicht, seine Aussage fortzusetzen. Von den 40 Seiten seiner Zeugenaussage hatte er nur noch 10 Seiten übrig. Begründet wurde die gerichtliche Anordnung damit, dass sich die Aussage "größtenteils nicht [did] hinreichend konkret auf die Aussagen des sachverständigen Zeugen Dr. Seufert [bezog], sondern [...] hauptsächlich aus einer Reihe von politischen Äußerungen, eigenen Meinungen und eigenen Einschätzungen des türkisch-kurdischen Konflikts bestand". Und es wurde weiter behauptet, dass das einzige Ziel von Kenan Ayaz darin bestand, seine eigene Expertenmeinung "zur Rolle der PKK" abzugeben, was - nach Ansicht des Gerichts - auch in Kenan Ayas Frage an den Beurteilten zum Ausdruck kam: "Warum wollen Sie nicht von einem Kurden etwas über die Kurden hören?" Diese Entscheidung und die vom Gericht angegebene Begründung verdeutlicht nur die Voreingenommenheit des Gerichts einerseits und den antikurdischen Rassismus gegenüber Kenan Ayaz andererseits.
 
@@ -37,7 +39,7 @@ Begründet wurde dies mit der Entscheidung, Kenan Ayas nicht zu gestatten, seine
 
 Am Ende des Verhandlungstages begann die Verteidigung, einen umfangreichen Antrag einzureichen, in dem sie den politischen Charakter des Prozesses und die Argumente der Staatsanwaltschaft angriff. Da dieser nicht abgeschlossen werden konnte, wird die Verhandlung am 20. März fortgesetzt.
 
-Weitere Verhandlungstermine
+### Weitere Verhandlungstermine
 
 Auf richterliche Anordnung werden derzeit die Besucherausweise kopiert. Der Grund dafür ist, dass der vorsitzende Richter die Solidarität mit dem Angeklagten durch Klatschen nicht mag. Die weiteren Verhandlungstermine sind
 

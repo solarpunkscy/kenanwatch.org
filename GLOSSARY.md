@@ -44,9 +44,9 @@ _Avoid_: Locale set, translation family, trid (as a user-facing word)
 A language missing from a **Translation Group**, or a **Category** missing from a language’s category tree.
 _Avoid_: Missing locale, incomplete translation (as the gap name)
 
-**Translation Fill**:
-A hand-authored **Post** or **Category** created to close a **Translation Gap**, kept outside the WordPress convert wipe and merged into the live site afterward.
-_Avoid_: Override, patch content, hand translation (as the store name)
+**Conversion Artifact**:
+Leftover Markdown, HTML, or CMS text from the WordPress conversion that is not part of the published **Post** or **Page** wording.
+_Avoid_: Migration junk, WP residue
 
 **Primary Nav**:
 The language-local header menu matching the live curated tree: Home, Trial and News (with their live submenus), and About. Language switching stays outside this menu.

@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "226"
 ---
+
 I just got back from Central Prison. I went - with my friend Kyriakos Tsimilli - to visit the Kurdish militant Kenan Ayas, a few days before the Republic of Cyprus sends the man in iron bandages to German prisons (and possibly to Turkey).
 
 The atmosphere full of dust and humidity. Now and then a rain falls that stains everything, people, trees, nature and objects. A thin veil of dried mud covers everything. On the radio news about the red envelopes, corruption, violence in the stadiums, fights between members of parliament, gas, etc. etc.

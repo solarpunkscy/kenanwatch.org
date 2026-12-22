@@ -9,10 +9,12 @@ categories:
   - "news"
   - "six-articles-for-kenan"
 featuredImage: "/wp-content/uploads/2023/09/b_agiaz_2.jpg"
+featuredImageAlt: "Two men hold a banner with Kenan Ayaz's portrait and Greek text demanding his freedom, in front of a black banner"
 author: "Kenan Observatory"
 wpId: "152"
 ---
-![ ](/wp-content/uploads/2023/09/b_agiaz_2.jpg)
+
+![Two men hold a banner with Kenan Ayaz's portrait and Greek text demanding his freedom, in front of a black banner](/wp-content/uploads/2023/09/b_agiaz_2.jpg)
 
 My friend and comrade Kenan,
 

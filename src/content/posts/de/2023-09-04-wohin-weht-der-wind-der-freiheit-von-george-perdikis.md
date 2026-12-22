@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-226"
 ---
+
 Ich bin gerade aus dem Zentralgefängnis zurückgekehrt. Ich war – zusammen mit meinem Freund Kyriakos Tsimilli – zu Besuch bei dem kurdischen Militanten Kenan Ayas, wenige Tage bevor die Republik Zypern den Mann in Eisenfesseln in deutsche Gefängnisse (und möglicherweise in die Türkei) überstellt.
 
 Die Atmosphäre ist voller Staub und Feuchtigkeit. Hin und wieder fällt ein Regenschauer, der alles verschmutzt: Menschen, Bäume, die Natur und Gegenstände. Ein dünner Schleier aus getrocknetem Schlamm bedeckt alles. Im Radio laufen Nachrichten über die roten Umschläge, Korruption, Gewalt in den Stadien, Auseinandersetzungen zwischen Abgeordneten, Gas usw. usw.

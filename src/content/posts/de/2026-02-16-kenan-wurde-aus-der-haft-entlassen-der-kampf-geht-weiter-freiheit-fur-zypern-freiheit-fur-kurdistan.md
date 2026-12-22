@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/11/kenan-olan.jpg"
+featuredImageAlt: "Kenan Ayaz sitzt im Gerichtssaal und hebt das Friedenszeichen, hinter einer Glasscheibe sind Zuschauer zu sehen"
 author: "Kenan Observatory"
 wpId: "236105"
 ---
-![ ](/wp-content/uploads/2023/11/kenan-olan.jpg)
+
+![Kenan Ayaz sitzt im Gerichtssaal und hebt das Friedenszeichen, hinter einer Glasscheibe sind Zuschauer zu sehen](/wp-content/uploads/2023/11/kenan-olan.jpg)
 
 Nach fast drei Jahren unter Einschluss atmet der kurdische Kämpfer Kenan Ayaz Luft der Freiheit. Vier Monate vor seiner geplanten Entlassung befindet er sich außerhalb der Zentralgefängnisse, umgeben von Mitkämpfern, Verwandten und Freunden. Die beharrlichen Bemühungen des Verteidigungsteams und der Solidarischen in Zypern und Deutschland brachten Ergebnis, und die zyprische Regierung wurde gezwungen, ihn mit der Vollendung von 2/3 seiner Strafe freizulassen, obwohl dies in anderen Fällen selbstverständlich wäre.
 

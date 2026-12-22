@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "272"
 ---
+
 After serving 13 years of imprisonment in Turkey, first in 1993 at the age of 17 and then in 2009, Kenan Agias fled to Cyprus. He trusted her, like so many other Kurds whose lives are in danger in Turkish-occupied Kurdistan. She thought that the Cypriot people are a brotherly people, she knows what Turkish genocidal policies and survival under Turkish rule means. He thought of our common fighter, Theofilos Georgiades and the Solidarity Committee, who fought so many battles for the persecuted Kurds in the 1980s and 1990s. And in 2011, the Republic of Cyprus granted him political asylum, recognising that his physical integrity, freedom and dignity are at risk if he ends up in the hands of the Turkish regime again.
 
 All this was erased in a matter of minutes on Wednesday 19 April, a black day for Cypriot justice, democracy, statehood and our society. The President of the Larnaca District Court, Michalis Papathanasiou, absorbing the arbitrary nature of the German documents and the vain obsession of the Legal Service, consented to the extradition of the Kurdish fighter Kenan Ayas to Germany. He did not think about where he was, did not read two and three times the excellent summation of Ayias' lawyer, our brother Efstathios Efstathiou, and murdered the trust of Cypriots and Kurds without a word. Why?

@@ -8,10 +8,14 @@ date: "2023-09-10 16:23:57"
 categories:
   - "nachrichten"
   - "fuer-kenan"
-featuredImage: null
+featuredImage: "/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg"
+featuredImageAlt: "Ein maskierter Demonstrant mit erhobener Faust hält ein Flugblatt mit Kenan Ayaz und den Worten Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "234281"
 ---
+
+![Ein maskierter Demonstrant mit erhobener Faust hält ein Flugblatt mit Kenan Ayaz und den Worten Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
+
 Im Jahr 1999 wurde aufgrund der Entscheidungen der griechischen Regierung von Kostas Simitis und insbesondere des damaligen Außenministers Theodoros Pangallos der Vorsitzende der PKK, Abdullah Öcalan, an die Türkei ausgeliefert.
 
 "Er hing über allen Türmen und bat um Landung, niemand wollte ihn akzeptieren, er ergriff uns, um sich zu retten...", schrieb Savvopoulos über den Fall, der immer noch auf unserem Gewissen lastet, und schloss: "Seht, wie einer von uns aus Not flieht, um nicht gefangen genommen zu werden, und wir werden wieder am Hals gepackt, wir sind krank...".
@@ -43,7 +47,6 @@ Heute hat das Bezirksgericht Larnaka mit seiner beschämenden Entscheidung die t
 Die Begründungen von Richter Papathanasiou, dass er seine Entscheidung unter zwei Bedingungen getroffen hat, klingen völlig billig. Diese "Bedingungen" sind:
 
 1. a) die Nichtauslieferung von Ayas von Deutschland in die Türkei
-
 2. b) die Verbüßung einer von einem deutschen Gericht verhängten Strafe in Zypern Allerdings wissen,
 
 im Gegensatz zu Richter Papathanasiou, tausende kurdischer Kämpfer:innen aufgrund ihrer Erfahrungen sehr gut, dass diese Bedingungen nur leere Worte sind. Die Beziehungen zwischen Deutschland und der Türkei sind so stark, dass keine "Zusicherung" eines zypriotischen Provinzrichters diese überwinden kann. Das bedeutet, dass, wenn die Entscheidung des Bezirksgerichts Larnaka zur Auslieferung des Kämpfers Kenan Ayas tatsächlich umgesetzt wird, Zypern an der möglichen Folter eines intellektuellen Kämpfers in die Hände der Deutschen und der Türken mitschuldig wird, gegen den keinerlei Beweise für eine Straftat vorliegen. Darüber hinaus wird die Auslieferung, mit all dem, was das in moralischer Hinsicht, Glaubwürdigkeit usw. Impliziert wird, einen Präzedenzfall für die unsichere Aufnahme politischer Aktivist:innen schaffen

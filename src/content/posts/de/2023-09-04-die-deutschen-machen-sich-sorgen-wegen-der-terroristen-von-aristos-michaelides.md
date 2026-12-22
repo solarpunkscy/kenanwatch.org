@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-238"
 ---
+
 *Aristos Michaelides*
 
 Der Leiter des deutschen Bundesamtes für Verfassungsschutz, Thomas Haldenweg, erklärte kürzlich, dass der dschihadistische Ableger der Terrororganisation „Islamischer Staat“ in Afghanistan in letzter Zeit zunehmend Anlass zur Sorge für den Dienst gebe. „Die Stärkung dieser Organisation verschärft die Bedrohung für Deutschland“, sagte er. Der „Islamische Staat – Provinz Khorasan“ befindet sich zwar in Afghanistan im Krieg mit den Taliban, richtet seinen Blick jedoch gleichzeitig „auf Europa“ und strebt Anschläge gegen „Ungläubige im Westen“ an.

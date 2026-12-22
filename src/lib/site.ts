@@ -26,6 +26,7 @@ export const UI = {
     helpPath: "/how-to-help",
     homePath: "/",
     feedPath: "/feed",
+    logoAlt: "Kenan Ayaz Observatory Logo Black Transparent",
   },
   el: {
     siteTitle: "Kenan Ayas Watch",
@@ -45,6 +46,7 @@ export const UI = {
     helpPath: "/el/pws-mporeis-na-bohthhseis",
     homePath: "/el",
     feedPath: "/el/feed",
+    logoAlt: "Μαύρο διαφανές λογότυπο του Παρατηρητηρίου Kenan Ayaz",
   },
   de: {
     siteTitle: "Kenan Ayas Watch",
@@ -64,6 +66,7 @@ export const UI = {
     helpPath: "/de/wie-ihr-helfen-koennt",
     homePath: "/de",
     feedPath: "/de/feed",
+    logoAlt: "Schwarzes, transparentes Logo des Kenan Ayaz Observatory",
   },
 } as const;
 

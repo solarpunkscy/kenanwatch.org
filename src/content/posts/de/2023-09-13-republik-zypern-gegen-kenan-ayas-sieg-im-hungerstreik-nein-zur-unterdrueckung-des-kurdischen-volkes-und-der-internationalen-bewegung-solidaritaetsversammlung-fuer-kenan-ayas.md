@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg"
+featuredImageAlt: "Ein langer Straßenmarsch mit gelben Porträtfahnen, kurdischen Fahnen und Transparenten für die Freiheit von Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-210"
 ---
-![ ](/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg)
+
+![Ein langer Straßenmarsch mit gelben Porträtfahnen, kurdischen Fahnen und Transparenten für die Freiheit von Kenan Ayaz](/wp-content/uploads/2023/09/PORIA-KENAN-AYAZ-4-1920x1363-1.jpg)
 
 DIE AUSLIEFERUNG VON KENAN AYAS IST DIE BETEILIGUNG DES ZYPRISCHEN STAATES AM VÖLKERMORD AN DEN KURDEN UND AN DER UNTERDRÜCKUNG DER SYSTEMKRITISCHEN BEWEGUNGEN
 

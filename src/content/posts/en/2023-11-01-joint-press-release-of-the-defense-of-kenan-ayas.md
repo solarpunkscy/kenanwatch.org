@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/09/17869.jpg"
+featuredImageAlt: "A crowd outside a modern court building holds flags, including a yellow portrait flag of Abdullah Öcalan"
 author: "Kenan Observatory"
 wpId: "233542"
 ---
-![ ](/wp-content/uploads/2023/09/17869.jpg)
+
+![A crowd outside a modern court building holds flags, including a yellow portrait flag of Abdullah Öcalan](/wp-content/uploads/2023/09/17869.jpg)
 
 On November 3, 2023, the trial of the Kurdish activist Kenan Ayas will begin before the eyes of the Cypriot public at the Higher Regional Court in Hamburg, Germany.
 
@@ -30,14 +32,12 @@ Therefore, the Cypriot public is closely following the German criminal case agai
 
 Berlin, Frankfurt, Nicosia, November 1st, 2023
 
-
 Advocate Antonia von der Behrens, Berlin,
 Attorney Stephan Kuhn, Frankfurt am Main
 Advocate Efstathios C. Efstathiou, Nicosia, Cyprus
 
+### Information on the proceedings:
 
-
-Information on the proceedings:
 Place: Hamburg Higher Regional Court, Sievekingpl. 2, 20355 Hamburg, Room 237
 Time: 9.30 a.m., admission to the courtroom will start at 9.00 a.m.
 Dates of the hearing: 03.11., 07.11., 13.11., 16.11., 23.11., 24.11., 27.11., 30.11., 05.12., 07.12.,11.12., 14.12., 19.12., 20.12. and 21.12.2023.

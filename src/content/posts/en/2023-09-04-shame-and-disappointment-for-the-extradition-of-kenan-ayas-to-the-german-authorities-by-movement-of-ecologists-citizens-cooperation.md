@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "190"
 ---
+
 The appeal filed by political refugee Kenan Ayas was unanimously rejected today by the Supreme Court, resulting in his immediate extradition to the German authorities. It is expected that following the Supreme Court's decision, Kenan Ayas will be transferred to Germany where he will be imprisoned until his trial for an unspecified number of years.
 
 As the Movement of Ecologists - Citizens' Co-operation, we express our indignation and regret at the extradition of Kenan Ayas. Unfortunately, it appears that political action and the struggle for freedom is now being criminalised.

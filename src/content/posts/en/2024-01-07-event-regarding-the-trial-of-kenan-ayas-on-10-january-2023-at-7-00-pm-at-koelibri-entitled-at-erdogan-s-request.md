@@ -10,10 +10,12 @@ categories:
   - "campaigns"
   - "events"
 featuredImage: "/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg"
+featuredImageAlt: "Purple event poster for a 10 January 2024 talk on the Kenan Ayas trial at Kölibri, with Kenan Ayaz raising a peace sign"
 author: "Kenan Observatory"
 wpId: "fill-en-234715"
 ---
-![ ](/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg)
+
+![Purple event poster for a 10 January 2024 talk on the Kenan Ayas trial at Kölibri, with Kenan Ayaz raising a peace sign](/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg)
 
 Following his extradition from Cyprus for alleged involvement with the PKK, the Kurdish politician and activist Kenan Ayas has been held in custody at UHA Holstenglacis since early June 2023. At the event, his Cypriot defence lawyer, Cypriot MPs and a journalist will speak about the proceedings, which have become a political issue between Germany and Cyprus. They will discuss the widespread opposition in Cyprus to the extradition of Kenan Ayas and the support for the Kurdish freedom movement, as well as their views on the German criminal proceedings before the Hanseatic Higher Regional Court.
 
@@ -25,12 +27,12 @@ This comes as no surprise, as Kenan Ayas has a long history of repression in Tur
 
 The Cypriot population also supports the Kurdish struggle for freedom, due to its own experience of unjust Turkish regimes. The German classification of a Kurdish activist’s peaceful actions as ‘terrorism’ is incomprehensible to many. Consequently, a broad movement has formed in Cyprus to oppose the extradition of Kenan Ayas, which has received extensive media coverage. The slogan ‘Bring Kenan back to Cyprus’ is ubiquitous.
 
-The event will feature presentations from a Cypriot perspective:
+### The event will feature presentations from a Cypriot perspective:
 
 Konstantinos Efstathiou, lawyer and socialist MP in the Cypriot Parliament
 
 Alekos Michaelides, journalist and member of the Human Rights Monitoring Centre for the trial of Kenan Ayas
 
-Co-ordinated by: Cansu Özdemir
+### Co-ordinated by: Cansu Özdemir
 
 Solidarity Committee for the Freedom of Kenan Ayaz

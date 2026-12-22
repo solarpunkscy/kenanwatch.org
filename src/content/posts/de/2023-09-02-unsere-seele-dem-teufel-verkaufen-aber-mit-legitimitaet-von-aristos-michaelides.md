@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "234268"
 ---
+
 Die absolute Wahrheit ist, dass die Verfolgung von Kenan Ayas politisch ist. Nichts anderes. Politik. Das, was gegen ihn von Deutschland, das den Haftbefehl ausgestellt hat, und der Türkei, dem ersten Verfolger, vorgebracht wurde, sind Vorwände und Mittel, die Legitimität verleihen.
 
 Die Tragödie ist, dass der Staat Zypern, von der Regierung und dem Parlament bis zur Justiz und den Bürger:innen, diese absolute Wahrheit kennt. Aber sie haben die Augen verschlossen, um vorzutäuschen, ein ernsthafter Staat zu sein, ein legitimer, ein europäischer Staat. Aber das ist Heuchelei. Die schlimmste Art von Theater. Die nun von einem leidenden Mann bezahlt wird, der geglaubt hatte, in Zypern Zuflucht gefunden zu haben, um sein Leben fortzusetzen (und seinen politischen Kampf für die Rechte seines Volkes) ohne die Angst, wieder im Kerker zu landen.

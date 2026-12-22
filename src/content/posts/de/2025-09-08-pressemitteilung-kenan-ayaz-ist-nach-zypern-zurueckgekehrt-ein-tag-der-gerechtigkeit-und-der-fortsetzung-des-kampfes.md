@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas"
 author: "Kenan Observatory"
 wpId: "236020"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Heute, am 8. September, ist Kenan Ayaz nach Zypern zurückgekehrt, nach mehr als zwei Jahren Haft in deutschen Gewahrsamseinrichtungen und Gefängnissen unter harten Bedingungen. Seine Rückkehr ist ein großer Tag für die kurdische Gemeinschaft in Zypern sowie für alle, die solidarisch an seiner Seite standen.
 

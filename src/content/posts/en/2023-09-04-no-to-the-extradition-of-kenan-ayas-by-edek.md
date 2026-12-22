@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "195"
 ---
+
 The minimum form of support for the Kurdish struggle against oppression and persecution by the Turkish regime is to ask for the non-extradition to Germany of the Kurdish Kenan Ayas, who is a recognised political refugee and has been living in Cyprus for a decade.
 
 If Germany or other countries are forced or want to satisfy Turkey's blackmail, the Republic of Cyprus should not follow.

@@ -61,7 +61,6 @@ let content: any = null;
 let categoryPosts: typeof posts = [];
 let categoryName = "";
 let date = "";
-let featuredImage: string | null | undefined;
 let categoryTrail: { name: string; path: string }[] = [];
 
 if (kind === "post") {
@@ -70,7 +69,6 @@ if (kind === "post") {
   title = post.data.title;
   path = post.data.path;
   date = post.data.date;
-  featuredImage = post.data.featuredImage;
   categoryTrail = categoryTrailFor(lang, post.data.categories);
   alternates = translationsFor(post.data.translationKey, lang, path);
   content = await render(post);
@@ -132,7 +130,6 @@ const Content = content?.Content;
           ))}
         </nav>
       )}
-      {kind === "page" && featuredImage && <img src={featuredImage} alt="" />}
       <div class="content">
         {Content && <Content />}
       </div>

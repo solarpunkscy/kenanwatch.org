@@ -8,10 +8,12 @@ date: "2025-05-28 13:48:50"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg"
+featuredImageAlt: "Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235937"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
+
+![Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
 
 Das Bundesverfassungsgericht hat seine Entscheidung über die Berufung des kurdischen Aktivisten Kenan Ayas getroffen. Kenan, der am 2. September 2024 vom Oberlandesgericht Hamburg zu einer Freiheitsstrafe von vier Jahren und drei Monaten verurteilt worden war, hatte Berufung eingelegt, da die einzige Anklage gegen ihn, nämlich der Beteiligung an einer terroristischen Vereinigung, in keinem der Verfahren begründet worden war.
 
@@ -21,6 +23,6 @@ Nun verbüßt Kenan Ayas weiterhin seine Strafe in einem Hamburger Gefängnis, u
 
 Gleichzeitig wird sich seine Verteidigerin in Deutschland, Antonia von der Behrens, an das deutsche Justizministerium wenden, um eine Bescheinigung zu erhalten, die die Erfüllung der oben genannten Bedingung rechtfertigt. Jetzt muss die Diplomatie „sprechen“, damit der kurdische Aktivist Kenan Ayas, der in der Republik Zypern als politischer Flüchtling anerkannt war und unermüdlich die Notwendigkeit der Befreiung Zyperns und Kurdistans bekräftigt hat, nicht noch mehr Tage unter so furchtbaren Haftbedingungen verbringen muss.
 
-Beobachtungsstelle zum Prozess gegen Kenan Ayas
+### Beobachtungsstelle zum Prozess gegen Kenan Ayas
 
-28. Mai 2025
+28\. Mai 2025

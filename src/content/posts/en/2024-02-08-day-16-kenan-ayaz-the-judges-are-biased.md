@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/11/kenan-olan.jpg"
+featuredImageAlt: "Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition"
 author: "Kenan Observatory"
 wpId: "235642"
 ---
-![ ](/wp-content/uploads/2023/11/kenan-olan.jpg)
+
+![Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition](/wp-content/uploads/2023/11/kenan-olan.jpg)
 
 ## In the §129b proceedings against Kenan Ayaz before the Higher Regional Court of Hamburg, the defence has filed an application for recusal. Ayaz has lost confidence in the impartiality of the judges.
 
@@ -23,8 +25,8 @@ The day began with the court rejecting numerous motions by the defence, includin
 Finally, the application of 10 January 2024 to read out a newspaper article from the FAZ of 19 November 2023, in which *Erdoğan*indisputably comments on the PKK proceedings in Hamburg and thus on the case of Kenan Ayaz, was also rejected. The article in question states: *"The visit to the German capital “opened a new chapter in our profound relations”, Erdoğan said.* *He was pleased about a criminal trial at the Higher Regional Court in Hamburg against a suspected functionary of the Kurdish terrorist group PKK.* *The man had been arrested in Cyprus at the instigation of the federal prosecutor's office and extradited to Germany."*
 The court stated that this article exclusively expressed an assessment and the author's dissatisfaction with the status of the PKK proceedings and could therefore not be a motion for evidence. This was the trigger for the defence to challenge the three judges as biased after a requested break on behalf of Kenan Ayaz.
 
+### Rejection of the senate due to concerns of bias
 
-**Rejection of the senate due to concerns of bias**
 The defence argued in support of the so-called motion for recusal that the rejection of the motion to read out the article from the FAZ with Erdoǧan's statement made clear the court's refusal to deal with any possible influence on the extradition of Kenan Ayaz and the proceedings in Hamburg on the part of the Turkish state. The mistrust in the impartiality and impartiality of the judges justified by Kenan Ayaz is therefore plausible. Another instance at the Hamburg Higher Regional Court will now decide whether the judges must be replaced or whether they may continue the proceedings. However, the trial dates will continue as planned until a decision is reached.
 In the detailed grounds for the motion, the defence pointed out that this was the second time that the motion to read the article had been rejected and that even the Federal Public Prosecutor General had twice agreed to it being read. On the other hand, the defence criticised the fact that, on the one hand, a large number of articles from the Turkish press were read out in the self-reading procedure and that even the expert witness Seufert had confirmed that there was no freedom of the press in Turkey and, on the other hand, an article from the FAZ, which could be assumed to comply with journalistic standards, was not to be read out.
 It was further stated that Erdoǧan's statement about the proceedings against Kenan Ayaz was important because it showed that the criminal proceedings were in Turkey's objective interest and because this statement would indicate a possible threat to Kenan Ayaz after his release from prison. The defence pointed out that the expert witness Seufert had said that the Turkish secret service (MIT) also operated abroad and also mentioned the murders abroad of Theofilos Georgiadis in Cyprus in 1994 or the murders in Paris of Sakine Cansız, Fidan Doğan and Leyla Şaylemez in 2013, in which the MIT was allegedly involved. The application also referred to an alleged attempt at intimidation of the Cypriot defence of Kenan Ayaz. Reference is made here to the explosive incident on 22 December 2023, on which a colleague of Cypriot defence lawyer Efstathios Efstathiou, who works for him, had his laptop stolen from his hotel room. This was done in such a way that it could not be ruled out that Turkey was involved in intelligence activities.
@@ -51,7 +53,9 @@ Kenan Ayas
 Hamburg remand centre
 Holstenglacis 3
 20355 Hamburg
-You can donate to:
+
+### You can donate to:
+
 Rote Hilfe e.V. OG Hamburg
 Keyword: Free Kenan
 IBAN: DE06200100200084610203

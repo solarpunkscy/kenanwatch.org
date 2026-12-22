@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-221"
 ---
+
 FREIHEIT IN ZYPERN, FREIHEIT IN KURDISTAN. Diese Worte stammen von unserem Genossen Kenan Ayaz, der sie laut und unermüdlich verkündet – während eines zweimonatigen ungerechten und rechtswidrigen Gerichtsverfahrens, in dessen Verlauf politische Verhandlungen und Absprachen stattfanden.
 
 Wir, Kenan und seine Genossen, haben stets die Hoffnung aufrechterhalten, dass die zyprische Regierung sich auf die Seite der unterdrückten Völker und des kurdischen Volkes stellen wird, mit dem sie ein gemeinsames historisches Schicksal teilt.
@@ -78,8 +79,8 @@ Wir sind allen ehrenwerten Menschen auf Zypern zu großem Dank verpflichtet, die
 
 Wie unser Freund Kenan Ayaz so oft gesagt hat, rufen wir: FREIHEIT IN ZYPERN, FREIHEIT IN KURDISTAN.
 
-Es lebe die Einheit der Völker!
+### Es lebe die Einheit der Völker!
 
-Es lebe die Solidarität zwischen Zypern und Kurdistan!
+### Es lebe die Solidarität zwischen Zypern und Kurdistan!
 
 Nieder mit den faschistischen, besetzenden und völkermordenden Kräften!

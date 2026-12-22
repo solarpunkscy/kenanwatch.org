@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "177"
 ---
+
 His temporary cell is located above the "Imprisoned Tombs", above the cells of the EOKA fighters and especially those on death row. It was the first conversation of Ibrahim's brother as we passed through the Central Prison. Kenan repeated it in the visiting room, one of his last before he was extradited to Germany. He didn't want to answer the Minister of Justice, preferring in the hour we had to tell us his story, the story of Kurdistan, but also his view of the Supreme Court's decision, his concern for the next day for our peoples.
 
 He spoke to us with intensity about Turkey's most loyal ally in Europe, Germany, about the game in which the Cypriot leadership was involved, about Erdogan's fascist regime, about the extermination of Kurds in Turkey and Syria. With sincere emotion he spoke to us about EOKA and its guerrillas, the Turkish invasion, but also about our common hero Theophilos Georgiades who still shows the way to the Kurds and the Cypriots. It is expected to be transferred to Germany on Thursday 25 May as a 'gift' from President Christodoulides to German Chancellor Olaf Scholz, as he states with a smile, refusing to bow down in the face of his condemnation.

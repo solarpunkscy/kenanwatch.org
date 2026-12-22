@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass"
 author: "Kenan Observatory"
 wpId: "236018"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Today, 8 September, Kenan Ayaz returned to Cyprus after more than two years of detention in German holding facilities and prisons under harsh conditions. His return marks a great day for the Kurdish community in Cyprus, as well as for all those who stood in solidarity with his struggle.
 

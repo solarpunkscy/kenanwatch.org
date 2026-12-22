@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-190"
 ---
+
 Die vom politischen Flüchtling Kenan Ayas eingelegte Berufung wurde heute vom Obersten Gerichtshof einstimmig zurückgewiesen, was zu seiner sofortigen Auslieferung an die deutschen Behörden führte. Es wird erwartet, dass Kenan Ayas im Anschluss an die Entscheidung des Obersten Gerichtshofs nach Deutschland überstellt wird, wo er bis zu seinem Prozess für eine nicht näher bezeichnete Anzahl von Jahren in Haft bleiben wird.
 
 Als „Bewegung der Ökologen – Bürgerkooperation“ bringen wir unsere Empörung und unser Bedauern über die Auslieferung von Kenan Ayas zum Ausdruck. Leider scheint es, als würden politisches Handeln und der Kampf für die Freiheit nun kriminalisiert.

@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/06/gangma.jpg"
+featuredImageAlt: "An elderly woman in a wheelchair, wearing sunglasses and a green-yellow-red scarf, holds a Freiheit für Kenan Ayaz placard"
 author: "Kenan Observatory"
 wpId: "235386"
 ---
-![ ](/wp-content/uploads/2024/06/gangma.jpg)
+
+![An elderly woman in a wheelchair, wearing sunglasses and a green-yellow-red scarf, holds a Freiheit für Kenan Ayaz placard](/wp-content/uploads/2024/06/gangma.jpg)
 
 In the trial against Kurdish activist Kenan Ayaz in Hamburg, the Federal Public Prosecutor's Office is demanding a four-and-a-half-year prison sentence. Observers feel like they are in Turkey
 
@@ -40,11 +42,11 @@ There were mitigating factors in the sentencing: Ayaz had wanted to serve the Ku
 
 However, the fact that Ayaz had "carried on with his eyes open" despite his detention experience was an aggravating factor. He had also not confessed. He will serve his sentence in Cyprus when the trial is over. In the end, Simons demanded four years and six months in prison for Kenan Ayaz.
 
-Trial observer: "I feel like I'm in Turkey"
+### Trial observer: "I feel like I'm in Turkey"
 
 Trial observers and members of the "FreeKenan" committee were dismayed by the level of the sentence demanded. The entire reasoning and the proceedings were in no way different from those in Turkey. "I feel like I'm in a court in Turkey," said an observer with her own experience of persecution. Even if it makes a big difference whether five or 5,000 people are sentenced in a year, the way Kenan Ayaz was dealt with brings back bad memories of her experiences in Turkey.
 
-Defense plea on 2 July
+### Defense plea on 2 July
 
 Kenan Ayaz's defense will make its plea on 2 July. Kenan Ayaz's defense speech is expected to begin on 9 July.
 
@@ -58,7 +60,7 @@ Holstenglacis 3
 
 20355 Hamburg
 
-Donation account:
+### Donation account:
 
 Rote Hilfe e.V. OG Hamburg
 

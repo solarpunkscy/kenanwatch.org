@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "234999"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
+
+![Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 Mit 15 Zwischenbeschlüssen zu Anträgen der Verteidigung endete am 12. April die Verhandlung im Prozess gegen den militanten Kurden Kenan Ayaz vor dem Hamburger Landgericht. Der Prozess geht in die Endphase, und nach deutschem Recht können die Parteien Anträge auf die Vorlage von zusätzlichem Zeugenmaterial stellen und Einwände gegen die Rechtmäßigkeit und Zulässigkeit des vorhandenen Materials erheben.
 
@@ -22,6 +24,6 @@ Grund dafür waren die Dankesbekundungen Tayyip Erdogans an die deutsche Bundesk
 
 Bei der nächsten Anhörung, die für den 17. April anberaumt ist, werden voraussichtlich 40 weitere Zwischenurteile auf der Grundlage der in den letzten Wochen erhobenen Einsprüche ergehen. Nach der Verkündung dieser Urteile und unter der Annahme, dass sich keine neuen Fakten oder Fragen ergeben, wird das Gericht mit den Schlussplädoyers der Prozessparteien fortfahren.
 
-Beobachtungsstelle für den Prozess gegen Kenan Ayaz
+### Beobachtungsstelle für den Prozess gegen Kenan Ayaz
 
 14 April 2024

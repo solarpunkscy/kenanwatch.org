@@ -9,13 +9,14 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg"
+featuredImageAlt: "Demonstranten auf Steinstufen halten eine Zypernflagge und ein Transparent: Gegen die Kriminalisierung der kurdischen Bewegung, Freiheit für Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-233730"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
+
+![Demonstranten auf Steinstufen halten eine Zypernflagge und ein Transparent: Gegen die Kriminalisierung der kurdischen Bewegung, Freiheit für Kenan Ayaz](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
 
 G. Koukumas: Ayaz wegen seiner politischen Tätigkeit angeklagt – Christodoulides’ Regierung wird entlarvt
-
 
 Der kurdische Aktivist Kenan Ayaz steht heute vor dem Oberlandesgericht in Hamburg wegen Terrorismusvorwürfen vor Gericht.
 An dem Verfahren vor dem deutschen Gericht nimmt der AKEL-Abgeordnete und stellvertretende Vorsitzende des parlamentarischen Menschenrechtsausschusses, George Koukumas, teil.

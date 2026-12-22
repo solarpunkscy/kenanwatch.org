@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2024/06/peace.jpg"
+featuredImageAlt: "Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them"
 author: "Kenan Observatory"
 wpId: "235403"
 ---
-![ ](/wp-content/uploads/2024/06/peace.jpg)
+
+![Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them](/wp-content/uploads/2024/06/peace.jpg)
 
 ## Federal Public Prosecutor demands 4 years and 6 months imprisonment for Kenan Ayas
 

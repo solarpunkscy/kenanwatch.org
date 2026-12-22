@@ -8,10 +8,12 @@ date: "2024-06-08 22:19:27"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2024/06/ay.jpeg"
+featuredImageAlt: "Protesters on a bridge hold portraits, purple flags, a German solidarity banner, and a Kadri Saka banner above a hanging flag"
 author: "Kenan Observatory"
 wpId: "235321"
 ---
-![ ](/wp-content/uploads/2024/06/ay.jpeg)
+
+![Protesters on a bridge hold portraits, purple flags, a German solidarity banner, and a Kadri Saka banner above a hanging flag](/wp-content/uploads/2024/06/ay.jpeg)
 
 ## Solidarity rally for prisoners Ayaz and Saka, Kurdistanis met in front of the prison for the prisoners Kenan Ayaz Kadir Saka in Hamburg.
 
@@ -27,20 +29,20 @@ Speeches on behalf of Defend Kurdistan and Hamburg DKTM emphasised the need for 
 
 The solidarity event ended with Serhado's songs and the slogans ‘Bijî berxwedana zindanan’.
 
-![](/wp-content/uploads/2024/06/ay-1024x682.jpeg)
+![Protesters on a bridge hold portraits, purple flags, a German solidarity banner, and a Kadri Saka banner above a hanging flag](/wp-content/uploads/2024/06/ay.jpeg)
 
-![](/wp-content/uploads/2024/06/ken-1024x682.jpeg)
+![A crowd on a railing holds portraits and peace signs above a banner reading Freiheit für Kadri Saka und alle Gefangenen](/wp-content/uploads/2024/06/ken.jpeg)
 
-![](/wp-content/uploads/2024/06/nas-1024x682.jpeg)
+![From below an overpass, a Kurdish flag and a Kadri Saka banner hang on the railing while people walk in the shade underneath](/wp-content/uploads/2024/06/nas.jpeg)
 
-![](/wp-content/uploads/2024/06/as-1024x682.jpeg)
+![Rally on an overpass with a green-red-yellow Kurdish flag and a Freiheit für Kadri Saka banner, silhouettes visible in the underpass](/wp-content/uploads/2024/06/as.jpeg)
 
-![](/wp-content/uploads/2024/06/e-1024x682.jpeg)
+![A man with a microphone speaks at a rally while others hold portraits, phones, and a purple flag](/wp-content/uploads/2024/06/e.jpeg)
 
-![](/wp-content/uploads/2024/06/apo-1024x682.jpeg)
+![A white sign on a metal fence reads Freiheit für alle politischen Gefangenen and Schluss mit der Kriminalisierung der kurdischen Bewegung](/wp-content/uploads/2024/06/apo.jpeg)
 
-![](/wp-content/uploads/2024/06/an-1024x682.jpeg)
+![A speaker addresses a rally crowd holding portraits and purple flags with portraits, under an overcast sky](/wp-content/uploads/2024/06/an.jpeg)
 
-![](/wp-content/uploads/2024/06/mas-1024x682.jpeg)
+![A woman at a railing holds Kenan Ayaz portraits between purple flags with women's portraits](/wp-content/uploads/2024/06/mas.jpeg)
 
 <video controls src="https://media.kenanwatch.org/wp-content/uploads/2024/06/kenan.mp4"></video>

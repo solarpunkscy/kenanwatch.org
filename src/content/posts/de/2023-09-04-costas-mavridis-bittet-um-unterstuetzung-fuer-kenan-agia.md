@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-231"
 ---
+
 In Schreiben an die Präsidentin der Europäischen Kommission, Ursula von der Leyen, den Präsidenten des Europäischen Rates, Charles Michel, und die Präsidentin des Europäischen Parlaments, Roberta Metsola, spricht der Europaabgeordnete Costas Mavridis das schwerwiegende Problem der Auslieferung des kurdischen Aktivisten Kenan Ayas an Deutschland an.
 
 In seinem Beitrag erläutert Herr Mavridis, dass Kenan Ayas ein kurdischer Aktivist ist, der in der Türkei aufgrund seiner politischen Ansichten und seines Engagements für die Menschenrechte verfolgt wurde und das Land verlassen musste, da sein Leben in Gefahr war; seit einigen Jahren hat er nun als politischer Flüchtling in Zypern Zuflucht gefunden.

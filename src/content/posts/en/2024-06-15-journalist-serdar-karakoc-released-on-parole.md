@@ -8,10 +8,12 @@ date: "2024-06-15 19:47:01"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2024/06/serdar.jpg"
+featuredImageAlt: "Yellow graphic with a portrait of journalist Serdar Karakoç and Turkish text calling for freedom for him"
 author: "Kenan Observatory"
 wpId: "235374"
 ---
-![ ](/wp-content/uploads/2024/06/serdar.jpg)
+
+![Yellow graphic with a portrait of journalist Serdar Karakoç and Turkish text calling for freedom for him](/wp-content/uploads/2024/06/serdar.jpg)
 
 ## Journalist Serdar Karakoç, who was detained in the Netherlands upon Germany's extradition request, was conditionally released by the court today.
 

@@ -9,24 +9,27 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg"
+featuredImageAlt: "Eine Reihe von Menschen auf den Stufen des Hanseatischen Oberlandesgerichts hält Porträts von Kenan Ayaz neben einem weißen Solidaritätstransparent"
 author: "Kenan Observatory"
 wpId: "234300"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
 
-**16.11.2023
-****Prozessbericht vom 4. Hauptverhandlungstag in dem Verfahren gegen Kenan Ayas vor dem Oberlandesgericht Hamburg
-**
+![Eine Reihe von Menschen auf den Stufen des Hanseatischen Oberlandesgerichts hält Porträts von Kenan Ayaz neben einem weißen Solidaritätstransparent](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
+
+16.11.2023
+Prozessbericht vom 4. Hauptverhandlungstag in dem Verfahren gegen Kenan Ayas vor dem Oberlandesgericht Hamburg
 
 Vor dem OLG Hamburg ist der Prozess gegen den kurdischen Aktivisten Kenan Ayaz am 16. November 2023 fortgesetzt worden. Ein BKA-Beamter war als Zeuge geladen.
 
-Beim gestrigen Verhandlungstag war zunächst der Zeuge Tobias H. geladen. Der Beamte des Bundeskriminalamtes (BKA) hatte im Jahr 2019 die Telekommunikationsüberwachung von Ayaz durchgeführt. Vor Gericht schilderte er, dass man vom Verfassungsschutz ein sogenanntes Behördenzeugnis über den Angeklagten erhalten habe. Das BKA hätte damit die Aufgabe bekommen, die Person mit Decknamen „Kenan“ zu identifizieren. Dafür habe ein Youtube-Video vorgelegen, in dem Ayaz über Kapitalismuskritik spricht.
+Beim gestrigen Verhandlungstag war zunächst der Zeuge Tobias H. geladen.
 
-**„Dringende Aktion für Mexmûr“ Kader-Anweisung?**
+Der Beamte des Bundeskriminalamtes (BKA) hatte im Jahr 2019 die Telekommunikationsüberwachung von Ayaz durchgeführt. Vor Gericht schilderte er, dass man vom Verfassungsschutz ein sogenanntes Behördenzeugnis über den Angeklagten erhalten habe. Das BKA hätte damit die Aufgabe bekommen, die Person mit Decknamen „Kenan“ zu identifizieren. Dafür habe ein Youtube-Video vorgelegen, in dem Ayaz über Kapitalismuskritik spricht.
+
+### „Dringende Aktion für Mexmûr“ Kader-Anweisung?
 
 Das BKA sollte überprüfen, ob die im Video als Kenan Ayaz bezeichnete Person die observierte Person sei und ihr ein bestimmtes Handy zugeordnet werden könne. Dazu sei an einem bestimmten Tag eine Personenkontrolle und Standortermittlung des Telefons durchgeführt worden. Tatsächlich wies sich Ayaz dann mit seinem zyprischen Pass aus. Von dem Telefon sei unter anderem eine Anweisung ausgegangen, dass eine „Dringende Aktion für Mexmûr“ – gemeint ist ein kurdisches Flüchtlingslager im Nordirak – eingeleitet werden solle. Außerdem sei ein „Sinevizyon“ (Präsentation mittels Projektor) angefordert worden und man hätte sich verabredet, „Kranke zu besuchen“. Dies wertete der Beamte als Beleg dafür, dass Kader-Anweisungen gegeben worden seien.
 
-**Verteidigung: Kein ernsthaftes Ermittlungsverfahren**
+### Verteidigung: Kein ernsthaftes Ermittlungsverfahren
 
 Die Anwältin Antonia von der Behrens fragte, ob es denn weitere Beweise dafür gebe, dass besagtes Handy ständig von Ayaz benutzt worden sei, was der Zeuge verneinte. Weiterhin erklärte H., er habe die türkischsprachige Onlinepräsenz der „Hêzên Parastina Gel“ (Volksverteidigungskräfte, kurz HPG) ausgewertet – allerdings ohne dem Türkischen selbst mächtig zu sein. Er habe recherchiert, ob die bewaffneten Kräfte „Anschläge“ oder „Gefechte“ durchgeführt hätten, konnte aber nicht angeben, ob diese auf türkischem oder irakischem Staatsgebiet stattfanden, da er die Orte, etwa „Kommando-Hügel“, nicht zuordnen konnte.
 
@@ -34,7 +37,7 @@ Nach der Mittagspause erklärte die Verteidigerin Antonia von der Behrens, die G
 
 Im Anschluss wurde noch einige Zeit damit verbracht, dass die Staatsanwaltschaft verschiedene Anträge der Verteidigung ablehnte, auch zum Selbstleseverfahren. Beide Seiten erklärten sich einverstanden, auf den Zeugen [Mustafa Çelik](https://anfdeutsch.com/aktuelles/prozess-in-hamburg-mein-name-ist-amed-20173) zu verzichten. Im Anschluss begann Kenan Ayaz eine umfangreiche Erklärung zu seinem persönlichen Hintergrund vorzutragen. Seine persönliche Geschichte ist beispielhaft für die Grausamkeit, die Kurd:innen seit mehr als einem Jahrhundert ertragen müssen. „Widerstand ist ein anderer Name für das kurdische Überleben“, erklärte Ayaz.
 
-**Widerstand als Tradition**
+### Widerstand als Tradition
 
 So habe sein Großvater verhindert, dass die christlichen Suryoye aus ihrem Dorf im Tur Abdin dem Genozid von 1915 zum Opfer fielen. Später habe der Großvater nach Syrien fliehen müssen, da er am Aufstand von Şêx Seîdê Pîran (Scheich Said) beteiligt gewesen sei. Ayaz‘ Schilderung wurde zur Geschichtsstunde der Region Midyad, die in der nordkurdischen Provinz Mêrdîn (tr. Mardin) liegt. Seine gesamte Familie sei mit dem Wissen des Widerstandes gegen den Genozid an Assyrer:innen und Ezid:innen aufgewachsen, so Ayaz.
 

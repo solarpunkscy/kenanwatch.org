@@ -3,16 +3,17 @@ title: "ZYPERN VERURTEILT DIE ANGRIFF AUF DER KURDISCHE MEDIEN"
 lang: "de"
 translationKey: "trid-815"
 slug: "zypern-verurteilt-die-versorgung-der-kurdischen-medien"
-path: "/de/nachrichten/artikel/zypern-verurteilt-die-versorgung-der-kurdischen-medien"
+path: "/de/nachrichten/zypern-verurteilt-die-versorgung-der-kurdischen-medien"
 date: "2024-04-25 01:45:07"
 categories:
   - "nachrichten"
-  - "artikel"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg"
+featuredImageAlt: "Zwei Berliner Polizisten stehen vor einer Wand mit PKK-Verbot-Plakaten, die Freiheit für Kenan fordern"
 author: "Kenan Observatory"
 wpId: "235099"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg)
+
+![Zwei Berliner Polizisten stehen vor einer Wand mit PKK-Verbot-Plakaten, die Freiheit für Kenan fordern](/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg)
 
 PressereferentPressereferentWir verurteilen die Razzia der belgischen Polizei bei den in Brüssel ansässigen kurdischen Medien „Sterk tv“, „Medya News“ und „The Voice of Kurdistan“ aufs Schärfste. Diese Razzien fanden während der Feierlichkeiten zum „Tag des kurdischen Journalismus“ statt und wurden ohne jegliche Begründung durchgeführt. Es handelt sich um Razzien, die vom türkischen Erdogan-Regime orchestriert werden, um die Kurden in der ganzen Welt zum Schweigen zu bringen.
 
@@ -30,8 +31,7 @@ Wir verurteilen das Schweigen der europäischen Institutionen angesichts des Sch
 
 **Kostis Efstathiou, sozialistischer Abgeordneter für Nikosia**
 
-**Giorgos Koukoumas, AKEL Pressereferent, Abgeordneter **
-****
+**Giorgos Koukoumas, AKEL Pressereferent, Abgeordneter**
 
 **Eleni Theocharous, ehemalige Europaabgeordnete**
 

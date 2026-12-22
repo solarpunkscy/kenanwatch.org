@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "246"
 ---
+
 Kurdish political refugee Kenan Ayas, who was arrested on March 15 at Larnaca airport on the basis of a German arrest warrant on suspicion of membership of a terrorist organisation, namely the Kurdistan Workers' Party (PKK), will remain in custody until Friday. Ayas, who has been living in Cyprus for ten years, has served a 13-year prison sentence in Turkey and is being targeted by Ankara along with other Kurds or Turks in Europe and other parts of the world.
 
 Yesterday's proceedings at the Larnaca District Court were procedural in nature and concerned the approval of legal aid for the 48-year-old Kurd, based, of course, on a report from the Welfare Office, which was summoned on the spot and at the last minute to study Kenan Ayas' request. District Judge Michael Papathanasiou approved the request of the Prosecution and its representative, Vassilis Bisa, for further detention of the Kurdish fighter until Friday.
@@ -22,7 +23,7 @@ He was also given a deadline to give his views on the extradition procedure in G
 
 A demonstration of support for Kenan Agias was held yesterday outside the Larnaca District Court. A group of Kurdish and Cypriot solidarity activists gathered during the proceedings, carrying Kurdish flags and flags with the face of Kurdish leader Abdullah Ocalan. It should be noted that 21 March is a major holiday for the Kurds, that of Nevroz. It is the day when the Kurds and other Mesopotamian peoples celebrate the vernal equinox. For the Kurds, in particular, it is both a national holiday and New Year's Day.
 
-Who is Kenan Ayas
+### Who is Kenan Ayas
 
 The 48-year-old Kurd, who remains unjustly detained in prison, has been very active politically in both Germany and Cyprus since fleeing dictatorial Turkey. There is no presumption of a criminal offence against him, unless the Cypriot judiciary considers the fight for Kurdish freedom to be terrorism. His speeches have been published in major publications, with one of them announced in Hamburg in April 2015. The Kurdish researcher and activist then participated in an international conference, where he gave a speech entitled "Capitalism - Accumulation of Power or Value?".
 

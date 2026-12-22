@@ -9,10 +9,12 @@ categories:
   - "media"
   - "campaigns"
 featuredImage: "/wp-content/uploads/2024/03/h-kenan.jpg"
+featuredImageAlt: "Green Kenan Ayaz Watch graphic with a peace-sign silhouette, binoculars logo, and Cyprus 2023 text"
 author: "Kenan Observatory"
 wpId: "fill-en-234936"
 ---
-![ ](/wp-content/uploads/2024/03/h-kenan.jpg)
+
+![Green Kenan Ayaz Watch graphic with a peace-sign silhouette, binoculars logo, and Cyprus 2023 text](/wp-content/uploads/2024/03/h-kenan.jpg)
 
 [**FireFund**](https://www.firefund.net/kenan)
 
@@ -20,9 +22,9 @@ The ‘Observatory on the Trial of Kenan Ayas’ is undertaking to keep the Cypr
 
 In the summer of 2023, the states of Germany, Turkey and Cyprus colluded in committing yet another crime against the freedom of peoples. The Turkish state ordered Germany to arrest the Kurdish politician Kenan Ayas, a member of the Kurdish Freedom Movement. Kenan is a lawful resident of Cyprus, and the Republic of Cyprus accepted Germany’s request and sent Kenan to stand trial and serve his sentence in Germany.
 
-[KenanWatch](https://kenanwatch.org/) is an initiative established as part of the Cypriot public’s resistance against the decision and the cooperation of the three states. [KenanWatch](https://kenanwatch.org/) comprises Cypriots and Kurds, politicians, activists and lawyers, and its aim is to inform the public in Cyprus, Greece and Turkey about Kenan’s case, in order to prevent the authorities from shrouding the proceedings in secrecy. The objectives of [KenanWatch](https://kenanwatch.org/) are the immediate acquittal of Kenan Ayaz and his return to Cyprus, something which the German authorities have guaranteed regardless of whether Kenan is convicted or acquitted.
+[KenanWatch](/) is an initiative established as part of the Cypriot public’s resistance against the decision and the cooperation of the three states. [KenanWatch](/) comprises Cypriots and Kurds, politicians, activists and lawyers, and its aim is to inform the public in Cyprus, Greece and Turkey about Kenan’s case, in order to prevent the authorities from shrouding the proceedings in secrecy. The objectives of [KenanWatch](/) are the immediate acquittal of Kenan Ayaz and his return to Cyprus, something which the German authorities have guaranteed regardless of whether Kenan is convicted or acquitted.
 
-However, [KenanWatch](https://kenanwatch.org/) does not limit itself to providing information and carrying out online work. Its lawyers travel regularly to Hamburg, where Kenan is on trial, together with members of [KenanWatch](https://kenanwatch.org/) and other social supporters. This is to give Kenan strength, to maintain the international nature of the struggle and the international dimensions of the case, and to demonstrate to the German authorities that Cypriot society wants Kenan to be free and to return home. The Hamburg court tried to bankrupt us by cancelling, rescheduling or adding further hearings.
+However, [KenanWatch](/) does not limit itself to providing information and carrying out online work. Its lawyers travel regularly to Hamburg, where Kenan is on trial, together with members of [KenanWatch](/) and other social supporters. This is to give Kenan strength, to maintain the international nature of the struggle and the international dimensions of the case, and to demonstrate to the German authorities that Cypriot society wants Kenan to be free and to return home. The Hamburg court tried to bankrupt us by cancelling, rescheduling or adding further hearings.
 
 Using our own money, through solidarity concerts and with the help of the Kurdish solidarity movement, we have so far covered a large portion of the costly journeys between Cyprus – Hamburg. However, this is not enough, and we have other very important trials ahead of us – perhaps the last ones.
 

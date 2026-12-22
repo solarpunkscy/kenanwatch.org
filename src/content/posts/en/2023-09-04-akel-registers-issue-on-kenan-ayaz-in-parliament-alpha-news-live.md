@@ -9,10 +9,12 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/09/deafult-featured-image.jpg"
+featuredImageAlt: "A mostly blank white field with a small cropped fragment of a poster along the top edge"
 author: "Kenan Observatory"
 wpId: "295"
 ---
-![ ](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
+
+![A mostly blank white field with a small cropped fragment of a poster along the top edge](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
 
 AKEL is registering the issue of the management of the Kenan Ayaz case for debate in Parliament, according to a statement on Sunday morning.
 

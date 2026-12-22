@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "145"
 ---
+
 As we gather - even us few - every two or three days and demonstrate in the streets and squares of Nicosia...
 
 As your relatives and friends camp outside the Supreme Court with their souls in their mouths and the rain lashing them, waiting...

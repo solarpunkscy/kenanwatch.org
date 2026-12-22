@@ -8,10 +8,12 @@ date: "2025-09-12 21:48:51"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2024/09/kenankenan.jpeg"
+featuredImageAlt: "Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera"
 author: "Kenan Observatory"
 wpId: "236035"
 ---
-![ ](/wp-content/uploads/2024/09/kenankenan.jpeg)
+
+![Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera](/wp-content/uploads/2024/09/kenankenan.jpeg)
 
 Das Beobachtungszentrum für den Prozess von Kenan Ayaz nimmt die jüngsten Entwicklungen im Verfahren mit Zufriedenheit zur Kenntnis. Wir müssen dem Justizminister Anerkennung zollen für seine koordinierten und wirksamen Maßnahmen, dank derer die Verpflichtung zur Überstellung von Kenan zur Verbüßung seiner Strafe in Zypern umgesetzt wird.
 

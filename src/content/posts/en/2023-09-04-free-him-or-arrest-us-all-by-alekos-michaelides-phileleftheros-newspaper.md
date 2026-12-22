@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "276"
 ---
+
 For four hours he spoke before the courtroom of the Larnaca District Court. He did not tire, carrying stamina from the mountains of Kurdistan. He did not break down, he knows that his struggle is just, he knows that others are in prison, others have died, others experience the fascist axe of the Turkish regime every day. He spoke for four hours, trying to convince the president of the Larnaca District Court that his persecution is political, that the history of Kurdistan is the history of people fighting for freedom, independence, their social emancipation. That here, we had to understand better this continuous and great struggle, we had to understand, as children of EOKA, why the Turkish genocidaires call them terrorists.
 
 He insisted and insists: Germany and Turkey have cooperated and are cooperating flawlessly, with the aim of convicting Kurds and Kurdish people, without criminal acts, suspected of political action for Kurdish freedom. Within four hours, he has provided evidence that proves the excellent relationship between the Erdogan regime, not only with the German leadership, but directly with the judicial authorities of this otherwise European country. He explained that the Kurds are victims of a Turkish-German understanding, which was confirmed in July 2022, when the heads of the German prosecution authorities visited Turkey. They saw Erdogan, the Minister of Justice, signed a memorandum and intensified the hunt for dozens of Kurds.

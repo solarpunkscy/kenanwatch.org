@@ -9,14 +9,16 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/05/4-scaled.jpg"
+featuredImageAlt: "A street protest crowd carries yellow flags with Kenan Ayaz's portrait and a banner against extradition and for democracy"
 author: "Kenan Observatory"
 wpId: "233485"
 ---
-![ ](/wp-content/uploads/2023/05/4-scaled.jpg)
+
+![A street protest crowd carries yellow flags with Kenan Ayaz's portrait and a banner against extradition and for democracy](/wp-content/uploads/2023/05/4-scaled.jpg)
 
 After one and a half month from his meeting with his defence attorney in the Hamburg maximum security prison, we have received a letter written by Kenan on the day of his meeting with Mr. Efstathiou.
 
-The letter follows:
+### The letter follows:
 
 Today I met with my defense lawyer Efstathiou. In this sense, I would like to express my gratitude to the people of Cyprus. The people of Cyprus have fulfilled their humanitarian and conscientious responsibilities by protecting their historical values. We share a common pain with the people of Cyprus. Speaking of suffering, today is also the anniversary of the September 6-7 massacre. It has been 68 years since the September 6-7 massacre. In fact, September 6-7 is not just a massacre. It is also the date when the occupation of Cyprus was started. There is not much connection with this in history, but on the occasion of today, I would like to state that I have reached this point as a result of my concentrations in recent days. Of course, I would also like to point out the historical reasons for this and how the occupation mentality was revealed.
 
@@ -30,13 +32,9 @@ The start of the invasion of Cyprus was given with the September 6-7 massacre. S
 
 Although it has been a long time since the massacre in Istanbul, in which the property of non-Muslim peoples, especially Greeks, Armenians and Jews, was looted, many people were massacred and hundreds of women were raped, it is still fresh in the memory.
 
-
-
 The Istanbul Express newspaper, which was known to be close to the state at the time, sparked the attacks with a provocative news article stating that "A bomb was thrown at Atatürk's house in Thessaloniki by the Greeks". The newspaper, which had a circulation of around 20,000, published a second edition with the headline "Our Atatürk's house was bombed" two hours before the events started and 290,000 copies of the newspaper were sold that day. Members of the "Cyprus is Turkish Association", which was organized against non-Muslims at the time, distributed the newspaper throughout Istanbul and prepared the ground for a massacre against non-Muslims.
 
 Subsequently, on September 6-7, thousands of people, provoked and inflamed, took to the streets with picks, axes and sticks and looted non-Muslim homes and businesses, spreading from Beyoğlu, the starting point of the events, to Kurtuluş, Şişli, Nişantaşı, Eminönü, Fatih, Balat, Eyüp, Bakırköy, Yeşilköy, Ortaköy, Arnavutköy, Bebek, Kadıköy, Kuzguncuk and Çengelköy, where Greeks lived in large numbers. The incidents, which the security forces merely watched but did not intervene, gradually grew.
-
-
 
 According to official sources, 4,214 houses, 1004 workplaces, 73 churches, 1 synagogue, 2 monasteries, 26 schools were destroyed. Tens of people lost their lives. Hundreds of people were injured. Hundreds of women were raped.
 

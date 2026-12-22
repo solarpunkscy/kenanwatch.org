@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/11/kenan-olan.jpg"
+featuredImageAlt: "Kenan Ayaz sitzt im Gerichtssaal und hebt das Friedenszeichen, hinter einer Glasscheibe sind Zuschauer zu sehen"
 author: "Kenan Observatory"
 wpId: "235967"
 ---
-![ ](/wp-content/uploads/2023/11/kenan-olan.jpg)
+
+![Kenan Ayaz sitzt im Gerichtssaal und hebt das Friedenszeichen, hinter einer Glasscheibe sind Zuschauer zu sehen](/wp-content/uploads/2023/11/kenan-olan.jpg)
 
 **PRESSEMITTEILUNG | DEUTSCHLAND MUSS SEINE ROLLE BEI DER TRANSNATIONALEN UNTERDRÜCKUNG KURDISCHER AKTIVISTINNEN UND AKTIVISTEN BEENDETEN – UND KENAN AYAZ ZURÜCKGEBEN**
 
@@ -25,36 +27,26 @@ Trotz der offiziellen Zusicherung durch die Bundesanwaltschaft Deutschlands im J
 **Beobachtungsstelle zum Verfahren gegen Kenan Ayaz**
 
 Die Beobachtungsstelle zum Verfahren gegen Kenan Ayaz beobachtet und dokumentiert alle Entwicklungen rund um die Verfolgung, Verurteilung und fortgesetzte Inhaftierung des kurdischen politischen Flüchtlings in Europa.
-
 Kenan Ayaz, als politischer Flüchtling in der Republik Zypern anerkannt, ist Ziel politischer Verfolgung und transnationaler Unterdrückung. Sein Verfahren und seine Verurteilung in Deutschland – insbesondere die rechtswidrige Verzögerung seiner Rückführung nach Zypern trotz der Zusagen Deutschlands – stellen Verstöße gegen das EU-Recht, eine Verletzung der Rechte von Flüchtlingen und eine Gefahr für die politische Meinungsfreiheit der Kurdinnen und Kurden in Europa dar.
 
-**Die Beobachtungsstelle dokumentiert:**
+### Die Beobachtungsstelle dokumentiert
 
 - Den Verlauf des Falls
-
-
 - Rechtliche und politische Unregelmäßigkeiten
-
-
 - Die Rolle europäischer Institutionen und Regierungen
-
-
 - Die dringende Notwendigkeit der sofortigen Rückführung von Kenan Ayaz nach Zypern
-
 
 Der Fall Kenan Ayaz ist kein Einzelfall. Er ist Symptom einer tiefergehenden europäischen Krise: der gezielten Kriminalisierung kurdischer Aktivistinnen und Aktivisten durch juristische und polizeiliche Instrumente.
 
 Die Beobachtungsstelle steht für Wahrheit, Transparenz und Freiheit.
 
-**Die zypriotische Gesellschaft fordert Gerechtigkeit**
+### Die zypriotische Gesellschaft fordert Gerechtigkeit
 
 Die zypriotische Gesellschaft, das Parlament und breite demokratische Kräfte fordern die unverzügliche Rückführung von Kenan Ayaz nach Zypern, wie es in den Bedingungen der Auslieferung vorgesehen war.
 
 **Abgeordneter Giorgos Koukoumas** brachte die Angelegenheit durch eine schriftliche Anfrage an den Justizminister ins Parlament ein und forderte Aufklärung über den fortwährenden Verstoß gegen die Auslieferungsbedingungen sowie das unerklärliche Zögern der deutschen Behörden bei der Rückführung von Kenan Ayaz nach Zypern.
 
 Die Anfrage und die Antwort des Ministers sind unter folgendem Link verfügbar:
-**Hier ansehen**
-
-https://www.kenanwatch.org/wp-content/uploads/2025/08/German-question-of-koukoumas.pdf
+[Hier ansehen](/wp-content/uploads/2025/08/German-question-of-koukoumas.pdf)
 
 **Kenan Ayaz bittet nicht um Gnade. Seine Rückführung nach Zypern ist keine Frage des guten Willens – sie ist eine rechtliche Verpflichtung, die manche aus politischem Kalkül ignorieren. Und eine Gerechtigkeit, die sich verspätet, ist keine Gerechtigkeit – sie ist Mittäterschaft.**

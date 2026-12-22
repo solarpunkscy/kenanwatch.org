@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/06/peace.jpg"
+featuredImageAlt: "Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them"
 author: "Kenan Observatory"
 wpId: "235655"
 ---
-![ ](/wp-content/uploads/2024/06/peace.jpg)
+
+![Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them](/wp-content/uploads/2024/06/peace.jpg)
 
 ## The State Security Senate obviously wants to end the trial against Kenan Ayaz before the Hamburg Higher Regional Court as quickly as possible, and requests by the defence for further evidence are consistently rejected.
 

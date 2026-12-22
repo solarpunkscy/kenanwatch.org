@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2024/06/peace.jpg"
+featuredImageAlt: "Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult"
 author: "Kenan Observatory"
 wpId: "235408"
 ---
-![ ](/wp-content/uploads/2024/06/peace.jpg)
+
+![Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult](/wp-content/uploads/2024/06/peace.jpg)
 
 ## Federal Public Prosecutor demands 4 years and 6 months imprisonment for Kenan Ayas
 

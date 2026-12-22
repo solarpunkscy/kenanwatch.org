@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-435"
 ---
+
 Schreiben an die Justizministerin Anna Koukkidou-Prokopiou, in dem sie sie auffordern, Stellung zum Schicksal des kurdischen Kämpfers Kenan Ayas zu beziehen, wurde von den Abgeordneten George Koukoumas, Kostis Efstathiou, George Perdikis und Eleni Theocharous versandt; darin prangern sie zugleich an, dass das Ministerium mit beispiellosem Eifer gehandelt habe, um die türkische Darstellung vor Gericht zu untermauern.
 
 Gleichzeitig weisen sie darauf hin, dass die Ministerin keinerlei Mitgefühl oder gar Interesse am Schicksal bzw. am Gesundheitszustand des Betroffenen gezeigt habe, und betonen, dass sich dessen Gesundheitszustand in den letzten 24 Stunden verschlechtert habe, da er sich bereits am neunten Tag seines Hungerstreiks befindet.
@@ -20,9 +21,9 @@ Die vier wiesen Frau Koukkidi-Prokopiou darauf hin: „Sie hätten die Aussetzun
 
 „Wir erinnern Sie an Ihre Pflicht als Justizministerin und daran, dass Sie einem Ministerium vorstehen, das sich mit den Menschenrechten, dem demokratischen Charakter unserer Gesellschaft und dem Funktionieren der Rechtsstaatlichkeit befasst, unabhängig von der Herkunft oder Staatsangehörigkeit jeder in Zypern ansässigen Person“, betonen sie.
 
-Der Brief selbst:
+### Der Brief selbst:
 
-„Sehr geehrte Frau Ministerin
+### „Sehr geehrte Frau Ministerin
 
 wir senden Ihnen diesen offenen Brief, in dem wir Sie auffordern, Ihr Schweigen über das Schicksal und das Leben des kurdischen Kämpfers Kenan Ayas endlich zu brechen, der seit Monaten aufgrund eines Europäischen Haftbefehls im Zentralgefängnis inhaftiert ist, um nach Deutschland überstellt zu werden. Wie Ihnen wohlbekannt ist, fordern die deutschen Behörden unter dem Vorwand falscher Anschuldigungen gegen ihn wegen seiner Beteiligung an terroristischen Organisationen (siehe kurdische Organisationen) seine Auslieferung nach Deutschland, wobei die unmittelbare Gefahr besteht, dass er anschließend an die türkischen Behörden ausgeliefert wird, wo er mit Sicherheit einer unmenschlichen, erniedrigenden Behandlung ausgesetzt sein wird, wobei auch sein Tod in einem türkischen Gefängnis nicht ausgeschlossen ist.
 
@@ -32,7 +33,7 @@ Kenan Ayas befindet sich, wie Ihnen offensichtlich bekannt ist, bereits im 9. Ta
 
 Sie könnten und können entweder die Aussetzung oder Einstellung seines Strafverfahrens veranlassen oder anordnen oder anweisen, dass seine vorläufige Freilassung bis zur Entscheidung des Berufungsgerichts angeordnet wird. Wir erinnern Sie an Ihre Pflicht als Justizminister und daran, dass Sie einem Ministerium vorstehen, das sich mit den Menschenrechten, dem demokratischen Charakter unserer Gesellschaft und dem Funktionieren der Rechtsstaatlichkeit befasst, unabhängig von der Herkunft oder Staatsangehörigkeit jeder in Zypern ansässigen Person.
 
-Mit freundlichen Grüßen
+### Mit freundlichen Grüßen
 
 George Koukoumas, Abgeordneter der AKEL
 

@@ -9,10 +9,12 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/09/23.4_kenan.original.jpg"
+featuredImageAlt: "Protesters hold a black and yellow banner with Kenan Ayaz's portrait and Greek slogans calling for his freedom"
 author: "Kenan Observatory"
 wpId: "257"
 ---
-![ ](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
+
+![Protesters hold a black and yellow banner with Kenan Ayaz's portrait and Greek slogans calling for his freedom](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
 
 The Kurdish political refugee Kenan Ayas, who has been in detention since March 15, due to a German arrest and extradition warrant for suspected membership in a terrorist organization, sent a message to the Cypriot people in the past few days. Ayas sends his greetings, love and respect to all those who sent messages of solidarity and support and describes his own "Odyssey" from Kurdistan and his imprisonment by the Turkish occupation state until his arrest at Larnaca airport.
 

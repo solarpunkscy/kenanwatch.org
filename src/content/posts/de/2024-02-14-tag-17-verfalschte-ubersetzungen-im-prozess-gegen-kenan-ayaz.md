@@ -8,11 +8,13 @@ date: "2024-02-14 18:27:00"
 categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
-featuredImage: "/wp-content/uploads/2024/04/peace.jpg"
+featuredImage: "/wp-content/uploads/2024/06/peace.jpg"
+featuredImageAlt: "Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult"
 author: "Kenan Observatory"
 wpId: "235657"
 ---
-![ ](/wp-content/uploads/2024/04/peace.jpg)
+
+![Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult](/wp-content/uploads/2024/06/peace.jpg)
 
 ## Der Staatsschutzsenat möchte den Prozess gegen Kenan Ayaz vor dem OLG Hamburg offensichtlich so schnell wie möglich beenden, Anträge der Verteidigung auf weitere Beweiserhebung werden konsequent abgelehnt.
 
@@ -25,5 +27,4 @@ Nachdem das Gericht keinerlei stichhaltigen Beweise für die Anklage hat, geht e
 Die Verteidigerin Antonia von der Behrens widersprach in einem Antrag der Verwertung vieler der im Selbstleseverfahren eingeführten Akten. Beispielsweise werde beim Vergleich der LKA-Zusammenfassungen und der BKA-Übersetzungen deutlich, dass der LKA-Übersetzer verfälschend zusammengefasst habe, indem er immer dann, wenn vermeintlich von einem höherer Kader die Rede war, „Genosse“ geschrieben hat, und zwar auch dann, wenn dieses Wort gar nicht gefallen sei. Hingegen habe er die tatsächlichen Anreden mit „Genosse“ weggelassen, wenn es sich bei den Gesprächspartnern vermeintlich um Personen ohne bzw. mit einer niedrigen Funktion handelte. Die Übersetzung von „arkadaş“ [Freund/Freundin] mit „Genosse“ wurde hierbei noch nicht einmal moniert.
 
 Die Verteidigung hat seit vielen Verhandlungen scharf kritisiert, dass die angeblichen Beweise gegen Kenan Ayaz der Öffentlichkeit nicht zugänglich sind. Wie wichtig dies wäre, zeigt das Beispiel dieser verfälschten Übersetzungen. Dabei handelt es sich um mehr als 30 Aktenordner, die im Selbstleseverfahren eingeführt wurden. Die Öffentlichkeit habe so keine Kontrollfunktion über die Beweislage, kritisieren Prozessbeobachter:innen.
-
 Der Prozess gegen Kenan Ayaz wird am Freitag, dem 16. Februar, um 13 Uhr fortgeführt. Weitere Termine sind am 26. Februar, 11., 12. und 13. März sowie 17.,19. und 24. April.

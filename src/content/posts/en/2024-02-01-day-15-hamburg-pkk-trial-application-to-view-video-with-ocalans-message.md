@@ -9,26 +9,28 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/05/3-scaled.jpg"
+featuredImageAlt: "A yellow flag printed with Kenan Ayaz's portrait is carried through a street march with more yellow flags"
 author: "Kenan Observatory"
 wpId: "235628"
 ---
-![ ](/wp-content/uploads/2023/05/3-scaled.jpg)
+
+![A yellow flag printed with Kenan Ayaz's portrait is carried through a street march with more yellow flags](/wp-content/uploads/2023/05/3-scaled.jpg)
 
 ## The PKK trial against Kurdish activist Kenan Ayaz has continued in Hamburg. The defence filed a motion to show the video of the 2013 Newroz Festival in Amed with Abdullah Öcalan's message.
 
 After three main hearing days in the trial against Kenan Ayaz for membership of the PKK were cancelled due to the rail strike, the trial continued on Wednesday at Hamburg Higher Regional Court. The main motions filed by the defence, such as the self-reading procedure, were rejected and new ones were introduced - including a video of the 2013 Newroz Festival in Amed (tr. Diyarbakır), at which a letter from Abdullah Öcalan on the peace process that had begun at the time was read out.
 The court chairwoman Wende-Spohrs opened the 15th day of the main trial by rejecting the defence's objection to the self-reading procedure. Objections to this order had already been lodged several times in the past. Kenan Ayaz's Cypriot defence lawyer, Efstathios C. Efstathiou, had also criticised this on several occasions with regard to the particularly high level of interest in information on the part of the Cypriot public. The self-reading procedure is a common procedure in PKK trials in Germany in order to be able to convict the defendants in a streamlined manner. Documents that are introduced in self-reading proceedings in accordance with Section 249 (2) of the Code of Criminal Procedure are not read out in the public main hearing, but only by the court and the parties to the proceedings. The public therefore does not have the opportunity to take note of their content.
 
+### Motions on past judgements and the ongoing KCK proceedings
 
-**Motions on past judgements and the ongoing KCK proceedings**
 The motions filed by the defence in the further course of the proceedings, among others, refer to the statement by Kenan Ayaz on the one hand and to the statements made by the expert witness Dr Seufert on the other. Firstly, the reading of documents and a newspaper article was requested.
 The first document to be read is the judgement of 6 October 2009 from Erzurum, in which Kenan Ayaz was acquitted of the charge of membership of the PKK. In 1995, he was sentenced to 15 years in prison, of which he served eleven years and three months, on the basis of a statement made by a third party under torture and a signature of Ayaz, which he also signed under torture and which he recanted in court.
 The public prosecutor's office lodged an appeal against the acquittal in 2013. It was requested that the appeal decision be read out, with which the appeal was only rejected four years later, in 2013.
 The third document to be read is a main hearing transcript from a separate part of the KCK main proceedings from the beginning of 2022. It shows that Kenan Ayaz, among others, is wanted and that the court has sent a letter to the Directorate General for International Law and the European Union in this regard. It is not known whether the defendants, including Ayaz, are already wanted internationally. However, according to the defence, this must be assumed.
 In the grounds for the motion, reference was made to the hearing of the expert witness Dr Seufert. He had stated that the KCK proceedings criminalised Kurdish civil society in its entirety - regardless of whether the people were actually members of the PKK or, for example, active as trade unionists and environmentalists. The aim of the proceedings was to destroy the structures of Kurdish civil society that had been built up with a view to the peace process and the period of peace.
 
+### Newroz 2013: ‘A new era is finally beginning ...’
 
-**Newroz 2013: ‘A new era is finally beginning ...’**
 In order to supplement and deepen the information provided by the expert witness Dr Seufert and in view of Kenan Ayaz's statement on his personal circumstances, the defence requested that a video of the 2013 Newroz celebration in Amed be shown at the main hearing. That year's celebration is of particular significance as it marked the official start of peace negotiations with the Turkish government. The latter ended that process in July 2015, with the defence describing what can be seen in the video to be shown:
 A large square where around one million people celebrate Newroz. A peaceful and festive atmosphere emanates from the square. Many are wearing traditional clothing, dancing and singing. In view of the probably one million participants, the Kurdish movement can be described as a popular movement.
 There are also a number of flags on display, some with a picture of Abdullah Öcalan, others are PKK flags and still others bear the Kurdish colours. The stage programme is characterised by music and speeches. Finally, the reading of a letter from Abdullah Öcalan is announced, which is greeted with great cheers. The expert witness Dr Seufert had briefly reported on the letter read out by Öcalan in a hearing, which is why the defence sees the video as supplementary evidence.
@@ -47,15 +49,13 @@ To make this tangible, the defence recited excerpts of Öcalan's message, in whi
 
 <iframe src="https://www.youtube.com/embed/T1KRLDZ4_Fs" title="YouTube video" allowfullscreen></iframe>
 
-
 According to the defence, the content of Abdullah Öcalan's letter, which Dr. Seufert had also mentioned, ‘can be used to prove the profound ideological and political reorientation of the PKK since 2005 and thus also to refute the construct of the accusation of an alleged continuity of the ideological foundation and goals of the PKK, which has been drawn from 1978 to the present day, and to show that there has been a permanent departure from the goal of a Kurdish state of its own to be enforced by force of arms.’
 
+### Motions on the assessment of Turkish invasions under international law
 
-**Motions on the assessment of Turkish invasions under international law**
 In a further motion, the defence also referred to statements made by expert witness Dr Seufert concerning the Turkish invasions in Rojava and northern Iraq and thus the territory of Turkey's sovereign neighbouring states. It is striking that the invasions were trivialised by Turkey and described as ‘operations’. Turkish attacks were cited that were carried out before and during the alleged period of Kenan Ayaz's offence. For example, the ‘Operation Euphrates Shield’, which was carried out from 24 August 2016 to March 2017. The focus here was on Syrian areas west of the Euphrates. Ostensibly, the aim was to fight IS. However, the actual aim was to expel the Kurdish population and establish a ‘security strip’. The city of Afrin and the surrounding region were captured in ‘Operation Olive Branch’ in January 2018. ‘Operation Peace Spring’ began on 9 October 2019. During this operation, areas east of the Euphrates were attacked in order to establish a 30-kilometre-wide security strip as part of the expulsion of the Kurdish population. Finally, reference was made to the attacks on the areas controlled by the PKK in northern Iraq under the operation designation ‘Claw’, which have been taking place since 2019, especially in spring.
 For the assessment under international law, the defence requested that expert reports from the Bundestag's Scientific Service be read out. These should serve to supplement and deepen the information provided by Dr Seufert, which would show gaps in knowledge. However, he had already pointed out that the Iraqi central government had protested against the Turkish invasions and had not given its approval for them. This was relevant to the decision in so far as the invasions concerned the alleged period of Kenan Ayaz's offence. They also show that the PKK defended itself in northern Iraq against attacks by the Turkish military that violated international law.
 The trial day ended with the announcement of amended and supplemented dates. The 5th, 8th and 12th of February were cancelled due to the self-reading procedure. The next trial date is 6 February 2024. The trial observers left the courtroom to applause of solidarity.
-
 
 Further trial dates, 9:30 a.m. (any deviations can be found in the respective date announcement), Hamburg Higher Regional Court (Sievekingplatz 3), Room 237:
 Tuesday, 6.2.2024
@@ -75,7 +75,9 @@ Kenan Ayas
 Hamburg remand centre
 Holstenglacis 3
 20355 Hamburg
-You can donate to:
+
+### You can donate to:
+
 Rote Hilfe e.V. OG Hamburg
 Keyword: Free Kenan
 IBAN: DE06200100200084610203

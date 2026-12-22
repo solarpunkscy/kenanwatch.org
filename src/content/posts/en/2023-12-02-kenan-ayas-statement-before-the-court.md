@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass"
 author: "Kenan Observatory"
 wpId: "234235"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Dear court, dear representatives of the public prosecutor's office, dear friends, dear public,
 
@@ -34,7 +36,7 @@ An environment was created in which saying "I am Kurdish" was synonymous with be
 
 It is a bitter consequence that Kurds who fight for their existence and resist are labeled as terrorists. But if they do not stand up for their rights and remain silent, even worse things will happen to them. This is exactly the situation in which one is trapped or has fallen into a trap. The Kurds are not allowed to engage in politics, struggle or peace. It is very difficult to live as a Kurd. In short, the Kurdish people are an innocent people under the hegemony of nation states who have been brought to the brink of extinction through numerous massacres, occupation, colonization, assimilation, genocide and forced integration in an environment of constant wars.
 
-**I am a son of this people**
+### I am a son of this people
 
 I am a son of this people and without its history, my history cannot be understood. I have written down my story as best I could under the difficult conditions of detention in the prison in Hamburg, from my birth to my settlement in Cyprus. Of course, these are only a few highlights, otherwise I would have to write for days about the torture and humiliation in police custody and prisons in Turkey, but also about the solidarity among political prisoners, the successful resistance in prisons, the friends who tell people their stories and the hope for a peaceful future.
 
@@ -54,7 +56,7 @@ Even if these are outdated categories for me, it is important for the history of
 
 My parents, Vesila and Yusuf, have eight children, six boys and two girls. I am the seventh child in the family and therefore the second youngest. After we moved from the village to the city, we were doing quite well economically. My father ran a store in Midyat and we also had the fields in the village. We children were brought up with stories about my grandfather and respect for other religions, especially the Assyrians. That was part of my family's identity, just as being Kurdish was a natural part of it.
 
-**The first big shock of my life**
+### The first big shock of my life
 
 Shortly after the fascist military coup on September 12, 1980, I started elementary school in Midyat. Days before, I had been preparing to go to school with great excitement, just waiting for school to start. I couldn't sleep for excitement and went there hours before the school opened, I was excited and full of anticipation to finally be able to learn. But these feelings quickly gave way to a big shock. I didn't understand the language the teacher spoke. It was not the language spoken in my family, by my immediate neighbors, by the Assyrian and Mihalm children we played with on the street. This language was a foreign language, this language was Turkish. This beginning of my school career with a language that was completely incomprehensible and unknown to me had a devastating effect on me. It was the first big shock of my life, perhaps even the first trauma.
 
@@ -72,7 +74,7 @@ In the early 1990s, countless village guards were deployed in our area. With the
 
 My parents were very afraid for us because of the ever worsening situation. They thought that, like my father, we would soon be arrested on every occasion; they also didn't want us to come into contact with politics too much. That's why they sent my younger brother, me and an older brother to the tourist resort of Alanya in 1990. My older brother, who lived in Sweden, had bought a small hotel there with a partner and was running it. I went to high school in Alanya and helped out in the hotel.
 
-**The fascists attacked our houses and workplaces**
+### The fascists attacked our houses and workplaces
 
 Alanya was a district where the racists were very strong. Many poor Yörük nomads live there, among whom the fascist MHP was very well organized. The Kurds living in Alanya were mainly displaced people from the Kurdish areas whose livelihoods had been destroyed there. Some of them settled in Alanya as petty traders, had stores or snack bars and also tried to gain a foothold in the tourism industry. This was exploited by state propaganda to stir up a mood against the Kurds, stirring up envy and instilling fear in the population that the Kurds were harming tourism. Seemingly spontaneously, but as if on cue, there were attacks on Kurds and Kurdish businesses. And in everyday life we were marginalized and treated disparagingly. I often sat with Kurdish construction workers and heard their difficult stories, their worries and how inferior they were treated on the building sites. All the racism was also aimed at taking over the Kurds' businesses and preventing them from earning money in the tourism sector.
 
@@ -92,7 +94,7 @@ The reason for our arrest was the statement of a person called Mehmet Tuncay. Th
 
 At some point in custody, I learned that this person had previously been arrested himself and had not been able to withstand the severe torture. In order to stop the torture, he said what the police wanted to hear, especially about who among the Kurds was supposed to belong to the PKK. This Mehmet Tuncay, who was a Kurd himself, even incriminated people he had only greeted once. It is said that dozens of people were arrested because of his statements; the police even went with him to places and had supposedly political Kurds shown to them. Everyone talked about him, everyone was confronted with him, one after the other.
 
-**We were tortured beyond description**
+### We were tortured beyond description
 
 Before they started torturing me, they opened my eyes and asked me if I recognized him. I said yes, I knew him, he came to our hotel with my friend, so I knew him. Tuncay, on the other hand, claimed that he had come to Alanya, to this small district, to establish a PKK organizing committee and that he had assigned me to the Alanya district committee, where I had been for two months. I said no, he's lying, he's making it up, I wasn't on any committee. But they didn't believe me and started to torture me and my brother.
 
@@ -114,7 +116,7 @@ Later I heard that police officers had come and tried to question Tuncay further
 
 I heard other people's stories in Buca prison, what happened to them. It was horrible. For example, they detained several Kurdish men who, although they had never left their village and could neither read nor write, were held responsible for the protests in many of Turkey's major cities. They forced them to sign all kinds of statements under torture. Since they couldn't write, they had them sign the papers by pressing their thumbs on the paper like a seal. I know many people I met in prison who were sentenced to life imprisonment for statements obtained in this way.
 
-**1993 was a decisive year **
+### 1993 was a decisive year
 
 1993, the year of our arrest, was a decisive year politically. Our entire region and the lives of the Kurds were turned into hell. At the beginning of 1993, President Turgut Özal had seen the horrors of war and realized that Turkey was in a deep crisis. Özal sought a peaceful reorganization of Kurdish-Turkish relations. More than anyone else, he expressed why a dialog was necessary and why a solution was vital for both sides; he approached this solution like a wise man.
 
@@ -138,7 +140,7 @@ Women were systematically raped during this time. Children were deprived of thei
 
 This gang, which has taken over the international drug and arms business, money laundering, human trafficking and all other illegal businesses, did not want the Kurdish issue to be solved. This is one of the most important reasons why the Kurdish issue has not been solved. With the rhetoric of terrorism and under the name of anti-terrorism struggle, the region was kept in chaos and these dirty crimes were managed with the cadre, means and institutions of the state. Therefore, they had to construct terrorists again and again. State terrorism secured these areas by portraying the Kurds, the Kurdish movement, the intellectuals and the institutions as terrorists. Even those who only thought about solving the problem, let alone wanted to solve it, were declared terrorists and punished with harsh methods of violence. During the period when Tansu Çiller was Prime Minister, they divided a loot of 20 billion dollars among themselves. This has been proven with documents. You can read these facts in the minutes of the parliamentary commission of inquiry.
 
-**It was sad and infinitely painful**
+### It was sad and infinitely painful
 
 Let's come back to my story. I spent two years in Buca prison in this atmosphere. It was terrible. There were physical attacks every day. They wanted to scare people, to break them. Soldiers entered the wards under the pretext of having to search them and scattered our belongings. They mixed our salt and sugar, they mixed rice and lentils, they tore our clothes. Torture had become an everyday thing. They tortured us especially on the way to and from court. That's why no one wanted to go to the court hearings anymore, because everyone was afraid of the transportation. The people were very poor, they and their families were in a very bad way.
 
@@ -152,7 +154,7 @@ Diyarbakır prison was the epitome of hell for everyone at the time. After the f
 
 Thus, a new trauma was added to the traumas I had experienced in Aydın prison. I heard from these old prisoners what had happened to them in the military prison and I saw the traces of inhuman brutality. I had heard about the events in Diyarbakır, read about them in books. But seeing and hearing the people themselves was something else. It was shocking for me, it was sad and infinitely painful.
 
-**But there was also incredible solidarity among the prisoners**
+### But there was also incredible solidarity among the prisoners
 
 The conditions in Aydın prison were not the same as those in Diyarbakır prison, but we - the Kurdish political prisoners - were systematically abused and tortured and they tried to re-educate us as Turks. We had to fight for little things in order to survive there. Whenever another prisoner was taken away to be tortured or even killed under torture, we would go on hunger strike. During the time in Aydın, we learned that at the end of 1995, in Buca prison, where I had been imprisoned for two years, gendarmes and soldiers had attacked political prisoners who were defending their basic human rights; three prisoners were killed and dozens were seriously injured. In 1996, we learned about a prison massacre in Diyarbakır, where ten prisoners were killed by special forces with metal rods and dozens were seriously injured. In 1999, ten prisoners were tortured to death with direct shots to the heart and head in Ulucanlar Prison in Ankara. Every day I was in prison, there were news reports of death and torture. But there was also incredible solidarity among the prisoners.
 
@@ -160,7 +162,7 @@ However, we not only heard reports of horrific treatment in various prisons from
 
 These stories made me, as a young Kurd, want to read as much as I could about Kurdish history in prison and educate myself. Despite all the brutality and torture in prison, the political prisoners were still housed in large communal cells and we were able to build up our own small book collections there as an achievement of the prisoners' resistance. I learned how the Kurds had been colonized in the 19th and 20th centuries when the world was redivided and rebuilt. I tried to understand why the existence of a working people, whose settlement area is called the cradle of civilization, could become a contentious issue, where the debate of whether the Kurds existed as a people or not originated.
 
-**I am still looking for answers**
+### I am still looking for answers
 
 Why was the existence of the Kurds denied? Many peoples in history have been victims of genocide and genocidal endeavors. But was the existence of these peoples up for debate? The struggle of the Kurds in the last century was more a struggle for protection and recognition of their existence than a struggle for freedom. It was a struggle to end the debate about whether Kurds exist at all. How could a people be put in such a situation in the first place? I was looking for an answer to that and other questions about why the mere existence of a people, their demand for recognition and for freedom, could be presented as the greatest crime. I am still searching for these answers.
 
@@ -170,7 +172,7 @@ In Bursa prison, I witnessed the great atrocity committed by the state on Decemb
 
 I had been in Bursa prison for about six years at the time and there were only a few months to go before I was released. In those years, the prisoner was transferred to a smaller prison closer to the family upon request if there was less than a year left before the end of the sentence. I had five or six months left. Nevertheless, I was not sent to the prison in the Derik district of Mardin, near my family, but was released from Bursa prison in November 2004.
 
-**I looked forward to the light at the end of the tunnel with great enthusiasm**
+### I looked forward to the light at the end of the tunnel with great enthusiasm
 
 After my release, I had to take care of my treatment for a long time. The torture, the abuse and the long imprisonment had left considerable marks on me, which only slowly improved with treatment and proper nutrition.
 
@@ -182,7 +184,7 @@ However, it was important to me that solution-oriented talks were on the agenda 
 
 It is important for me to emphasize this: The Kurds are not asking for much, they just wanted their identity to be recognized, they wanted to be able to speak their language freely and live their culture freely and self-determined. The Kurds did not want a new religion, nor did they want to occupy foreign land. They wanted to live as human beings. They wanted to live in dignity as Kurds together with the Turks and all other peoples in Turkey.
 
-**Abdullah Öcalan campaigned for a democratic solution **
+### Abdullah Öcalan campaigned for a democratic solution
 
 In 2005, Erdoğan said in a speech in Amed: "The Kurdish problem is also my problem. Big states also make mistakes. The duty of big states is to apologize for their mistakes." This speech raised high hopes among Kurds. Shortly afterwards, however, the same Erdoğan said: "The state will do what is necessary, regardless of whether it is a woman or a child." This speech meant that the state would start massacring Kurdish children and their mothers again.
 
@@ -190,7 +192,7 @@ Nevertheless, the Kurds were willing to pay any price to establish a democratic 
 
 Mr. Öcalan is the one who worked the most for a peaceful, political and democratic solution to the Kurdish question and made the greatest efforts and progress in this regard. Without Mr. Öcalan's efforts, this level of development would not have been possible. If the freedom movement and the Kurds had not become a democratic political movement for a solution, no one would have been able to speak of a peaceful, democratic and political solution to the Kurdish question. Moreover, I can easily say that Mr. Öcalan is one of the people who really want a solution for the brotherhood and unity of the peoples, who want to solve the Kurdish question in a brotherly way with the society of Turkey in particular, as well as with the Arab and Persian peoples, with the Armenian, Assyrian and Greek peoples, and who sincerely believe in this and do it with conviction.
 
-**How can we heal the future?**
+### How can we heal the future?
 
 When I was in prison in Turkey, I read the slogan "Never again fascism, never again war" of the prisoners who had survived the German concentration camps. As someone who has been dreaming of a free world without war, domination, occupation, massacre, genocide and fascism and based on diversity for many years, in order to realize these dreams, I acted with the thought: "We cannot change the past, but we can heal the future." How can we heal the future, how can we close the bleeding wounds that could not heal? These were the questions that were on my mind when I was released from prison and the hope of a peaceful solution began to emerge.
 
@@ -212,7 +214,7 @@ Even mentioning these crimes, especially the genocide of the Armenians, is consi
 
 All these wounds remain open because there is no real historiography and no legal reappraisal. There is virtually no engagement with any period of history.
 
-**Contributing to the enlightenment of society through education**
+### Contributing to the enlightenment of society through education
 
 To come back to my questions: How can we heal the future, how can we close the bleeding wounds that could not heal? My aim was to answer these and many similar questions and to draw lessons from history. As I mentioned earlier, I educated myself as much as I could during my time in prison. I read and listened to other prisoners talk about many other topics, not only Kurdish history, but also history in general, philosophy, religion and science.
 
@@ -224,7 +226,7 @@ Because of my family's history and my origins in Midyat, I was able to give a pa
 
 In addition to this awareness-raising, we also worked with young people under the guidance of experienced educators to combat drug addiction and other addictions that the state had encouraged, especially among Kurdish children and young people. Thanks to this work, many children and young people were able to free themselves from these addictions. We were able to pursue this educational work undisturbed for a long time.
 
-**And I was arrested for the second time**
+### And I was arrested for the second time
 
 Local elections were due in 2009. Murat Öztürk, a close friend of mine whom I knew from prison, was running for mayor of the city of Ağrı, which is in the Kurdish region. He had been nominated by the DTP, the legal Kurdish party active at the time. I traveled to Ağrı for about a month to support him in the election campaign. And my friend actually won the elections. However, there was open vote rigging in favor of the AKP candidate and it was eventually declared that he had won the election. This procedure shows how fragile the situation was at the time: on the one hand, there was a liberal mood and the start of peace negotiations was imminent, while at the same time the state or parts of the state were very afraid of democratically elected Kurdish politicians and a self-confident and strong Kurdish civil society that was demanding its democratic and civil rights.
 
@@ -236,7 +238,7 @@ I can't describe my feelings when I was detained again some four years after my 
 
 I spent six months and 13 days in this prison and was acquitted of the charge of being a member of the PKK in the first trial on October 6, 2009, just as I should have been acquitted in my first criminal trial, in which I was sentenced to 15 years. My acquittal shows that a different mood prevailed in those years. 2009 was a year in which the deployment of peace groups was discussed and in which the judiciary acquitted people when the accusations were clearly unjustified, as in the case against me. But even this attitude of the judiciary did not last.
 
-**KCK operations: Destruction of the legal democratic Kurdish structures**
+### KCK operations: Destruction of the legal democratic Kurdish structures
 
 Looking back, you can see that there were different interest groups in the Turkish state at that time and no unified line. While I was still in custody in Erzurum and before my acquittal, the large-scale destruction of legal democratic Kurdish structures began on April 14, 2009 under the name "KCK operations". As we know today, this took place parallel to the secret peace negotiations between the PKK and the Turkish state in Oslo. Another major operation as part of the KCK investigation took place on December 24, 2009, after I had already been released. During this operation, members of parliament, mayors, politicians, trade unionists, lawyers, media professionals, leaders and members of women's organizations and other non-governmental organizations were detained and arrested.
 
@@ -250,7 +252,7 @@ The indictment filed in 2010 in the so-called KCK main trial, in which I am also
 
 So it had become impossible for me to stay in Turkey. It would have been cruel to be tortured again and thrown into a Turkish prison. I could not hope to be acquitted again, even though I had nothing to do with the KCK and had only done my educational work. Instead, I had to expect to disappear again innocently into Turkish dungeons for countless years, to be mistreated and tortured. As difficult as it was for me, the only thing left for me to do was to leave the country.
 
-**Cyprus as a place of refuge**
+### Cyprus as a place of refuge
 
 So I fled to Cyprus. I chose Cyprus as a place of refuge in January 2010 because I hoped to be accepted there quickly. I knew that the Cypriot people had gone through similar things to the Kurds under Turkish occupation. After all, the cruelest prison guards had been those who had been involved in the 1974 invasion of Cyprus. And I had heard the stories about the aforementioned director of the prison, Esat Oktay Yıldıran, from my former fellow prisoners who had previously been imprisoned in Diyarbakır Military Prison. He had developed and implemented a concept of physical and psychological extermination of political prisoners on behalf of and with the approval of the state. He had boasted to the prisoners that he had killed Greek children in front of their mothers as a participant in the Cyprus invasion. This sadist put the prisoners in Diyarbakır through hell for years.
 
@@ -260,7 +262,7 @@ From the perspective of exile and as someone who lived with the people of the Re
 
 As in prison, I also heard stories of persecution and massacres in Cyprus that I had only ever read about. Cyprus was last occupied by the Turkish state in 1974 in a very bloody manner and the occupation was shamelessly described as a peace operation. Massacres took place before the eyes of the world public. Women were raped in front of their children. Many people were deported to Turkey and disappeared there. The Cypriot people are still mourning the unknown buried remains of their children. At the same time, the Cypriot people have also put up a lot of resistance and yet have had to live with the tragedy of occupation for 50 years. I have friends in Cyprus who, as a matter of principle, have never set foot in occupied Cyprus, even though the border on the small island runs right through the city of Nicosia. The Turkish state's war against the Kurds is being waged under the guise of fighting terrorism. And what is the justification for the occupation and expulsion on Cyprus? Why do the European states, especially Germany, accept the occupation of Cyprus by the Turkish state, which has been going on for 50 years?
 
-**The right solution is a democratic nation**
+### The right solution is a democratic nation
 
 In conclusion, it is important for me to say that what I have just described is like a drop in the ocean or a grain of sand in the desert compared to what the Kurdish people have suffered. And despite everything that these people have suffered and what I have experienced, I can say that I continue to believe that a peaceful solution is possible and I stand up for it. There will be no peace if people say: "We will wipe out the Kurds, the war will continue until the last terrorist is destroyed." The Kurds have just as much right to live in peace and prosperity in this region as Turks, Persians and Arabs. In order to find a solution, the Turkish-Persian-Arab nation states must overcome the nation-state understanding that says: "Death to the Kurds". Such a nation-state understanding is fascist. It offers no democratic solution. You cannot exist by destroying each other. Turkey cannot ensure peace and prosperity by occupying Kurdistan, Cyprus and the region. The right solution is a democratic nation in which all peoples, religions and cultures can live together. The "I can do more bloodthirsty things" approach will never lead to peace and democracy. Otherwise, the Turkish-Persian-Arab states would have already succeeded with what they have been doing to the Kurds for centuries.
 

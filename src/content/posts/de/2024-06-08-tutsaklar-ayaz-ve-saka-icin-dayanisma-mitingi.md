@@ -8,10 +8,12 @@ date: "2024-06-08 22:19:27"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2024/06/ay.jpeg"
+featuredImageAlt: "Demonstranten auf einer Brücke halten Porträts, lila Fahnen, ein deutsches Solidaritätstransparent und ein Kadri-Saka-Transparent über einer hängenden Fahne"
 author: "Kenan Observatory"
 wpId: "235359"
 ---
-![ ](/wp-content/uploads/2024/06/ay.jpeg)
+
+![Demonstranten auf einer Brücke halten Porträts, lila Fahnen, ein deutsches Solidaritätstransparent und ein Kadri-Saka-Transparent über einer hängenden Fahne](/wp-content/uploads/2024/06/ay.jpeg)
 
 ## Solidaritätskundgebung für die Gefangenen Ayaz und Saka, Kurdistanis trafen sich vor dem Gefängnis für die Gefangenen Kenan Ayaz Kadir Saka in Hamburg.
 
@@ -27,20 +29,20 @@ Reden im Namen von Defend Kurdistan und Hamburg DKTM betonten die Notwendigkeit 
 
 Die Solidaritätsveranstaltung endete mit den Liedern von Serhado und den Slogans „Bijî berxwedana zindanan“.
 
-![](/wp-content/uploads/2024/06/ay-1024x682.jpeg)
+![Demonstranten auf einer Brücke halten Porträts, lila Fahnen, ein deutsches Solidaritätstransparent und ein Kadri-Saka-Transparent über einer hängenden Fahne](/wp-content/uploads/2024/06/ay.jpeg)
 
-![](/wp-content/uploads/2024/06/ken-1024x682.jpeg)
+![Eine Menge am Geländer hält Porträts und Friedenszeichen über einem Transparent Freiheit für Kadri Saka und alle Gefangenen](/wp-content/uploads/2024/06/ken.jpeg)
 
-![](/wp-content/uploads/2024/06/nas-1024x682.jpeg)
+![Von unterhalb einer Brücke hängen eine kurdische Fahne und ein Kadri-Saka-Transparent am Geländer, darunter gehen Menschen im Schatten](/wp-content/uploads/2024/06/nas.jpeg)
 
-![](/wp-content/uploads/2024/06/as-1024x682.jpeg)
+![Kundgebung auf einer Brücke mit grün-rot-gelber kurdischer Fahne und Transparent Freiheit für Kadri Saka, Silhouetten in der Unterführung](/wp-content/uploads/2024/06/as.jpeg)
 
-![](/wp-content/uploads/2024/06/e-1024x682.jpeg)
+![Ein Mann mit Mikrofon spricht bei einer Kundgebung, andere halten Porträts, Handys und eine lila Fahne](/wp-content/uploads/2024/06/e.jpeg)
 
-![](/wp-content/uploads/2024/06/apo-1024x682.jpeg)
+![Ein weißes Schild am Metallzaun trägt Freiheit für alle politischen Gefangenen und Schluss mit der Kriminalisierung der kurdischen Bewegung](/wp-content/uploads/2024/06/apo.jpeg)
 
-![](/wp-content/uploads/2024/06/an-1024x682.jpeg)
+![Ein Redner spricht zu einer Menge mit Porträts und lila Fahnen mit Porträts unter bewölktem Himmel](/wp-content/uploads/2024/06/an.jpeg)
 
-![](/wp-content/uploads/2024/06/mas-1024x682.jpeg)
+![Eine Frau am Geländer hält Porträts von Kenan Ayaz zwischen lila Fahnen mit Frauenporträts](/wp-content/uploads/2024/06/mas.jpeg)
 
 <video controls src="https://media.kenanwatch.org/wp-content/uploads/2024/06/kenan.mp4"></video>

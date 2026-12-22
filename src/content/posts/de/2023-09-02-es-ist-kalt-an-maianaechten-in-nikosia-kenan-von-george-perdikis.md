@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "234256"
 ---
+
 Während wir uns - selbst wenn nur wenige von uns - alle zwei oder drei Tage versammeln und auf den Straßen und Plätzen von Nikosia demonstrieren...
 
 Während deine Verwandten und Freunde draußen vor dem Obersten Gerichtshof ausharren, mit bangem Herzen und vom Regen durchnässt, wartend...

@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "234496"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
+
+![Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 The trial against Kenan Ayaz has continued at the Hamburg Higher Regional Court. A short rally was held in front of the court building in the morning. Members of the Human Rights Observatory for the trial of Kenan Ayas from Cyprus expressed their solidarity.
 
@@ -28,6 +30,6 @@ Another topic was so-called "attacks" by the PKK, which are apparently listed in
 
 Regarding the scenes of the alleged PKK attacks, S. stated that they were "mainly in northern Iraq". The court would have to decide whether the chronicle should nevertheless be continued. Furthermore, it was not clear to the BKA where the respective areas were located, whether in Turkey or in northern Iraq. Previously, attacks in Iraq had not been included in the chronicle.
 
-Trial to continue on January 10
+### Trial to continue on January 10
 
-The trial against Kenan Ayaz will continue on 10 January 2024 at 9:30 a.m. with a further hearing of Turkey expert Dr. Seufert. An event with representatives of the Cypriot parliament and the European Parliament is planned for the same evening. The location is yet to be announced. Meanwhile, the Cyprus Observatory, which is monitoring the Hamburg trial, has announced that the Kenanwatch website is now also available in German: [https://kenanwatch.org/de/category/die-gerichtsverfahren](https://kenanwatch.org/de/category/die-gerichtsverfahren)
+The trial against Kenan Ayaz will continue on 10 January 2024 at 9:30 a.m. with a further hearing of Turkey expert Dr. Seufert. An event with representatives of the Cypriot parliament and the European Parliament is planned for the same evening. The location is yet to be announced. Meanwhile, the Cyprus Observatory, which is monitoring the Hamburg trial, has announced that the Kenanwatch website is now also available in German: [https://kenanwatch.org/de/category/die-gerichtsverfahren](/de/category/die-gerichtsverfahren)

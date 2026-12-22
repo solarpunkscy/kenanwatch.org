@@ -10,6 +10,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "new-de-help"
 ---
+
 Danke, dass ihr zu Kenan Ayas gestanden habt und für jeden Beitrag, der diese Arbeit möglich gemacht hat.
 
 Derzeit wird nichts benötigt.

@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg"
+featuredImageAlt: "A line of people on the Hamburg Higher Regional Court steps hold Kenan Ayaz portraits beside a white solidarity banner"
 author: "Kenan Observatory"
 wpId: "234225"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
+
+![A line of people on the Hamburg Higher Regional Court steps hold Kenan Ayaz portraits beside a white solidarity banner](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
 
 The trial against Kurdish activist Kenan Ayaz has continued at Hamburg Higher Regional Court. A BKA official was called as a witness.
 
@@ -22,19 +24,19 @@ The trial against the Kurdish activist Kenan Ayas continued at the Higher Region
 
 Witness Tobias H. was initially summoned to yesterday's trial. The officer from the Federal Criminal Police Office (BKA) had carried out telecommunications surveillance on Ayaz in 2019. In court, he described how the Federal Secret Service had issued a so-called official certificate about the accused. The BKA had been given the task of identifying the person with the alias "Kenan". A YouTube video in which Ayas talks about criticism of capitalism was provided for this purpose.
 
-"Urgent action for Mexmûr" cadre instruction?
+### "Urgent action for Mexmûr" cadre instruction?
 
 The BKA was to check whether the person named in the video as Kenan Ayas was the person under surveillance and whether a specific cell phone could be assigned to him. To this end, a personal check and location check of the phone was carried out on a certain day. Ayaz then actually identified himself with his Cypriot passport. Among other things, the phone was used to send an instruction that an "urgent action for Mexmûr" - meaning a Kurdish refugee camp in northern Iraq - should be initiated. In addition, a "Sinevizyon" (presentation using a projector) had been requested and an agreement had been made to "visit sick people". The official saw this as evidence that cadre instructions had been given.
 
-Defense: No serious investigation proceedings
+### Defense: No serious investigation proceedings
 
 The lawyer Antonia von der Behrens asked whether there was any further evidence that the cell phone in question was constantly used by Ayas, which the witness denied. H. also explained that he had evaluated the Turkish-language online presence of the "Hêzên Parastina Gel" (People's Defense Forces, HPG for short) - but without being able to speak Turkish himself. He had researched whether the armed forces had carried out "attacks" or "battles", but could not specify whether these had taken place on Turkish or Iraqi territory, as he could not identify the locations, such as "commando hills".
 
 After the lunch break, defense attorney Antonia von der Behrens explained that the basic assumption of the defense had been confirmed: There had been no serious investigation, nothing had been done apart from the telephone surveillance that could prove Ayas' alleged PKK membership. For two years, nothing had happened with this telephone surveillance, then it was brought out and the arrest warrant was applied for, criticized the Berlin lawyer.
 
-Afterwards, some time was spent with the public prosecutor's office rejecting various motions of the defense, including the self-reading procedure. Both sides agreed to dispense with the witness Mustafa Çelik. Kenan Ayas then began to give an extensive explanation of his personal background. His personal story is exemplary of the cruelty that Kurds have had to endure for more than a century. "Resistance is another name for Kurdish survival," Ayas explained.
+Afterwards, some time was spent with the public prosecutor's office rejecting various motions of the defense, including the self-reading procedure. Both sides agreed to dispense with the witness [Mustafa Çelik](https://anfdeutsch.com/aktuelles/prozess-in-hamburg-mein-name-ist-amed-20173). Kenan Ayas then began to give an extensive explanation of his personal background. His personal story is exemplary of the cruelty that Kurds have had to endure for more than a century. "Resistance is another name for Kurdish survival," Ayas explained.
 
-Resistance as a tradition
+### Resistance as a tradition
 
 His grandfather prevented the Christian Suryoye from their village in Tur Abdin from falling victim to the genocide of 1915. Later, his grandfather had to flee to Syria because he had been involved in the uprising of Şêx Seîdê Pîran (Sheikh Said). Ayas' account became a history lesson for the Midyad region, which is located in the northern Kurdish province of Mêrdîn (tr. Mardin). According to Ayaz, his entire family had grown up with the knowledge of the resistance against the genocide of Assyrians and Yezidis.
 

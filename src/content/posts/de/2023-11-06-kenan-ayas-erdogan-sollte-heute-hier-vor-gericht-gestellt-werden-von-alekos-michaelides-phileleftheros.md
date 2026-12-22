@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg"
+featuredImageAlt: "Demonstranten auf Steinstufen halten eine Zypernflagge und ein Transparent: Gegen die Kriminalisierung der kurdischen Bewegung, Freiheit für Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-233885"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
+
+![Demonstranten auf Steinstufen halten eine Zypernflagge und ein Transparent: Gegen die Kriminalisierung der kurdischen Bewegung, Freiheit für Kenan Ayaz](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
 
 Der Prozess gegen Kenan Ayas begann am Freitag mit den Eröffnungsplädoyers vor dem Landgericht Hamburg. Der kurdische Kämpfer wirkte trotz der besonders harten Haftbedingungen in guter Verfassung. Vor dem Gerichtsgebäude fand eine Solidaritätskundgebung kurdischer, zyperischer und deutscher Aktivisten statt. Sein Anwalt in Zypern, Efstathios Efstathiou, schloss sich ebenfalls dem Verteidigungsteam an, während der AKEL-Abgeordnete und Pressesprecher George Koukoumas bei der Verhandlung anwesend war.
 
@@ -26,11 +28,9 @@ Es wurde zudem hervorgehoben, dass Kenan Ayas einer von 151 Angeklagten im seit 
 
 Insbesondere verwies die Verteidigung auf ein Ermittlungsverfahren gegen Ayas im Mai 2020 und eine verdeckte Identitätsüberprüfung in Köln im November 2019. Auch in einem Ermittlungsstandsbericht vom 25. Mai 2020 wird kein Verdacht auf eine Straftat seitens Kenan Ayas erwähnt.
 
-
-
 Es wurde zudem auf Nachrichten und Telefonate Bezug genommen, die angeblich als Beweismittel gegen ihn dienen sollen, jedoch weder eine Beteiligung an einer terroristischen Vereinigung noch die Begehung einer Straftat belegen. In einer ergänzenden Stellungnahme der Verteidigung wurde zudem darauf hingewiesen, dass die zyprische Öffentlichkeit großes Interesse am Verlauf des Prozesses gegen Kenan Ayas hat, nicht nur, weil er ein politischer Flüchtling in der Republik Zypern ist, sondern auch aufgrund der breiten Sympathie für die kurdische patriotische Bewegung.
 
-Kenan Ayas: Eher ein Kampf ums Überleben als ein Kampf um Freiheit
+### Kenan Ayas: Eher ein Kampf ums Überleben als ein Kampf um Freiheit
 
 In seiner eigenen Erklärung und unter Verwendung eines Siegeszeichens entschuldigte sich Kenan Ayas dafür, dass er auf Türkisch sprach, da seine Muttersprache, das Kurdische, während seiner Kindheit verboten war. Er wies darauf hin, dass der türkische Staat die Würde und Identität des kurdischen Volkes systematisch verletze. Er betonte, dass der kurdische Kampf eher ein Kampf ums Überleben als ein Kampf um Freiheit sei.
 

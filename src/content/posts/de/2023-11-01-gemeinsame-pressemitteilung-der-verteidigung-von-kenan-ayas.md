@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2023/09/17869.jpg"
+featuredImageAlt: "Eine Menge vor einem modernen Gerichtsgebäude hält Fahnen, darunter eine gelbe Fahne mit dem Porträt von Abdullah Öcalan"
 author: "Kenan Observatory"
 wpId: "fill-de-233542"
 ---
-![ ](/wp-content/uploads/2023/09/17869.jpg)
+
+![Eine Menge vor einem modernen Gerichtsgebäude hält Fahnen, darunter eine gelbe Fahne mit dem Porträt von Abdullah Öcalan](/wp-content/uploads/2023/09/17869.jpg)
 
 Am 3. November 2023 beginnt vor den Augen der zyprischen Öffentlichkeit vor dem Oberlandesgericht in Hamburg der Prozess gegen den kurdischen Aktivisten Kenan Ayas.
 
@@ -30,14 +32,12 @@ Daher verfolgt die zyprische Öffentlichkeit das deutsche Strafverfahren gegen K
 
 Berlin, Frankfurt, Nikosia, 1. November 2023
 
-
 Rechtsanwältin Antonia von der Behrens, Berlin,
 Rechtsanwalt Stephan Kuhn, Frankfurt am Main
 Rechtsanwalt Efstathios C. Efstathiou, Nikosia, Zypern
 
+### Informationen zum Verfahren:
 
-
-Informationen zum Verfahren:
 Ort: Oberlandesgericht Hamburg, Sievekingpl. 2, 20355 Hamburg, Saal 237
 Zeit: 9.30 Uhr, der Einlass in den Gerichtssaal beginnt um 9.00 Uhr
 Verhandlungstermine: 03.11., 07.11., 13.11., 16.11., 23.11., 24.11., 27.11., 30.11., 05.12., 07.12., 11.12., 14.12., 19.12., 20.12. und 21.12.2023.

@@ -9,14 +9,16 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235957"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
-## *Awaiting his return to Cyprus and with the delay caused by the German authorities, Kurdish activist Kenan Ayas felt compelled to send a message to those who fought for his liberation and return to Cyprus, as well as to the "Observatory for the Trial of Kenan Ayas," thanking those who played a historic role in the process with great dedication and sacrifice.*
+![Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
-**Kenan's message reads as follows:**
+## Awaiting his return to Cyprus and with the delay caused by the German authorities, Kurdish activist Kenan Ayas felt compelled to send a message to those who fought for his liberation and return to Cyprus, as well as to the "Observatory for the Trial of Kenan Ayas," thanking those who played a historic role in the process with great dedication and sacrifice.
+
+### Kenan's message reads as follows
 
 With my imprisonment, the "Observatory for the Trial of Kenan Ayas" was established in Cyprus, which played a truly historic role. It was the conscience of Cyprus, in an institutionalized form. It was also a truth commission and played an important role in recording everything that happened and promoting it in the Cypriot, Kurdish, and German press. I received letters from all over the world because of this work, and it was so effective that even the Germans said, "We are ashamed of the oppression our state is inflicting on you." All this was achieved thanks to the efforts of the truth and conscience committee established in Cyprus.
 

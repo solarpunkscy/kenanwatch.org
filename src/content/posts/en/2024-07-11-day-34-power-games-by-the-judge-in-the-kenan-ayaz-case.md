@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/07/post.jpg"
+featuredImageAlt: "Two people seen from behind face placards for Mehmet Çakas, Kenan Ayaz, all political prisoners, and Kadri Saka"
 author: "Kenan Observatory"
 wpId: "235809"
 ---
-![ ](/wp-content/uploads/2024/07/post.jpg)
+
+![Two people seen from behind face placards for Mehmet Çakas, Kenan Ayaz, all political prisoners, and Kadri Saka](/wp-content/uploads/2024/07/post.jpg)
 
 ## Many interested people came to Hamburg Higher Regional Court again today to hear the closing statement of Kenan Ayaz, the Kurd accused of PKK membership. After 15 minutes it was all over, the trial was adjourned until next Wednesday.
 
@@ -22,17 +24,21 @@ First, the public prosecutor's office justified its rejection of the motions for
 Immediately afterwards, the presiding judge adjourned the hearing until 17 July, stating that the court had to deal with the defence's motions and that defence lawyer Antonia von der Behrens was in poor health. However, the lawyer had travelled all the way from Berlin despite her poor health so that the trial would not be cancelled.
 One trial observer commented: ‘It's unbelievable how the judge abused her power to prevent Kenan Ayaz from making his statement in front of a large audience. The fact that she did not react to the poor room acoustics is also a power play. This is really undignified.’
 
-**To be continued on 17 July**
+### To be continued on 17 July
+
 Kenan Ayaz's last word is expected to be very long and last several days; it is now scheduled to begin on Wednesday, 17 July. Further scheduled dates are 22 July, 29 July and 19 August. The trial will take place on the first floor of the Higher Regional Court of Hamburg at Sievekingplatz 3, either in room 237 or 288. The hearings usually start at 9.30 am.
 The #FreeKenan solidarity group is calling for trial observers
 
-**Postal address and donation account**
+### Postal address and donation account
+
 The website kenanwatch.org provides information in Greek, English and German about the trial and the protests in Cyprus and Germany. Kenan Ayaz is happy to receive mail. Letters can also be written in languages other than Kurdish or Turkish, as translation is guaranteed. Please note the spelling of the authority's name ‘Ayas’ so that the letters can be delivered.
 Kenan Ayas
 Hamburg remand centre
 Holstenglacis 3
 20355 Hamburg
-Donation account:
+
+### Donation account:
+
 Rote Hilfe e.V. OG Hamburg
 Keyword: Free Kenan
 IBAN: DE06200100200084610203

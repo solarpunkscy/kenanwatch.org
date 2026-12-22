@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2025/11/DSC_0814.jpg"
+featuredImageAlt: "Four men sit at a press table with microphones behind a banner showing Kenan Ayaz and Greek text calling for his freedom"
 author: "Kenan Observatory"
 wpId: "236041"
 ---
-![ ](/wp-content/uploads/2025/11/DSC_0814.jpg)
+
+![Four men sit at a press table with microphones behind a banner showing Kenan Ayaz and Greek text calling for his freedom](/wp-content/uploads/2025/11/DSC_0814.jpg)
 
 **For the immediate release of Kenan Ayas – Not one more day in the prisons of the Republic of Cyprus**
 

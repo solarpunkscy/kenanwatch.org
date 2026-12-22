@@ -8,10 +8,14 @@ date: "2023-09-10 16:39:35"
 categories:
   - "nachrichten"
   - "fuer-kenan"
-featuredImage: null
+featuredImage: "/wp-content/uploads/2023/09/b_agiaz_2.jpg"
+featuredImageAlt: "Zwei Männer halten ein Transparent mit dem Porträt von Kenan Ayaz und griechischem Text, der seine Freiheit fordert, vor einem schwarzen Transparent"
 author: "Kenan Observatory"
 wpId: "234262"
 ---
+
+![Zwei Männer halten ein Transparent mit dem Porträt von Kenan Ayaz und griechischem Text, der seine Freiheit fordert, vor einem schwarzen Transparent](/wp-content/uploads/2023/09/b_agiaz_2.jpg)
+
 Mein Freund und Kollege Kenan,
 
 Ich entschuldige mich bei dir. Ich entschuldige mich bei dir dafür, dass du von meinem Heimatland verraten wurdest. Von meiner geteilten Heimat, die du so sehr geliebt und an die du so sehr geglaubt hast. Von meiner kleinen Heimat, die genauso wie deine, Kurdistan, unter dem Stiefel des türkischen Eroberers stöhnt. Vor Jahren hast du dein Leben diesem Land anvertraut. Du suchtest Asyl und Schutz, verfolgt vom türkischen Staat.

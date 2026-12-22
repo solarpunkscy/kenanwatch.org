@@ -8,15 +8,17 @@ date: "2025-07-21 15:17:01"
 categories:
   - "nachrichten"
   - "artikel"
-featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg"
+featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235961"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
 
-## *In Erwartung seiner Rückkehr nach Zypern und angesichts der Verzögerungen durch die deutschen Behörden sah sich der kurdische Aktivist Kenan Ayas verpflichtet, eine Botschaft an alle zu richten, die für seine Freilassung und Rückkehr nach Zypern gekämpft haben, sowie an das „Beobachtungsstelle für den Prozess gegen Kenan Ayas“, und bedankte sich bei allen, die mit großem Engagement und Opfern eine historische Rolle in diesem Prozess gespielt haben.*
+![Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
-**Hier die Botschaft von Kenan im Wortlaut:**
+## In Erwartung seiner Rückkehr nach Zypern und angesichts der Verzögerungen durch die deutschen Behörden sah sich der kurdische Aktivist Kenan Ayas verpflichtet, eine Botschaft an alle zu richten, die für seine Freilassung und Rückkehr nach Zypern gekämpft haben, sowie an das „Beobachtungsstelle für den Prozess gegen Kenan Ayas“, und bedankte sich bei allen, die mit großem Engagement und Opfern eine historische Rolle in diesem Prozess gespielt haben.
+
+### Hier die Botschaft von Kenan im Wortlaut
 
 Mit meiner Inhaftierung wurde in Zypern das „Beobachtungsgremium zum Prozess gegen Kenan Ayas” gegründet, das eine wahrhaft historische Rolle gespielt hat. Es war das Gewissen Zyperns in institutionalisierter Form. Es war auch eine Wahrheitskommission und spielte eine wichtige Rolle, indem es alles, was geschah, dokumentierte und an die zypriotische, kurdische und deutsche Presse weiterleitete. Ich habe wegen dieser Arbeit Briefe aus aller Welt erhalten, und sie war so wirksam, dass sogar die Deutschen sagten: „Wir schämen uns für die Unterdrückung, die unser Staat gegen euch ausübt.“ All dies wurde dank der Bemühungen der in Zypern gegründeten Wahrheits- und Gewissenskommission erreicht.
 

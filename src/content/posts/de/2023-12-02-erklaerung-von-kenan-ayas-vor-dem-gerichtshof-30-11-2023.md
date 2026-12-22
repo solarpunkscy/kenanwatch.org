@@ -9,10 +9,12 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas"
 author: "Kenan Observatory"
 wpId: "234274"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Sehr geehrtes Gericht, sehr geehrte Vertreter der Staatsanwaltschaft, liebe Freundinnen und Freunde, verehrte Öffentlichkeit,
 
@@ -34,7 +36,7 @@ Es wurde ein Umfeld geschaffen, in dem die Aussage „Ich bin Kurde" gleichbedeu
 
 Es ist eine bittere Konsequenz, dass Kurdinnen und Kurden, die um ihre Existenz kämpfen und Widerstand leisten, als Terroristen bezeichnet werden. Wenn sie aber nicht für ihre Rechte eintreten und schweigen, wird ihnen noch Schlimmeres widerfahren. Das ist genau die Situation, in der man in der Falle sitzt oder in die Falle getappt ist. Den Kurdinnen und Kurden wird weder Politik, noch Kampf, noch Frieden zugestanden. Es ist sehr schwer, als Kurde zu leben. Kurz gesagt, das kurdische Volk ist ein unschuldiges Volk unter der Hegemonie von Nationalstaaten, das durch zahlreiche Massaker, Besatzung, Kolonialisierung, Assimilation, Genozid und Zwangsintegration in einem Umfeld ständiger Kriege an den Rand der Auslöschung gebracht wurde.
 
-**Ich bin ein Sohn dieses Volkes**
+### Ich bin ein Sohn dieses Volkes
 
 Ich bin ein Sohn dieses Volkes und ohne seine Geschichte kann auch meine Geschichte nicht verstanden werden. Meine Geschichte habe ich, so gut es unter den schwierigen Bedingungen der Haft in dem Gefängnis in Hamburg möglich war, aufgeschrieben, angefangen bei meiner Geburt bis zu meiner Niederlassung in Zypern. Natürlich sind das nur einzelne Schlaglichter, ansonsten müsste ich tagelang über die Folter und Erniedrigung in Polizeigewahrsam und Gefängnissen in der Türkei berichten, aber auch über die Solidarität unter den politischen Gefangen, dem erfolgreichen Widerstand in den Gefängnissen, über die Freunde, die Menschen ihre Geschichte vermitteln, und die Hoffnung auf eine friedliche Zukunft.
 
@@ -54,7 +56,7 @@ Auch wenn das für mich überholte Kategorien sind, ist es doch für die Geschic
 
 Meine Eltern, Vesila und Yusuf, haben acht Kinder, sechs Jungen und zwei Mädchen. Ich bin das siebte Kind der Familie und damit der Zweitjüngste. Nachdem wir vom Dorf in die Stadt gezogen waren, ging es uns wirtschaftlich recht gut. Mein Vater betrieb einen Laden in Midyat und zusätzlich hatten wir noch die Felder im Dorf. Wir Kinder wurden mit den Geschichten über meinen Großvater und im Respekt vor anderen Religionen und vor allem vor den Assyrern erzogen. Das gehörte zur Identität meiner Familie, wie auch das Kurdischsein selbstverständlich dazugehörte.
 
-**Der erste große Schock meines Lebens**
+### Der erste große Schock meines Lebens
 
 Kurz nach dem faschistischen Militärputsch vom 12. September 1980 wurde ich in der Grundschule in Midyat eingeschult. Schon Tage zuvor bereitete ich mich mit großer Aufregung auf den Schulbesuch vor und wartete nur auf den Beginn der Schule. Ich konnte vor Aufregung nicht schlafen und ging schon Stunden bevor die Schule öffnete dorthin, ich war aufgeregt und voll Vorfreude, endlich lernen zu dürfen. Aber diese Gefühle wichen sehr schnell einem großen Schock. Die Sprache, die der Lehrer sprach, verstand ich nicht. Es war nicht die Sprache, die in meiner Familie, bei meinen unmittelbaren Nachbarn, bei den assyrischen und mihalmischen Kindern, mit denen wir auf der Straße spielten, gesprochen wurde. Diese Sprache war eine fremde Sprache, diese Sprache war Türkisch. Dieser Beginn meiner schulischen Laufbahn mit einer mir völlig unverständlichen und unbekannten Sprache hatte eine verheerende Wirkung auf mich. Es war der erste große Schock meines Lebens, vielleicht sogar das erste Trauma.
 
@@ -72,7 +74,7 @@ Anfang der 1990er wurden unzählige Dorfschützer in unserer Gegend eingesetzt. 
 
 Meine Eltern hatten aufgrund der sich immer mehr zuspitzenden Verhältnisse große Angst um uns. Sie dachten, wir würden bald wie mein Vater auch bei jedem Anlass festgenommen werden; auch wollten sie nicht, dass wir zu viel mit Politik in Berührung kamen. Deshalb schickten sie meinen jüngeren Bruder, mich und einen älteren Bruder im Jahr 1990 in den touristischen Ort Alanya. Dort hatte mein älterer, in Schweden lebender Bruder mit einem Partner ein kleines Hotel gekauft und betrieb es. Ich besuchte in Alanya das Gymnasium und half im Hotel aus.
 
-**Die Faschisten griffen unsere Häuser und Arbeitsplätze an**
+### Die Faschisten griffen unsere Häuser und Arbeitsplätze an
 
 Alanya war ein Bezirk, in dem die Rassisten sehr stark waren. Es leben dort viele arme Yörük-Nomaden, unter denen die faschistische MHP sehr gut organisiert war. Die in Alanya lebenden Kurdinnen und Kurden waren vor allem aus den kurdischen Gebieten Vertriebene, deren Lebensgrundlage dort vernichtet worden war. Einige von ihnen ließen sich in Alanya als Kleingewerbetreibende nieder, hatten Läden oder Imbisse und versuchten auch in der Tourismusbranche Fuß zu fassen. Dies nutzte die staatliche Propaganda aus, um gegen die Kurden Stimmung zu machen, sie schürten Neid und versetzten die Bevölkerung in Angst, die Kurden würden dem Tourismus schaden. Scheinbar spontan aber doch wie auf Knopfdruck kam es zu Übergriffen gegen Kurden und auf kurdische Geschäfte. Und im Alltag wurden wir ausgegrenzt und abwertend behandelt. Ich saß oft mit kurdischen Bauarbeitern zusammen und hörte ihre schweren Geschichten, ihre Sorgen und wie minderwertig sie auf den Baustellen behandelt wurden. All der Rassismus hatte auch das Ziel, die Geschäfte der Kurden übernehmen zu können und zu verhindern, dass sie im Tourismussektor Geld verdienten.
 
@@ -92,7 +94,7 @@ Grund für unsere Festnahme war die Aussage einer Person namens Mehmet Tuncay. D
 
 Irgendwann im Gewahrsam erfuhr ich, dass diese Person zuvor selber festgenommen worden und der schweren Folter nicht hatte standhalten können. Um die Folter zu beenden, sagte er das aus, was die Polizei hören wollte, vor allem dazu, wer angeblich von den Kurden alles der PKK angehören solle. Dieser Mehmet Tuncay, der selber Kurde war, belastete selbst Menschen, die er nur einmal gegrüßt hatte. Es heißt, es seien Dutzende Menschen wegen seiner Aussagen festgenommen worden; die Polizei fuhr sogar mit ihm an Orte und ließ sich vermeintlich politische Kurden zeigen. Alle sprachen über ihn, alle wurden mit ihm konfrontiert, einer nach dem anderen.
 
-**Wir wurden unbeschreiblich gefoltert**
+### Wir wurden unbeschreiblich gefoltert
 
 Bevor sie mit meiner Folter begannen, öffneten sie mir die Augen und fragten mich, ob ich ihn wiedererkenne. Ich sagte ja, ich kenne ihn, er ist mit meinem Freund in unser Hotel gekommen, daher kenne ich ihn. Tuncay behauptete hingegen, er sei nach Alanya, in diesen kleinen Bezirk gekommen, um ein Organisationskomitee der PKK zu gründen, und er habe mich dem Bezirkskomitee von Alanya zugeteilt, wo ich zwei Monate gewesen sei. Ich sagte nein, er lügt, das ist erfunden, ich habe in keinem Komitee mitgearbeitet. Aber sie haben mir nicht geglaubt und begannen, mich und meinen Bruder zu foltern.
 
@@ -114,7 +116,7 @@ Später hörte ich, dass Polizisten gekommen seien und versucht hätten, Tuncay 
 
 Ich habe im Buca-Gefängnis die Geschichten anderer Menschen gehört, also was ihnen widerfahren ist. Es war entsetzlich. Sie hielten zum Beispiel mehrere kurdische Männer fest, die, obwohl sie noch nie ihr Dorf verlassen hatten und weder lesen noch schreiben konnten, für die Proteste in vielen großen Städten der Türkei verantwortlich gemacht wurden. Sie zwangen sie unter Folter, alle möglichen Erklärungen zu unterschreiben. Da sie nicht schreiben konnten, ließen sie sich die Papiere unterschreiben, indem sie den Daumen wie ein Siegel auf das Papier drückten. Ich kenne viele Menschen, denen ich im Gefängnis begegnet bin, die mit auf diese Art und Weise erlangten Aussagen zu lebenslanger Haft verurteilt worden sind.
 
-**1993 war ein einschneidendes Jahr **
+### 1993 war ein einschneidendes Jahr
 
 1993, das Jahr unserer Festnahme, war politisch gesehen ein einschneidendes Jahr. Unser ganzes Gebiet und das Leben der Kurdinnen und Kurden wurden in eine Hölle verwandelt. Anfang 1993 hatte Staatspräsident Turgut Özal die Schrecken des Krieges gesehen und erkannt, dass sich die Türkei in einer tiefen Krise befindet. Özal bemühte sich um eine friedliche Neugestaltung der kurdisch-türkischen Beziehungen. Mehr als jeder andere brachte er zum Ausdruck, warum ein Dialog notwendig sei und warum eine Lösung für beide Seiten lebenswichtig war; dieser Lösung näherte er sich wie ein weiser Mann.
 
@@ -138,7 +140,7 @@ Frauen wurden in dieser Zeit systematisch vergewaltigt. Kinder wurden in regiona
 
 Diese Bande, die das internationale Drogen- und Waffengeschäft, die Geldwäsche, den Menschenhandel und alle anderen illegalen Geschäfte übernommen hat, wollte nicht, dass die kurdische Frage gelöst wird. Das ist einer der wichtigsten Gründe, warum die kurdische Frage nicht gelöst wurde. Mit der Rhetorik des Terrorismus und unter dem Namen des Antiterrorkampfes wurde die Region im Chaos gehalten, und diese schmutzigen Verbrechen wurden mit dem Kader, den Mitteln und den Institutionen des Staates verwaltet. Daher mussten sie immer wieder Terroristen konstruieren. Der Staatsterrorismus sicherte diese Bereiche ab, indem er die Kurden, die kurdische Bewegung, die Intellektuellen und die Institutionen als Terroristen darstellten. Selbst diejenigen, die über eine Lösung des Problems nur nachdachten, geschweige denn, es lösen wollten, wurden zu Terroristen erklärt und mit harten Gewaltmethoden bestraft. In der Zeit, als Tansu Çiller Ministerpräsidentin war, teilten sie eine Beute von 20 Milliarden Dollar unter sich auf. Das wurde mit Dokumenten belegt. Sie können diese Tatsachen in den Protokollen der parlamentarischen Untersuchungskommission nachlesen.
 
-**Es war traurig und unendlich schmerzhaft**
+### Es war traurig und unendlich schmerzhaft
 
 Kommen wir wieder auf meine Geschichte zurück. In dieser Atmosphäre habe ich zwei Jahre im Buca-Gefängnis verbracht. Es war furchtbar. Jeden Tag gab es körperliche Angriffe. Sie wollten den Menschen Angst einjagen, sie brechen. Soldaten betraten die Stationen unter dem Vorwand, sie durchsuchen zu müssen, und verstreuten unsere Habseligkeiten. Sie mischten unser Salz und unseren Zucker, sie mischten Reis und Linsen, sie zerrissen unsere Kleidung. Die Folter war zu einer alltäglichen Sache geworden. Sie folterten uns vor allem auf dem Weg zum und vom Gericht. Deshalb wollte niemand mehr zu den Gerichtsverhandlungen gehen, weil alle Angst vor dem Transport hatten. Die Menschen waren sehr arm, es ging ihnen und ihren Familien sehr schlecht.
 
@@ -152,7 +154,7 @@ Das Gefängnis von Diyarbakır war für alle damals der Inbegriff der Hölle. Na
 
 Somit kam zu den Traumata, die ich erlebt hatte, im Gefängnis von Aydın ein neues hinzu. Ich hörte von diesen alten Gefangenen, was ihnen im Militärgefängnis widerfahren war, und ich sah die Spuren einer unmenschlichen Brutalität. Ich hatte von den Ereignissen in Diyarbakır gehört, in Büchern darüber gelesen. Die Menschen selber zu sehen und zu hören, war aber was anderes. Es war für mich schockierend, es war traurig und unendlich schmerzhaft.
 
-**Aber es gab auch eine unglaubliche Solidarität unter den Gefangenen**
+### Aber es gab auch eine unglaubliche Solidarität unter den Gefangenen
 
 Im Gefängnis in Aydın herrschten zwar nicht dieselben Verhältnisse wie sie im Gefängnis in Diyarbakır geherrscht hatten, aber wir – also die kurdischen politischen Gefangenen – wurden systematisch misshandelt und gefoltert und man versuchte, uns zu Türken umzuerziehen. Wie mussten für Kleinigkeiten kämpfen, um dort überleben zu können. Wenn wieder ein Häftling zur Folter mitgenommen oder sogar unter Folter getötet worden war, begannen wir einen Hungerstreik. Während der Zeit in Aydın erfuhren wir, dass Ende 1995 in dem Gefängnis von Buca, wo ich zwei Jahr inhaftiert war, Gendarmen und Soldaten politische Gefangene, die für ihre elementaren Menschenrechte eintraten, angegriffen hatten; drei Gefangene wurden getötet und Dutzende schwer verletzt. 1996 erfuhren wir von einem Gefängnismassaker in Diyarbakır, bei dem zehn Gefangene von Spezialeinheiten mit Metallstangen getötet und Dutzende schwer verletzt wurden. 1999 wurden im Ulucanlar-Gefängnis in Ankara zehn Gefangene mit direkten Schüssen in Herz und Kopf zu Tode gefoltert. Jeden Tag, den ich im Gefängnis war, gab es Nachrichten über Tod und Folter. Aber es gab auch eine unglaubliche Solidarität unter den Gefangenen.
 
@@ -160,7 +162,7 @@ Wir hörten von den alten Gefangenen in Aydın jedoch nicht nur Berichte über e
 
 Diese Erzählungen brachten mich als jungen Kurden dazu, so gut wie es ging im Gefängnis über die kurdische Geschichte zu lesen und mich zu bilden. Bei aller Brutalität und Folter im Gefängnis war es immerhin noch so, dass die politischen Gefangenen in großen Gemeinschaftszellen untergebracht waren und wir als Errungenschaft des Widerstandes der Gefangenen dort auch unsere eigenen kleinen Buchsammlungen aufbauen konnten. Ich lernte, wie die Kurdinnen und Kurden im 19. und 20. Jahrhundert kolonialisiert worden waren, als die Welt neu aufgeteilt und wieder aufgebaut wurde. Ich versuchte zu verstehen, warum die Existenz eines arbeitenden Volkes, dessen Siedlungsgebiet als Wiege der Zivilisation bezeichnet wird, zu einem strittigen Thema werden konnte, woher die Debatte, ob die Kurden als Volk existierten oder nicht, ihren Ursprung hatte.
 
-**Ich suche immer noch nach Antworten**
+### Ich suche immer noch nach Antworten
 
 Warum wurde die Existenz der Kurdinnen und Kurden geleugnet? Viele Völker waren in der Geschichte Opfer von Völkermorden und genozidalen Bestrebungen. Aber stand die Existenz dieser Völker zur Debatte? Der Kampf der Kurdinnen und Kurden im letzten Jahrhundert war mehr ein Kampf um den Schutz und die Anerkennung ihrer Existenz als ein Kampf um Freiheit. Es war ein Kampf darum, die Debatte, ob es Kurden überhaupt gibt, zu beenden. Wie konnte es dazu kommen, dass ein Volk überhaupt in solch eine Situation gebracht werden konnte? Ich suchte eine Antwort darauf und auf weitere Fragen, warum die bloße Existenz eines Volkes, seine Forderung nach Anerkennung und nach Freiheit, als das größte Verbrechen dargestellt werden konnten. Ich suche immer noch nach diesen Antworten.
 
@@ -170,7 +172,7 @@ Im Gefängnis von Bursa wurde ich Zeuge der großen Gräueltat, die der Staat am
 
 Ich war zu dem Zeitpunkt etwa sechs Jahre lang im Gefängnis von Bursa und es waren nur noch wenige Monate bis zu meiner Entlassung. In jenen Jahren wurde der Gefangene auf Antrag in ein kleineres Gefängnis verlegt, das näher bei der Familie lag, wenn weniger als ein Jahr bis zum Ende der Haftstrafe noch ausstand. Ich hatte noch fünf oder sechs Monate. Dennoch kam ich nicht in das Gefängnis im Bezirk Derik in Mardin, in der Nähe meiner Familie, sondern wurde aus dem Gefängnis in Bursa im November 2004 entlassen.
 
-**Ich blickte dem Licht am Ende des Tunnels mit großer Begeisterung entgegen**
+### Ich blickte dem Licht am Ende des Tunnels mit großer Begeisterung entgegen
 
 Nach meiner Entlassung musste ich mich lange Zeit um meine Behandlung kümmern. Die Folter, die Misshandlungen und die lange Haft hatten erhebliche Spuren bei mir hinterlassen, die sich erst langsam durch Behandlung und richtige Ernährung besserten.
 
@@ -182,7 +184,7 @@ Wichtig war mir aber, dass lösungsorientierte Gespräche auf der Tagesordnung s
 
 Was mir wichtig ist zu betonen: Die Kurdinnen und Kurden fordern nicht viel, sie wollten nur die Anerkennung ihrer Identität, sie wollten ihre Sprache frei sprechen und ihre Kultur frei und selbstbestimmt leben können. Die Kurdinnen und Kurden wollten weder eine neue Religion, noch wollten sie fremdes Land besetzen. Sie wollten menschlich leben. Sie wollten als Kurden zusammen mit den Türken und allen anderen Völkern in der Türkei in Würde leben.
 
-**Abdullah Öcalan setzte sich für eine demokratische Lösung ein **
+### Abdullah Öcalan setzte sich für eine demokratische Lösung ein
 
 2005 sagte Erdoğan in einer Rede in Amed: „Das kurdische Problem ist auch mein Problem. Große Staaten machen auch Fehler. Die Pflicht der großen Staaten ist es, sich für ihre Fehler zu entschuldigen." Diese Rede weckte bei Kurdinnen und Kurden große Hoffnungen. Kurz darauf sagte jedoch derselbe Erdoğan: „Der Staat wird tun, was notwendig ist, egal ob es sich um eine Frau oder ein Kind handelt." Diese Rede bedeutete, dass der Staat wieder anfangen würde, kurdische Kinder und ihre Mütter zu massakrieren.
 
@@ -190,7 +192,7 @@ Dennoch waren die Kurdinnen und Kurden bereit, jeden Preis zu zahlen, um eine de
 
 Herr Öcalan ist derjenige, der sich am meisten für eine friedliche, politische und demokratische Lösung der kurdischen Frage einsetzte und in dieser Hinsicht die größten Anstrengungen unternommen und die größten Fortschritte erzielt hat. Ohne die Bemühungen von Herrn Öcalan wäre dieser Entwicklungsstand nicht möglich gewesen. Wenn die Freiheitsbewegung und die Kurdinnen und Kurden nicht zu einer demokratisch-politischen Bewegung für eine Lösung geworden wären, hätte niemand von einer friedlichen, demokratischen und politischen Lösung der kurdischen Frage sprechen können. Darüber hinaus kann ich ohne weiteres sagen, dass Herr Öcalan zu den Menschen gehört, die wirklich eine Lösung für die Geschwisterlichkeit und die Einheit der Völker wollen, die die kurdische Frage geschwisterlich mit der Gesellschaft der Türkei im Besonderen, sowie mit den arabischen und persischen Völkern, mit den armenischen, assyrischen und griechischen Völkern lösen wollen, und die aufrichtig daran glauben und dies mit Überzeugung tun.
 
-**Wie können wir die Zukunft heilen?**
+### Wie können wir die Zukunft heilen?
 
 Als ich in der Türkei im Gefängnis war, las ich die Losung „Nie wieder Faschismus, nie wieder Krieg" der Häftlinge, die die deutschen Konzentrationslager überlebt hatten. Als jemand, der seit vielen Jahren von einer freien Welt ohne Krieg, Herrschaft, Besatzung, Massaker, Völkermord und Faschismus und auf der Grundlage von Diversität träumt, habe ich, um diese Träume zu verwirklichen, mit dem Gedanken gehandelt: „Wir können die Vergangenheit nicht ändern, aber wir können die Zukunft heilen." Wie können wir die Zukunft heilen, wie können wir die blutenden Wunden schließen, die nicht heilen konnten? Das waren die Fragen, die mich umtrieben, als ich aus dem Gefängnis entlassen wurde und die Hoffnung auf eine friedliche Lösung aufkeimte.
 
@@ -212,7 +214,7 @@ Schon die Erwähnung dieser Verbrechen, insbesondere des Völkermordes an den Ar
 
 All diese Wunden bleiben offen, weil es keine wirkliche Geschichtsschreibung und keine juristische Aufarbeitung gibt. Es gibt so gut wie keine Auseinandersetzung mit irgendeiner Epoche der Geschichte.
 
-**Durch Bildung zur Aufklärung der Gesellschaft beitragen**
+### Durch Bildung zur Aufklärung der Gesellschaft beitragen
 
 Um auf meine Fragen zurückzukommen: Wie können wir die Zukunft heilen, wie können wir die blutenden Wunden schließen, die nicht heilen konnten? Mein Ziel war es, diese und viele ähnliche Fragen zu beantworten und Lehren aus der Geschichte zu ziehen. Wie ich bereits erwähnte, habe ich mich während meiner Zeit im Gefängnis so gut wie möglich weitergebildet. Ich habe gelesen und andere Gefangene über viele andere Themen sprechen gehört, nicht nur zur kurdischen Geschichte, sondern auch über Geschichte allgemein, über Philosophie, Religion und Wissenschaft.
 
@@ -224,7 +226,7 @@ Aufgrund der Geschichte meiner Familie und meiner Herkunft aus Midyat konnte ich
 
 Neben dieser Bewusstseinsbildung arbeiteten wir auch unter der Anleitung von erfahrenen Pädagoginnen und Pädagogen mit Jugendlichen gegen Drogenabhängigkeit und andere Abhängigkeiten, die der Staat vor allem bei kurdischen Kindern und Jugendlichen begünstigt hatte. Dank dieser Arbeit konnten sich viele Kinder und Jugendliche von diesen Abhängigkeiten befreien. Dieser Bildungsarbeit konnten wir lange Zeit ungestört nachgehen.
 
-**Und ich wurde zum zweiten Mal verhaftet**
+### Und ich wurde zum zweiten Mal verhaftet
 
 Im Jahr 2009 standen Kommunalwahlen an. Als Bürgermeister für die Stadt Ağrı, die im kurdischen Gebiet liegt, kandidierte Murat Öztürk, ein enger Freund von mir, den ich aus dem Gefängnis kannte. Er war von der DTP, der damals aktiven legalen kurdischen Partei, aufgestellt worden. Ich bin für etwa einen Monat nach Ağrı gereist, um ihn im Wahlkampf zu unterstützen. Und tatsächlich gewann mein Freund die Wahlen. Jedoch gab es offene Wahlfälschung zu Gunsten des AKP-Kandidaten und es wurde schließlich erklärt, dieser habe die Wahl gewonnen. Dieses Vorgehen zeigt, wie fragil die Situation damals war: Auf der einen Seite herrschte eine liberale Stimmung und der Beginn der Friedensverhandlungen stand vor der Tür und zugleich hatte der Staat oder Teile des Staates große Angst vor demokratisch gewählten kurdischen Politikerinnen und Politikern und einer selbstbewussten und starken kurdischen Zivilgesellschaft, die ihre demokratischen und bürgerlichen Rechte einforderte.
 
@@ -236,7 +238,7 @@ Meine Gefühle, als man mich rund vier Jahre nach meiner Entlassung aus dem Gef�
 
 Ich war sechs Monate und 13 Tage in diesem Gefängnis und wurde in der ersten Hauptverhandlung am 6. Oktober 2009 von dem Vorwurf, Mitglied in der PKK zu sein, freigesprochen, so wie ich eigentlich auch in meinem ersten Strafverfahren, in dem ich zu 15 Jahren verurteilt worden war, hätte freigesprochen werden müssen. Mein Freispruch zeigt, dass in diesen Jahren eine andere Stimmung herrschte. 2009 war ein Jahr, in dem über die Entsendung von Friedensgruppen diskutiert wurde und in dem die Justiz Menschen freisprach, wenn die Anschuldigungen eindeutig ungerechtfertigt waren, so wie in dem Fall gegen mich. Aber auch diese Haltung der Justiz war nicht von Dauer.
 
-**KCK-Operationen: Vernichtung der legalen demokratischen kurdischen Strukturen**
+### KCK-Operationen: Vernichtung der legalen demokratischen kurdischen Strukturen
 
 Rückblickend erkennt man, dass es in dieser Zeit verschiedene Interessengruppen im türkischen Staat und keine einheitliche Linie gab. Noch während ich in Erzurum in Haft war und vor meinem Freispruch, begann am 14. April 2009 unter dem Namen „KCK-Operationen“ die groß angelegte Vernichtung der legalen demokratischen kurdischen Strukturen. Dies geschah – wie wir heute wissen – parallel zu den geheimen Friedensverhandlungen zwischen der PKK und dem türkischen Staat in Oslo. Eine weitere große Operation im Rahmen der KCK-Ermittlungen erfolgte am 24. Dezember 2009, nachdem ich bereits entlassen worden war. Bei dieser Operation wurden Abgeordnete, Bürgermeisterinnen und Bürgermeister, Politikerinnen und Politiker, Gewerkschafter, Rechtsanwälte, Medienschaffende sowie Führungskräfte und Mitglieder von Frauenorganisationen und anderen Nichtregierungsorganisationen festgenommen und verhaftet.
 
@@ -250,7 +252,7 @@ Die im Jahr 2010 erhobene Anklageschrift im sogenannten KCK-Hauptverfahren, in d
 
 Es war also für mich unmöglich geworden, in der Türkei zu bleiben. Es wäre grausam gewesen, erneut gefoltert und in ein türkisches Gefängnis geworfen zu werden. Ich konnte nicht erneut auf einen Freispruch hoffen, auch wenn ich mit der KCK nichts zu tun und nur meine Bildungsarbeit gemacht hatte. Ich musste vielmehr damit rechnen, erneut unschuldig für unzählige Jahre in den türkischen Kerkern zu verschwinden, misshandelt und gefoltert zu werden. So schwer es mir fiel, war das einzige, was mir blieb, das Land zu verlassen.
 
-**Zypern als Zufluchtsort**
+### Zypern als Zufluchtsort
 
 Ich floh also nach Zypern. Das war im Januar des Jahres 2010. Für Zypern als Zufluchtsort hatte ich mich entschieden, weil ich hoffte, dort schnell Aufnahme zu finden. Ich wusste, dass das zyprische Volk unter türkischer Besatzung ähnliches wie die Kurden durchgemacht hatte. Schließlich waren die grausamsten Gefängniswärter diejenigen gewesen, die an der Zypern-Invasion 1974 beteiligt gewesen waren. Und ich hatte von meinen ehemaligen Mithäftlingen, die zuvor im Militärgefängnis von Diyarbakır inhaftiert gewesen waren, die Geschichten über den bereits genannten Direktor des Gefängnisses, Esat Oktay Yıldıran, gehört. Im Auftrag und mit Genehmigung des Staates hatte er ein Konzept der physischen und psychischen Vernichtung von politischen Gefangenen entwickelt und umgesetzt. Gegenüber den Gefangenen hatte er sich damit gebrüstet, als Teilnehmer bei der Zypern-Invasion griechische Kinder vor den Augen ihrer Mütter getötet zu haben. Dieser Sadist ließ die Gefangenen in Diyarbakır jahrelang durch die Hölle gehen.
 
@@ -260,7 +262,7 @@ Aus der Perspektive des Exils und als einer, der mit der Bevölkerung der Republ
 
 Wie schon im Gefängnis hörte ich auch in Zypern Geschichten von Verfolgung und Massakern, über die ich bisher nur gelesen hatte. Zypern wurde zuletzt 1974 vom türkischen Staat auf sehr blutige Weise besetzt und die Besatzung wurde schamlos als Friedensoperation bezeichnet. Vor den Augen der Weltöffentlichkeit fanden Massaker statt. Frauen wurden vor ihren Kindern vergewaltigt. Viele Menschen wurden in die Türkei deportiert und verschwanden dort. Das zyprische Volk trauert noch immer noch um die unbekannt vergrabenen Gebeine seiner Kinder. Zugleich hat das zyprische Volk auch viel Widerstand geleistet und muss doch seit 50 Jahren mit der Tragödie der Besatzung leben. Ich habe Freunde in Zypern, die aus Prinzip bis heute keinen Schritt in das besetzte Zypern getan haben, obwohl die Grenze auf der kleinen Insel mitten durch die Stadt Nikosia verläuft. Der Krieg des türkischen Staates gegen die Kurdinnen und Kurden wird unter dem Deckmantel der Terrorismusbekämpfung geführt. Und was ist die Rechtfertigung für die Besatzung und Vertreibung auf Zypern? Warum akzeptieren die europäischen Staaten, insbesondere Deutschland, die seit 50 Jahren andauernde Besatzung Zyperns durch den türkischen Staat?
 
-**Die richtige Lösung ist eine demokratische Nation**
+### Die richtige Lösung ist eine demokratische Nation
 
 Abschließend ist es mir wichtig zu sagen, dass das, was ich soeben geschildert habe, im Vergleich dazu, was das kurdische Volk erleiden musste, wie ein Tropfen auf dem heißen Stein oder ein Sandkorn in der Wüste ist. Und trotz allem, was dieses Volk erlitten hat und was ich erlebt habe, kann ich sagen, ich glaube weiterhin, dass eine friedliche Lösung möglich ist, und trete für diese ein. Es wird keinen Frieden geben, wenn man sagt: „Wir werden die Kurden ausrotten, der Krieg wird weitergehen, bis der letzte Terrorist vernichtet ist." Die Kurdinnen und Kurden haben genauso ein Recht auf ein Leben in Frieden und Wohlstand in dieser Region wie Türken, Perser und Araber. Um eine Lösung zu finden, müssen die türkisch-persisch-arabischen Nationalstaaten das nationalstaatliche Verständnis überwinden, das besagt: „Tod den Kurden". Ein solches nationalstaatliches Verständnis ist faschistisch. Es bietet keine demokratische Lösung. Man kann nicht existieren, indem man sich gegenseitig vernichtet. Die Türkei kann nicht für Frieden und Wohlstand sorgen, indem sie Kurdistan sowie Zypern und die Region besetzt hält. Die richtige Lösung ist eine demokratische Nation, in der alle Völker, Religionen und Kulturen zusammenleben können. Der Ansatz „Ich kann noch Blutrünstigeres tun" wird niemals zu Frieden und Demokratie führen. Ansonsten hätten die türkisch-persisch-arabischen Staaten mit dem, was sie den Kurdinnen und Kurden seit Jahrhunderten antun, schon Erfolg gehabt.
 

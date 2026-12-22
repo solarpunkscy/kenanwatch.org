@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg"
+featuredImageAlt: "Close-up of a flyer with Kenan Ayaz's portrait reading Don't extradite Kenan Ayaz and Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "233188"
 ---
-![ ](/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg)
+
+![Close-up of a flyer with Kenan Ayaz's portrait reading Don't extradite Kenan Ayaz and Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg)
 
 On September 25, Kenan Ayas' defense team filed a motion with the Hamburg Higher Regional Court to Dismiss the charges and release Kenan Ayas from custody.
 
@@ -24,13 +26,9 @@ If the court does not dismiss the charges, the defence has also requested the co
 
 They argue that the detention was particularly harsh for him and that after more than six months of detention, the principle of proportionality justifies his release. In the motion, the defence gave the court a brief overview of the severe persecution that Kenan Ayas has suffered in Turkey. They showed that as a survivor of torture who was unjustly imprisoned in Turkey at a very young age, the renewed imprisonment is very hard for him. They emphasized that the very harsh conditions in Hamburg prison to which he has been subjected. Furthermore, the defence argued that Kenan Ayas would not abscond from the proceedings if he were released but would stand trial in Hamburg with the aim of returning to Cyprus as soon as possible. Any attempt to flee Germany would be dangerous for him since he might be extradited to Turkey. There are indications that Turkey has asked Interpol to issue a red notice against him which could lead to an arrest in any country and extradition to Turkey where he would face severe political persecution. Only Germany will not extradite him to Turkey because they have assured Cyprus that there will be no extradition of Kenan Ayas to Turkey. The Court must also rue on this motion.
 
-
-
 Berlin, Frankfurt, Nicosia, September 28^th
 
-
-
-Defence attorney for Kenan Ayas:
+### Defence attorney for Kenan Ayas:
 
 Rechtsanwältin (lawyer) Antonia von der Behrens, Berlin/Germany
 

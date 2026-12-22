@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg"
+featuredImageAlt: "Ein maskierter Demonstrant mit erhobener Faust hält ein Flugblatt mit Kenan Ayaz und den Worten Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-299"
 ---
-![ ](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
+
+![Ein maskierter Demonstrant mit erhobener Faust hält ein Flugblatt mit Kenan Ayaz und den Worten Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
 
 Am vergangenen Donnerstag, dem 4. Mai, fand in Nikosia eine Demonstration gegen die Auslieferung von Kenan Ayas an Deutschland statt. Am selben Tag trat der in Zypern inhaftierte kurdische Kämpfer in einen unbefristeten Hungerstreik.
 

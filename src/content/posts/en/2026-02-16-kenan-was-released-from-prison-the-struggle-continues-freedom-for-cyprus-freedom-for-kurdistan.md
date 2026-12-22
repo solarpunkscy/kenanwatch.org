@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/11/kenan-olan.jpg"
+featuredImageAlt: "Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition"
 author: "Kenan Observatory"
 wpId: "236103"
 ---
-![ ](/wp-content/uploads/2023/11/kenan-olan.jpg)
+
+![Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition](/wp-content/uploads/2023/11/kenan-olan.jpg)
 
 After almost three years under confinement, the Kurdish fighter Kenan Ayaz breathes air of freedom. Four months before his scheduled release, he is outside the Central Prisons, surrounded by fellow fighters, relatives, and friends. The persistent efforts of the defense team and of the supporters in Cyprus and Germany brought result, and the Cypriot government was forced to release him upon completion of 2/3 of his sentence, although this would be self-evident in other cases.
 

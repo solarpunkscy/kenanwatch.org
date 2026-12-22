@@ -8,10 +8,12 @@ date: "2023-12-26 12:42:05"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "234529"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
+
+![Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 In March 2023, at the behest of the Turkish state, German authorities sought and obtained the extradition of the Kurdish fighter from the Cypriot authorities. In response, the lawyers of Kenan Ayaz (official surname Ayias), together with people from the solidarity movement, formed the Kenan Ayaz Watch and the website KenanWatch.org in order to break the silencing methods aimed at sweeping the event under the carpet. The observatory is essentially trying to ensure that, whether convicted or acquitted, Kenan Ayaz is returned to Cyprus, as the guarantees given by the German state explicitly stipulate, so that he is not handed over to the Turkish regime. To this end, the initiative is visiting Hamburg to observe the trial and to intervene, through the lawyers, but also through political action.
 

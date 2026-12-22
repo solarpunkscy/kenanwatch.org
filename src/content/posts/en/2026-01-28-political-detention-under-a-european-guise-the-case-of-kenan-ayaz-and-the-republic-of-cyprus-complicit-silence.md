@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2024/08/photografia.jpg"
+featuredImageAlt: "Close-up of a flyer with Kenan Ayaz's portrait reading Don't extradite Kenan Ayaz and Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "236081"
 ---
-![ ](/wp-content/uploads/2024/08/photografia.jpg)
+
+![Close-up of a flyer with Kenan Ayaz's portrait reading Don't extradite Kenan Ayaz and Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2024/08/photografia.jpg)
 
 Despite public commitments, official decisions, and assurances from the competent authorities, Kenan Ayaz remains in detention, while to this day his residence permit has not been resolved. Promises are not kept. Words do not turn into action. Responsibility is shifted.
 

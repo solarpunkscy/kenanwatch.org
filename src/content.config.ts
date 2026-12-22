@@ -10,6 +10,7 @@ const entrySchema = z.object({
   date: z.string(),
   categories: z.array(z.string()).default([]),
   featuredImage: z.string().nullable().optional(),
+  featuredImageAlt: z.string().optional(),
   author: z.string(),
   wpId: z.string(),
 });

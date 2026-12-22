@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/09/23.4_kenan.original.jpg"
+featuredImageAlt: "Protesters hold a black and yellow banner with Kenan Ayaz's portrait and Greek slogans calling for his freedom"
 author: "Kenan Observatory"
 wpId: "236006"
 ---
-![ ](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
+
+![Protesters hold a black and yellow banner with Kenan Ayaz's portrait and Greek slogans calling for his freedom](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
 
 ## Kenan Ayas will return home to Cyprus on September 8th
 

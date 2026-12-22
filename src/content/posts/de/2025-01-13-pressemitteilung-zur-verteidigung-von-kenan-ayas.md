@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2024/09/kenankenan.jpeg"
+featuredImageAlt: "Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera"
 author: "Kenan Observatory"
 wpId: "235922"
 ---
-![ ](/wp-content/uploads/2024/09/kenankenan.jpeg)
+
+![Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera](/wp-content/uploads/2024/09/kenankenan.jpeg)
 
 ## Die Verteidigung von Kenan Ayas erklärt, dass die für Kenan Ayas eingelegte Revision am 6. Januar 2025 begründet worden ist. Mit seiner Revision wendet sich Kenan Ayas gegen das Urteil des Hanseatischen Oberlandesgerichts vom 2. September 2024, mit dem er zu einer Freiheitsstrafe von vier Jahren und drei Monaten verurteilt worden ist.
 
@@ -29,6 +31,5 @@ Der nächste Schritt der Verteidigung wird sein, gegen diese unverhältnismäßi
 Hätte Kenan Ayas das fehlerhafte Urteil akzeptiert und keine Revision eingelegt, wäre er längst nach Zypern zurückgeschickt worden. Er sitzt nur noch deshalb in Untersuchungshaft, weil er sich gegen das Urteil wehrt.
 
 Berlin, Nikosia 13. Januar 2025
-
 Antonia von der Behrens, Berlin
 Efstathios C. Efstathiou, Nikosia

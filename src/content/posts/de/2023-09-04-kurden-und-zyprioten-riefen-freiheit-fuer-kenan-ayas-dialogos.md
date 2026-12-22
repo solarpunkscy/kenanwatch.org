@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-280"
 ---
+
 In Zypern ansässige Kurden veranstalteten am Donnerstag um 17.30 Uhr einen Marsch vom Faneromeni-Platz über die Ledra-Straße zum Eleftherias-Platz und von dort zum Zentralgefängnis – auch die AKEL war dabei. Die Forderung lautet auf die Freilassung von Kenan Ayas, der wegen seiner mutmaßlichen Beteiligung an einem Terroranschlag im Zentralgefängnis inhaftiert ist. Ayas wurde am 15. März 2023 auf dem Flughafen Larnaca aufgrund eines deutschen Haftbefehls festgenommen, als er auf dem Weg zu einem Besuch bei seiner Familie in Schweden war.
 
 Kenan Ayas trat am Donnerstag im Gefängnis in einen unbefristeten Hungerstreik und forderte, nicht an Deutschland ausgeliefert zu werden und freigelassen zu werden. Ayas befindet sich derzeit in Einzelhaft.

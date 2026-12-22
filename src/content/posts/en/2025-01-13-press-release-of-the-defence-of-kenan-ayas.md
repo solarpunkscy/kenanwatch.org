@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2024/09/kenankenan.jpeg"
+featuredImageAlt: "Kenan Ayaz, wearing headphones in a white meeting room, raises a peace sign toward the camera"
 author: "Kenan Observatory"
 wpId: "235920"
 ---
-![ ](/wp-content/uploads/2024/09/kenankenan.jpeg)
+
+![Kenan Ayaz, wearing headphones in a white meeting room, raises a peace sign toward the camera](/wp-content/uploads/2024/09/kenankenan.jpeg)
 
 ## On 6 January 2025, the defence of Kenan Ayas filed the grounds for their appeal. Kenan Ayas is appealing the verdict of the Hanseatic Higher Regional Court of 2 September 2024, which sentenced Kenan Ayas to four years and three months in prison.
 

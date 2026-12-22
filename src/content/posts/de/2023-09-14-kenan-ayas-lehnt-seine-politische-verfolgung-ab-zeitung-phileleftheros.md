@@ -9,10 +9,12 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/09/23.4_kenan.original.jpg"
+featuredImageAlt: "Demonstranten halten ein schwarz-gelbes Transparent mit dem Porträt von Kenan Ayaz und griechischen Parolen für seine Freiheit"
 author: "Kenan Observatory"
 wpId: "fill-de-257"
 ---
-![ ](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
+
+![Demonstranten halten ein schwarz-gelbes Transparent mit dem Porträt von Kenan Ayaz und griechischen Parolen für seine Freiheit](/wp-content/uploads/2023/09/23.4_kenan.original.jpg)
 
 Der kurdische politische Flüchtling Kenan Ayas, der sich seit dem 15. März aufgrund eines deutschen Haft- und Auslieferungsbefehls wegen des Verdachts der Mitgliedschaft in einer terroristischen Vereinigung in Haft befindet, hat in den vergangenen Tagen eine Botschaft an das zyprische Volk gerichtet. Ayas übermittelt all jenen, die ihm Solidaritäts- und Unterstützungsbotschaften gesandt haben, seine Grüße, seine Zuneigung und seinen Respekt und schildert seine eigene „Odyssee“ von Kurdistan über seine Inhaftierung durch den türkischen Besatzungsstaat bis hin zu seiner Festnahme am Flughafen von Larnaca.
 

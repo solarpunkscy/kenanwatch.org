@@ -10,6 +10,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "232591"
 ---
+
 Thank you for standing with Kenan Ayas and for every contribution that made this work possible.
 
 Nothing is currently needed.

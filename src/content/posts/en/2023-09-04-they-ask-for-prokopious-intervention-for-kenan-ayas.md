@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "435"
 ---
+
 letter to the Minister of Justice, Anna Koukkidou - Prokopiou, requesting her to take a position on the fate of the Kurdish fighter Kenan Ayas, was sent by MPs George Koukoumas and Kostis Efstathiou and George Perdikis and Eleni Theocharous, denouncing at the same time that the Ministry acted with unprecedented zeal in order to prove the Turkish narrative in the courts.
 
 At the same time, they note that the Minister has not shown any expression of sympathy or even interest in the fate of his health, stressing that it has deteriorated in the last 24 hours, since he is on his ninth day of hunger strike.
@@ -20,9 +21,9 @@ The four indicated to Ms Koukkidi-Prokopiou, "you could and can either cause or 
 
 "We remind you of your duty as Minister of Justice and that you head a Ministry which has to do with Human Rights, the democratic character of our society and the functioning of the rule of law regardless of the origin, nationality of any person residing in Cyprus," they underline.
 
-The letter itself:
+### The letter itself:
 
-"Dear Minister
+### "Dear Minister
 
 We are sending you this open letter in which we call on you to finally end your silence on the fate and life of the Kurdish fighter Kenan Ayas, who has been detained in the Central Prison for months under a European Arrest Warrant, with a view to his transfer to Germany. As you are well aware, the German authorities, under the pretext of false accusations against him about his participation in terrorist organisations (see Kurdish organisations), are demanding his extradition to Germany with the imminent risk of his subsequent surrender to the Turkish authorities, where he will certainly be subjected to inhuman, humiliating treatment, not excluding his death in the Turkish Prison.
 
@@ -32,7 +33,7 @@ Kenan Ayas, as you are obviously aware, is on his 9th day of hunger strike witho
 
 You could and can either cause or order the suspension or termination of his prosecution or instruct that his provisional release be ordered pending the decision of the Court of Appeal. We remind you of your duty as Minister of Justice and that you head a Ministry which has to do with Human Rights, the democratic character of our society and the functioning of the rule of law irrespective of the origin, nationality of any person residing in Cyprus.
 
-With due respect
+### With due respect
 
 George Koukoumas, Member of Parliament AKEL
 

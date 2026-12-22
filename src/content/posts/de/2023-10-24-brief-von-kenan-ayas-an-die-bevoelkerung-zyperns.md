@@ -9,14 +9,16 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2023/05/4-scaled.jpg"
+featuredImageAlt: "Eine Demonstrationsmenge trägt gelbe Fahnen mit dem Porträt von Kenan Ayaz und ein Transparent gegen Auslieferung und für Demokratie"
 author: "Kenan Observatory"
 wpId: "fill-de-233485"
 ---
-![ ](/wp-content/uploads/2023/05/4-scaled.jpg)
+
+![Eine Demonstrationsmenge trägt gelbe Fahnen mit dem Porträt von Kenan Ayaz und ein Transparent gegen Auslieferung und für Demokratie](/wp-content/uploads/2023/05/4-scaled.jpg)
 
 Eineinhalb Monate nach seinem Treffen mit seinem Verteidiger im Hamburger Hochsicherheitsgefängnis haben wir einen Brief erhalten, den Kenan am Tag seines Treffens mit Herrn Efstathiou verfasst hat.
 
-Der Brief lautet wie folgt:
+### Der Brief lautet wie folgt:
 
 Heute habe ich mich mit meinem Verteidiger Efstathiou getroffen. In diesem Zusammenhang möchte ich den Menschen auf Zypern meinen Dank aussprechen. Die Menschen auf Zypern sind ihrer humanitären und moralischen Verantwortung gerecht geworden, indem sie ihre historischen Werte geschützt haben. Wir teilen den Schmerz der Menschen auf Zypern. Apropos Leid: Heute ist auch der Jahrestag des Massakers vom 6. bis 7. September. Seit dem Massaker vom 6. bis 7. September sind 68 Jahre vergangen. Tatsächlich handelt es sich bei dem 6. und 7. September nicht nur um ein Massaker. Es ist auch das Datum, an dem die Besetzung Zyperns begann. Historisch gesehen besteht hierzu kein großer Zusammenhang, doch anlässlich des heutigen Tages möchte ich darlegen, dass ich zu dieser Erkenntnis infolge meiner intensiven Überlegungen der letzten Tage gelangt bin. Selbstverständlich möchte ich auch auf die historischen Gründe hierfür eingehen und erläutern, wie sich die Besatzungsmentalität offenbart hat.
 
@@ -30,13 +32,9 @@ Den Auftakt zur Invasion Zyperns bildete das Massaker vom 6. und 7. September. S
 
 Obwohl seit dem Massaker in Istanbul, bei dem das Eigentum nicht-muslimischer Bevölkerungsgruppen – insbesondere von Griechen, Armeniern und Juden – geplündert wurde, viele Menschen massakriert und Hunderte von Frauen vergewaltigt wurden, bereits viel Zeit vergangen ist, ist es den Menschen noch immer lebhaft in Erinnerung.
 
-
-
 Die Zeitung „Istanbul Express“, die damals als staatsnah galt, löste die Angriffe mit einem provokativen Artikel aus, in dem es hieß: „Die Griechen haben eine Bombe auf Atatürks Haus in Thessaloniki geworfen“. Die Zeitung, deren Auflage bei etwa 20.000 Exemplaren lag, veröffentlichte zwei Stunden vor Beginn der Ereignisse eine zweite Ausgabe mit der Schlagzeile „Das Haus unseres Atatürk wurde bombardiert“, und an diesem Tag wurden 290.000 Exemplare der Zeitung verkauft. Mitglieder des Vereins „Zypern ist türkisch“, der damals gegen Nichtmuslime organisiert war, verteilten die Zeitung in ganz Istanbul und bereiteten den Boden für ein Massaker an Nichtmuslimen vor.
 
 In der Folge gingen am 6. und 7. September Tausende von Menschen, die provoziert und aufgehetzt worden waren, mit Spitzhacken, Äxten und Stöcken auf die Straße und plünderten nicht-muslimische Häuser und Geschäfte; die Ausschreitungen breiteten sich von Beyoğlu, dem Ausgangspunkt der Ereignisse, bis nach Kurtuluş, Şişli, Nişantaşı, Eminönü, Fatih, Balat, Eyüp, Bakırköy, Yeşilköy, Ortaköy, Arnavutköy, Bebek, Kadıköy, Kuzguncuk und Çengelköy aus, wo zahlreiche Griechen lebten. Die Vorfälle, bei denen die Sicherheitskräfte lediglich zuschauten, ohne einzugreifen, eskalierten nach und nach.
-
-
 
 Offiziellen Angaben zufolge wurden 4.214 Häuser, 1.004 Arbeitsstätten, 73 Kirchen, 1 Synagoge, 2 Klöster und 26 Schulen zerstört. Dutzende Menschen kamen ums Leben. Hunderte Menschen wurden verletzt. Hunderte Frauen wurden vergewaltigt.
 

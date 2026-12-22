@@ -8,10 +8,12 @@ date: "2024-09-02 18:02:47"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2024/09/kenankenan.jpeg"
+featuredImageAlt: "Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera"
 author: "Kenan Observatory"
 wpId: "235895"
 ---
-![ ](/wp-content/uploads/2024/09/kenankenan.jpeg)
+
+![Kenan Ayaz mit Kopfhörern in einem weißen Besprechungsraum hebt das Friedenszeichen zur Kamera](/wp-content/uploads/2024/09/kenankenan.jpeg)
 
 Der kurdische Aktivist Kenan Ayaz ist vom Hanseatischen Oberlandesgericht in Hamburg zu 4 Jahren und 3 Monaten Haft verurteilt worden. Bei der Gerichtsverhandlung am Montag, den 2. September, schloss Kenan Ayaz sein eigenes Plädoyer ab und hörte das Urteil des Dreirichtergerichts auf der Grundlage des einzigen gegen ihn erhobenen Vorwurfs, der Mitgliedschaft in einer terroristischen Vereinigung. Es sei daran erinnert, dass die Staatsanwaltschaft eine Haftstrafe von 4,5 Jahren für Kenan Ayaz empfohlen hatte.
 

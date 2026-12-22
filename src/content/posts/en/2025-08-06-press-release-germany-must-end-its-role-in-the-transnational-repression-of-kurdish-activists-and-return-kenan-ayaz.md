@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/11/kenan-olan.jpg"
+featuredImageAlt: "Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition"
 author: "Kenan Observatory"
 wpId: "235965"
 ---
-![ ](/wp-content/uploads/2023/11/kenan-olan.jpg)
+
+![Kenan Ayaz sits in a courtroom and raises a peace sign, with spectators visible behind a glass partition](/wp-content/uploads/2023/11/kenan-olan.jpg)
 
 **Nicosia, 6 August 2025** – The Observatory for the Trial of Kenan Ayaz unequivocally condemns the prolonged detention of Kenan Ayaz, a Kurdish political refugee and permanent resident of Cyprus, by the German authorities. The refusal to return him to Cyprus — despite explicit assurances and binding legal obligations under EU law — constitutes a flagrant violation of the rule of law and is part of a broader campaign of political persecution and transnational repression against Kurdish activists in Europe.
 
@@ -26,33 +28,24 @@ The Observatory for the Trial of Kenan Ayaz monitors and documents all developme
 
 Kenan Ayaz, a recognized political refugee in the Republic of Cyprus, is the target of political persecution and transnational repression. His trial and conviction in Germany – and especially the illegal delay of his return to Cyprus, despite Germany’s clear commitments – constitute violations of European law, an affront to refugee rights, and a threat to the political freedom of Kurds in Europe.
 
-The Observatory documents:
+### The Observatory documents
 
 - The course of the case
-
-
 - The legal and political irregularities
-
-
 - The role of European institutions and governments
-
-
 - The urgent need for Kenan Ayaz’s immediate return to Cyprus
-
 
 Kenan Ayaz’s case is not isolated. It is a symptom of a broader European crisis: the systematic targeting of Kurdish activists through judicial and policing mechanisms.
 
 The Observatory exists to expose the truth, demand accountability, and defend freedom.
 
-**Cypriot Society Demands Justice**
+### Cypriot Society Demands Justice
 
 Cypriot society, the House of Representatives, and the wider democratic public demand the immediate return of Kenan Ayaz to Cyprus, as required by the very conditions of his extradition.
 
 **MP Giorgos Koukoumas** raised the issue before Parliament with a written question to the Minister of Justice, requesting clarification regarding the ongoing breach of the extradition conditions and the unjustifiable inaction of the German authorities in facilitating Ayaz’s return to Cyprus.
 
 The question and the Minister’s response are available at the following link:
-View the question and response** here**
-
-https://www.kenanwatch.org/wp-content/uploads/2025/08/English-question-of-Koukoumas.pdf
+[View the question and response here](/wp-content/uploads/2025/08/English-question-of-Koukoumas.pdf)
 
 **Kenan Ayaz does not ask for favours. His return to Cyprus is not up for negotiation — it is a legal obligation that some choose to ignore when it is politically inconvenient. And justice delayed is no longer justice — it becomes complicity.**

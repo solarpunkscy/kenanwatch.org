@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/08/judges.jpg"
+featuredImageAlt: "Ink sketch of three judges in robes, two wearing glasses, drawn in dark blue lines on white"
 author: "Kenan Observatory"
 wpId: "234855"
 ---
-![ ](/wp-content/uploads/2024/08/judges.jpg)
+
+![Ink sketch of three judges in robes, two wearing glasses, drawn in dark blue lines on white](/wp-content/uploads/2024/08/judges.jpg)
 
 In the trial against Kenan Ayaz before the Hamburg Higher Regional Court, presiding judge Wende-Spohrs makes it clear what she is trying to do with this trial: demonstrate her position of power - both to Kenan Ayaz, his defense and to the visitors.
 
@@ -24,7 +26,7 @@ As on many other days of the trial, a number of people showed their solidarity w
 
 It seems grotesque, almost like a real-life satire, if you can imagine what happened next: the judge reacted to the above-mentioned announcement by shouting that the person in the audience had to be quiet. After all, she had tested the acoustics of the room herself. She did not say under what circumstances she had tested it. In any case, she could not be heard that morning. This is most likely due to the fact that the technology is inadequate and the visitors have to sit behind a glass panel. The audience again pointed out the volume problem. The judge took this as an opportunity to threaten to fine them if they continued to speak. A member of the defense team then took the floor and was promptly interrupted loudly by Wende-Spohrs. She withdrew the lawyer's right to speak and said he was not allowed to interrupt her reading of the decision. Since the lawyer only tried to point out the audience could not hear properly the second defense lawyer criticized that he was not allowed to speak. Upon this, the judge loudly pointed out that she also did not have the floor at the moment and accused her of being hard of hearing. But that was not enough! After the lawyer again objected that her colleague was not allowed to speak, the judge shouted at her: "You shut up now!" The other attorney rightly took this as an insult, articulated it, and asked for a recess. Wende-Spohrs again shouted at the defense team that they did not have the floor.
 
-Court revokes Kenan Ayaz's right to speak
+### Court revokes Kenan Ayaz's right to speak
 
 The judge then read the court's order prohibiting Kenan Ayaz from reading the remaining pages of his statement dealing with the testimony of the expert witness Dr. Seufert. This part of her reading was now easier to understand, apparently the audience's intervention had been heard and the judge made more effort to speak loudly and clearly. The day before the presiding judge had already threatened Kenan Ayaz that he would be deprived of his right to speak. The judge alleged that Kenan Ayaz’ expressed his own opinion in his statement and explained his own knowledge about the Kurdish-Turkish conflict instead of only dealing with the expert's statement. However, even the representative of the Office of the Federal Public Prosecutor argued that Kenan Ayaz should be allowed to continue his testimony. This was done by the prosecution in hope that "further statements would make concrete reference to the expert opinion".
 
@@ -37,7 +39,7 @@ This was substantiated by the decision not to allow Kenan Ayas to finish his sta
 
 At the end of the trial day, the defense began to file an extensive motion attacking the political nature of the trial and the prosecution's case. As this could not be completed, the trial will continue on March 20.
 
-Further trial dates
+### Further trial dates
 
 By court order, visitors' ID cards are currently being copied. The reason for this is that the presiding judge does not like the solidarity shown to the defendant by clapping. Further hearing dates are
 

@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-177"
 ---
+
 Seine provisorische Zelle befindet sich oberhalb der „Gefangenengräber“, über den Zellen der EOKA-Kämpfer und insbesondere über denen der zum Tode Verurteilten. Es war das erste Gespräch, das Ibrahims Bruder mit uns führte, als wir durch das Zentralgefängnis gingen. Kenan wiederholte es im Besuchsraum – eines seiner letzten Gespräche, bevor er nach Deutschland ausgeliefert wurde. Er wollte dem Justizminister keine Antwort geben, sondern nutzte die Stunde, die uns zur Verfügung stand, lieber dazu, uns seine Geschichte zu erzählen – die Geschichte Kurdistans –, aber auch seine Sicht auf die Entscheidung des Obersten Gerichtshofs und seine Sorge um die Zukunft unserer Völker.
 
 Er sprach eindringlich zu uns über den treuesten Verbündeten der Türkei in Europa, Deutschland, über das Spiel, in das die zyprische Führung verwickelt war, über Erdogans faschistisches Regime sowie über die Ausrottung der Kurden in der Türkei und in Syrien. Mit aufrichtiger Ergriffenheit sprach er zu uns über die EOKA und ihre Guerillakämpfer, die türkische Invasion, aber auch über unseren gemeinsamen Helden Theophilos Georgiades, der den Kurden und Zyprioten noch immer den Weg weist. Es wird erwartet, dass er am Donnerstag, dem 25. Mai, als „Geschenk“ von Präsident Christodoulides an den deutschen Bundeskanzler Olaf Scholz nach Deutschland überstellt wird, wie er mit einem Lächeln erklärt, wobei er sich weigert, sich angesichts seiner Verurteilung zu beugen.

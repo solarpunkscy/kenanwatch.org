@@ -9,10 +9,12 @@ categories:
   - "news"
   - "six-articles-for-kenan"
 featuredImage: "/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg"
+featuredImageAlt: "A masked protester with a raised fist holds a flyer showing Kenan Ayaz and the words Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "167"
 ---
-![ ](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
+
+![A masked protester with a raised fist holds a flyer showing Kenan Ayaz and the words Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2023/09/cache_500x500_4711381_861934_20032023123110.jpg)
 
 In 1999, by decision of the Greek government of Kostas Simitis and in particular of the then Foreign Minister Theodoros Pangallos, the leader of the PKK, Abdullah Ocalan, was handed to Turkey on a plate.
 
@@ -45,7 +47,6 @@ Today, with its shameful decision, the Larnaca District Court of Larnaca, has co
 Judge Papathanasiou's excuses that he made his decision on two conditions sound completely cheap. These "conditions" are
 
 1. a) the non-extradition of Ayas from Germany to Turkey
-
 2. b) the serving of any sentence decided by the German Court, in Cyprus
 
 However, as thousands of Kurdish fighters, unlike Judge Papathanasiou, know very well due to their experience and experiences, these conditions are just empty words. The relations between Germany and Turkey are so strong that no "assurance" of a Cypriot provincial judge can overcome them. This means that if the decision of the Larnaca District Court to extradite the militant Kenan Agias is actually executed, Cyprus will be complicit in the torture of an intellectual militant, against whom there is absolutely no evidence of a criminal act, in the hands of the Germans and the Turks. Moreover, it will set a precedent for the unsafe hosting of political fighters, with all that this implies in terms of morality, credibility, etc...

@@ -9,29 +9,25 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas"
 author: "Kenan Observatory"
 wpId: "235277"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz hebt im Gerichtssaal das Friedenszeichen, mit NDR-Hamburg-Journal-Einblendung und Zuschauern hinter Glas](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Während des gesamten Gerichtsverfahrens gegen den kurdischen Kämpfer Kenan Ayaz, vom Bezirksgericht Larnaca bis zum Obersten Gerichtshof und natürlich dem Hohen Bezirksgericht von Hanceati, wurde sein Recht auf Selbstverteidigung verletzt. Einer dieser Momente war die Weigerung des Gerichtspräsidenten, die Aussage von Kenan Ayaz bezüglich des Gutachtens von Dr. Günter Seufert zu vervollständigen, ein Gutachten über die kurdische Frage und den Konflikt zwischen dem türkischen Staat und dem kurdischen Widerstand. Sie folgt im vollen Wortlaut:
 
 Ich möchte von meinem Recht nach § 257 Abs. 1 StPO Gebrauch machen, mich zu dem von Herrn Dr. Seufert vorgelegten Gutachten zu äußern, und ich möchte außerdem beantragen, dass die Texte von Herrn Dr. Günter Seufert, die teilweise inhaltlich von dem abweichen, was er in der mündlichen Verhandlung gesagt hat, und die teilweise das vertiefen, was in dem Gutachten gesagt wurde, verlesen werden. Ich halte das für wichtig, weil er mir auf meine Frage hin gesagt hat, dass seine alten Texte noch gültig sind, und ich ihn in der mündlichen Verhandlung schon mit einigen von ihnen konfrontiert habe.
 
-Aus diesen Gründen beantrage ich, die folgenden Texte von Dr. Günter Seufert zu verlesen:
+### Aus diesen Gründen beantrage ich, die folgenden Texte von Dr. Günter Seufert zu verlesen:
 
 - "Von der Lösung der kurdischen Frage zu den Beziehungen zu Kurdistan. Die Verhandlungen der türkischen Regierung mit der PKK" (Akte III.7. S. 120-126),
-
 - "Die Kurden als zentraler Faktor der politischen Entwicklung in der Türkei: Wie geht es weiter mit dem PKK-Verbot?" (Anhang 1, S. 61-76),
-
 - "Fazit: Die Schwäche der Nationalstaaten im Nahen Osten zwingt Europa zu einer neuen Kurdenpolitik" (Anhang 1, S. 77-84),
-
-- Ein Artikel für Zeit Online vom 13. September 2015 mit dem Titel "Das wird die PKK nur stärken" (https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft) (Anhang 2),
-
-- Artikel mit dem Titel "Die Beziehungen zwischen Türken und Kurden drohen zu zerbrechen" vom 10. September 2015 (https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen) (Ordner III.7 S. 127-129),
-
-- Die Bundeszentrale für politische Bildung veröffentlichte "Meinung: Kurden in Syrien - wie immer in der Mitte" (https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/) (Anhang 3) und
-
+- Ein Artikel für Zeit Online vom 13. September 2015 mit dem Titel "Das wird die PKK nur stärken" ([https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft](https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft)) (Anhang 2),
+- Artikel mit dem Titel "Die Beziehungen zwischen Türken und Kurden drohen zu zerbrechen" vom 10. September 2015 ([https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen](https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen)) (Ordner III.7 S. 127-129),
+- Die Bundeszentrale für politische Bildung veröffentlichte "Meinung: Kurden in Syrien - wie immer in der Mitte" ([https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/](https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/)) (Anhang 3) und
 - Le Monde diplomatique Artikel "Mit den Kurden, gegen die Kurden" vom 11. Januar 2018 (Anlage 4).
 
 Außerdem bitte ich um Einsicht in zwei Antworten der Bundesregierung auf eine parlamentarische Anfrage - Drucksache 19/15099 (Anlage 5) und Drucksache 19/25656 (Anlage 6) - sowie in einen Artikel der Deutschen Welle vom 14. November 2019 mit dem Titel "SETA: Eine Stiftung im Dienste der AKP" (Anlage 7).
@@ -106,7 +102,7 @@ Ebenfalls in der bpb erschienen, "Meinung: Kurden in Syrien - wie immer im Nirge
 
 Wie man sieht, hat der Experte sehr wichtige Beobachtungen gemacht. Ich habe nur einige seiner Artikel zitiert; es gibt viele Artikel mit ähnlichem Inhalt. Wie aus diesen Auszügen ersichtlich wird, zeichnet der Sachverständige in seinen öffentlichen Schriften ein anderes Bild.
 
-1.Die Analyse der kurdisch-türkischen Beziehungen ist das schwierigste Fach der Soziologie. Der Experte ist auch Soziologe, was ich von ihm erwartet habe. Die Schwierigkeit bei der Analyse der kurdischen Frage rührt nicht nur daher, dass man die Natur dieser Beziehung überhaupt nicht kennt oder nicht kennen will, sondern auch daher, dass man sie willkürlich und willkürlich mit Plattitüden abtrennen will, die keine wissenschaftliche Grundlage haben. Deshalb ist es notwendig, die volle Kraft der Sozialwissenschaft zu nutzen, um das Verhältnis richtig zu bestimmen und auf dieser Grundlage eine Lösung zu finden.
+1. Die Analyse der kurdisch-türkischen Beziehungen ist das schwierigste Fach der Soziologie. Der Experte ist auch Soziologe, was ich von ihm erwartet habe. Die Schwierigkeit bei der Analyse der kurdischen Frage rührt nicht nur daher, dass man die Natur dieser Beziehung überhaupt nicht kennt oder nicht kennen will, sondern auch daher, dass man sie willkürlich und willkürlich mit Plattitüden abtrennen will, die keine wissenschaftliche Grundlage haben. Deshalb ist es notwendig, die volle Kraft der Sozialwissenschaft zu nutzen, um das Verhältnis richtig zu bestimmen und auf dieser Grundlage eine Lösung zu finden.
 
 Eine korrekte Definition der kurdischen Realität wird zu einer korrekten Diagnose eines Problems führen, dessen Auswirkungen auch die europäische Agenda beschäftigen. Diese Diagnose entscheidet wesentlich über das Schicksal der Demokratie in der Türkei. In diesem Sinne wird eine demokratische Lösung in der Türkei zur Entwicklung wichtiger Lösungen für die Probleme im Nahen Osten, im Kaukasus, in Zentralasien und sogar auf dem Balkan beitragen. Das Ausmaß und die internationale Bedeutung des Problems ergeben sich aus dieser Realität. Ansätze, die das Problem verleugnen oder im Gegenteil so übertreiben, als gäbe es keine Chance auf eine Lösung, wie dies bisher der Fall war, werden uns nicht nur daran hindern, einen positiven Beitrag zu diesem Problem zu leisten, sondern auch zu einer Verschärfung der Krise führen.
 
@@ -418,7 +414,7 @@ Wenn der Sachverständige an vielen Stellen seines schriftlichen Gutachtens, z. 
 
 Der Sachverständige sagte, die Konvention enthalte nicht den Satz "Die Würde des Menschen ist unantastbar". Er urteilte unter diesem Gesichtspunkt. Darauf habe er sehr viel Wert gelegt. Er betrachtete dies als eine grundlegende Maßnahme. Aber im sechsten Artikel der Konvention, unter dem Titel "Grundrechte und Grundfreiheiten", heißt es wie folgt:
 
-"Grundrechte und Grundfreiheiten
+### "Grundrechte und Grundfreiheiten
 
 Die Gründungserklärung und die Grundsätze der KCK-Charta sind der Kern der Grundrechte und -freiheiten. Eine Gesellschaft, die aus verschiedenen Gemeinschaften und Gruppen besteht und auf der Gleichheit dieser Gruppen beruht, ist eine demokratische Gesellschaft. Die KCK achtet auf die Ausübung der individuellen Rechte zusammen mit den kollektiven Rechten. Sie beruht auf der Wahrung des Gleichgewichts zwischen dem Einzelnen und der Gesellschaft. Sie garantiert alle Rechte und Freiheiten innerhalb einer multikulturellen, demokratischen Nation auf der Grundlage des demokratischen Rechts.
 

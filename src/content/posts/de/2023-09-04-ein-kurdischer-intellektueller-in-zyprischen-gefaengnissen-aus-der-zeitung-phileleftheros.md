@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-246"
 ---
+
 Der kurdische politische Flüchtling Kenan Ayas, der am 15. März am Flughafen Larnaca aufgrund eines deutschen Haftbefehls wegen des Verdachts der Mitgliedschaft in einer terroristischen Vereinigung, nämlich der Kurdischen Arbeiterpartei (PKK), festgenommen wurde, bleibt bis Freitag in Haft. Ayas, der seit zehn Jahren in Zypern lebt, hat in der Türkei eine 13-jährige Haftstrafe verbüßt und wird von Ankara ebenso ins Visier genommen wie andere Kurden oder Türken in Europa und anderen Teilen der Welt.
 
 Die gestrige Verhandlung vor dem Bezirksgericht Larnaca war rein verfahrensrechtlicher Natur und betraf die Bewilligung von Prozesskostenhilfe für den 48-jährigen Kurden, natürlich auf der Grundlage eines Gutachtens des Sozialamtes, das kurzfristig und in letzter Minute vor Ort hinzugezogen wurde, um den Antrag von Kenan Ayas zu prüfen. Bezirksrichter Michael Papathanasiou gab dem Antrag der Staatsanwaltschaft und ihres Vertreters, Vassilis Bisa, auf weitere Inhaftierung des kurdischen Kämpfers bis Freitag statt.
@@ -22,7 +23,7 @@ Ihm wurde zudem eine Frist gesetzt, um seine Stellungnahme zum Auslieferungsverf
 
 Gestern fand vor dem Bezirksgericht Larnaca eine Solidaritätskundgebung für Kenan Ayas statt. Eine Gruppe kurdischer und zypriotischer Solidaritätsaktivisten versammelte sich während der Verhandlung und trug kurdische Flaggen sowie Fahnen mit dem Konterfei des kurdischen Führers Abdullah Öcalan. Es sei darauf hingewiesen, dass der 21. März für die Kurden ein wichtiger Feiertag ist, nämlich Nevroz. An diesem Tag feiern die Kurden und andere Völker Mesopotamiens die Frühlings-Tagundnachtgleiche. Insbesondere für die Kurden ist dies sowohl ein Nationalfeiertag als auch Neujahrstag.
 
-Wer ist Kenan Ayas?
+### Wer ist Kenan Ayas?
 
 Der 48-jährige Kurde, der nach wie vor zu Unrecht in Haft sitzt, ist seit seiner Flucht aus der diktatorischen Türkei sowohl in Deutschland als auch in Zypern politisch sehr aktiv. Es liegt keine Vermutung einer Straftat gegen ihn vor, es sei denn, die zyprische Justiz betrachtet den Kampf für die Freiheit der Kurden als Terrorismus. Seine Reden wurden in bedeutenden Publikationen veröffentlicht; eine davon hielt er im April 2015 in Hamburg. Der kurdische Forscher und Aktivist nahm damals an einer internationalen Konferenz teil, auf der er einen Vortrag mit dem Titel „Kapitalismus – Macht- oder Wertakkumulation?“ hielt.
 

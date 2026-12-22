@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "242"
 ---
+
 The Minister of Justice and the Government Spokesman were surprised yesterday on television because, they said, some people were demanding that they intervene in the justice system in the case of the Kurdish militant Kenan Ayas. Alas, they said, if we interfered with the judiciary! Woe betide a minister calling the judges and telling them what to decide!
 
 Indeed, it is we who are surprised at what they say. For, they are trying to present a political issue, like the political arguments of those who criticise the prosecution of Ayas, as a matter of institutions and powers. No one expected them to interfere with the judges. But, before the case reached the judges it is the police who arrested Ayias, not the judges. And in the courts it is the prosecution that came forward to support the prosecution of Germany. The prosecution represented the government when arguing to convince the judges that Ayas is indeed a terrorist and should be extradited to Germany.

@@ -8,11 +8,13 @@ date: "2025-08-13 09:54:11"
 categories:
   - "nachrichten"
   - "presseerklaerungen"
-featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg"
+featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235999"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image-1.jpg)
+
+![Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 Am 12. August 2025 hat das Bezirksgericht Larnaka das vom Oberlandesgericht Hamburg am 2. September 2024 verhängte Urteil von vier Jahren und drei Monaten gegen Kenan Ayaz in Verbindung mit der Entscheidung des Bundesgerichtshofs vom 3. Mai 2025 in der Republik Zypern anerkannt und für vollstreckbar erklärt.
 

@@ -8,10 +8,12 @@ date: "2024-09-02 18:02:47"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2024/09/kenankenan.jpeg"
+featuredImageAlt: "Kenan Ayaz, wearing headphones in a white meeting room, raises a peace sign toward the camera"
 author: "Kenan Observatory"
 wpId: "235890"
 ---
-![ ](/wp-content/uploads/2024/09/kenankenan.jpeg)
+
+![Kenan Ayaz, wearing headphones in a white meeting room, raises a peace sign toward the camera](/wp-content/uploads/2024/09/kenankenan.jpeg)
 
 The Kurdish militant Kenan Ayaz has been sentenced to 4 years and 3 months imprisonment by the Hanseatic High District Court in Hamburg. At the court hearing on Monday 2 September, Kenan Ayaz completed his own plea and heard his sentence from the three-judge court on the basis of the only charge against him, that of membership of a terrorist organisation. It will be recalled that the Prosecution had recommended a 4.5-year prison sentence for Kenan Ayaz.
 

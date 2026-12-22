@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/01/20240112-kopf-jpge2631b-image.jpg"
+featuredImageAlt: "People in winter clothes stand in snow before a courthouse, holding Kenan Ayaz photos and a banner against criminalizing the Kurdish movement"
 author: "Kenan Observatory"
 wpId: "235739"
 ---
-![ ](/wp-content/uploads/2024/01/20240112-kopf-jpge2631b-image.jpg)
+
+![People in winter clothes stand in snow before a courthouse, holding Kenan Ayaz photos and a banner against criminalizing the Kurdish movement](/wp-content/uploads/2024/01/20240112-kopf-jpge2631b-image.jpg)
 
 ## In the trial against Kenan Ayaz, the State Security Senate at Hamburg Higher Regional Court has once again made it clear that it does not attach great importance to publicity and considers it to be an imposition.
 
@@ -23,13 +25,16 @@ The trial will continue on 24 April. The court has announced that it will then d
 
 Further scheduled dates are: 24 April, 2 May, 31 May from 1 p.m., 6 June, 19 June until 1 p.m., 27 June, 2 July, 9 July, 11 July, 17 July, 22 July and 19 August. The trial will take place on the 1st floor of the Hamburg Higher Regional Court at Sievekingplatz 3, either in room 237 or 288. The hearings usually start at 9.30 a.m.
 
-**Postal address and donation account**
+### Postal address and donation account
+
 The website kenanwatch.org provides information in Greek, English and German about the trial and the protests in Cyprus and Germany. Kenan Ayaz is happy to receive mail. Letters can also be written in languages other than Kurdish or Turkish, as translation is guaranteed. Please note the spelling of the authority's name ‘Ayas’ so that the letters can be delivered.
 Kenan Ayas
 Hamburg remand centre
 Holstenglacis 3
 20355 Hamburg
-Donation account:
+
+### Donation account:
+
 Rote Hilfe e.V. OG Hamburg
 Keyword: Free Kenan
 IBAN: DE06200100200084610203

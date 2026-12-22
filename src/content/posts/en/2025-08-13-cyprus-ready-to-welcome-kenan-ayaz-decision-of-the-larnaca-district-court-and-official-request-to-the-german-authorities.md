@@ -9,10 +9,12 @@ categories:
   - "news"
   - "press-releases"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "235997"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
+
+![Protesters in rain hold a large white banner against criminalizing the Kurdish movement and a smaller banner about Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 On 12 August 2025, the Larnaca District Court recognised and declared enforceable in the Republic of Cyprus the prison sentence of four years and three months imposed on Kenan Ayaz by the Higher Regional Court of Hamburg on 2 September 2024, in conjunction with the decision of the Federal Court of Justice of Germany dated 3 May 2025.
 

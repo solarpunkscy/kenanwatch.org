@@ -9,26 +9,28 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2023/05/3-scaled.jpg"
+featuredImageAlt: "Eine gelbe Fahne mit dem Porträt von Kenan Ayaz wird in einem Straßenmarsch mit weiteren gelben Fahnen getragen"
 author: "Kenan Observatory"
 wpId: "235630"
 ---
-![ ](/wp-content/uploads/2023/05/3-scaled.jpg)
+
+![Eine gelbe Fahne mit dem Porträt von Kenan Ayaz wird in einem Straßenmarsch mit weiteren gelben Fahnen getragen](/wp-content/uploads/2023/05/3-scaled.jpg)
 
 ## In Hamburg ist der PKK-Prozess gegen den kurdischen Aktivisten Kenan Ayaz fortgesetzt worden. Die Verteidigung stellte den Antrag, das Video vom Newrozfest 2013 in Amed mit der Botschaft Abdullah Öcalans zu zeigen.
 
 Nachdem drei Hauptverhandlungstage im Prozess gegen Kenan Ayaz wegen Mitgliedschaft in der PKK im Zuge des Bahnstreiks ausgefallen waren, wurde am Mittwoch weiter vor dem Oberlandesgericht Hamburg verhandelt. Dabei wurden in erster Linie von der Verteidigung gestellte Anträge wie zum Selbstleseverfahren abgelehnt und neue eingebracht – darunter auch ein Video zum Newrozfest 2013 in Amed (tr. Diyarbakır), bei dem ein Brief von Abdullah Öcalan zu dem damals begonnenen Friedensprozess verlesen wurde.
 Die Gerichtsvorsitzende Wende-Spohrs eröffnete den 15. Hauptverhandlungstag mit einer Ablehnung des Einspruchs der Verteidigung gegen das Selbstleseverfahren. Bereits in der Vergangenheit wurde mehrfach Widerspruch gegen diese Anordnung eingelegt. Auch Kenan Ayaz’ zypriotischer Verteidiger Efstathios C. Efstathiou hatte diese mit Blick auf das besonders hohe Informationsinteresse der Öffentlichkeit Zyperns mehrfach kritisiert. Das Selbstleseverfahren ist in PKK-Prozessen in Deutschland ein gängiges Vorgehen, um die Angeklagten fließbandgleich aburteilen zu können. Urkunden, die im Selbstleseverfahren nach § 249 Abs. 2 StPO eingeführt werden, werden nicht in der öffentlichen Hauptverhandlung verlesen, sondern nur vom Gericht und den Verfahrensbeteiligten. Die Öffentlichkeit hat somit nicht die Möglichkeit, Kenntnis von ihrem Inhalt zu nehmen.
 
+### Anträge zu vergangenen Urteilen und dem laufenden KCK-Verfahren
 
-**Anträge zu vergangenen Urteilen und dem laufenden KCK-Verfahren**
 Die Anträge, die die Verteidigung unter anderem im weiteren Verlauf stellte, nehmen zum einen auf die Erklärung von Kenan Ayaz und zum anderen auf gemachte Ausführungen des Sachverständigen Dr. Seufert Bezug. Zunächst wurde die Verlesung von Urkunden sowie eines Zeitungsartikels beantragt.
 Bei der ersten zu verlesenden Urkunde handelt es sich um das Urteil vom 6. Oktober 2009 aus Erzurum, in dem Kenan Ayaz vom Vorwurf der Mitgliedschaft in der PKK freigesprochen worden ist. Aufgrund einer unter Folter erpressten Aussage eines Dritten und einer ebenfalls unter Folter gesetzten Unterschrift von Ayaz, die er vor Gericht widerrief, wurde er 1995 zu 15 Jahren Haft verurteilt, von denen er elf Jahre und drei Monate absaß.
 Gegen den Freispruch legte die Staatsanwaltschaft im Jahr 2013 Widerspruch ein. Es wurde beantragt, die Revisionsentscheidung zu verlesen, mit der der Widerspruch erst nach vier Jahren, im Jahr 2013, zurückgewiesen wurde.
 Die dritte zu verlesende Urkunde stellt ein Hauptverhandlungsprotokoll aus einem abgetrennten Teil des KCK-Hauptverfahrens von Anfang 2022 dar. Aus diesem geht hervor, dass unter anderem Kenan Ayaz gesucht wird und in diesem Zusammenhang seitens des Gerichts ein Schreiben an die Generaldirektion für Internationales Recht und die Europäische Union gesandt wurde. Ob die Angeklagten und damit auch Ayaz bereits zur internationalen Fahndung ausgeschrieben worden sind, ist nicht bekannt. Allerdings müsse laut Verteidigung davon ausgegangen werden.
 In der Begründung für den Antrag wurde auf die Anhörung des Sachverständigen Dr. Seufert hingewiesen. Dieser hatte ausgeführt, dass mit den KCK-Verfahren die kurdische Zivilgesellschaft in ihrer Breite kriminalisiert wurde – unabhängig davon, ob die Menschen tatsächlich Mitglieder der PKK oder zum Beispiel als Gewerkschafter:innen und Umweltschützer:innen aktiv waren. Denn Ziel der Verfahren sei es gewesen, die mit Blick auf den Friedensprozess und die Friedenszeit aufgebauten Strukturen der kurdischen Zivilgesellschaft zu zerstören.
 
+### Newroz 2013: „Endlich beginnt eine neue Ära ...“
 
-**Newroz 2013: „Endlich beginnt eine neue Ära ...“**
 Um die Angaben des Sachverständigen Dr. Seufert zu ergänzen und zu vertiefen sowie mit Blick auf die Erklärung von Kenan Ayaz zu seinen persönlichen Verhältnissen, beantragte die Verteidigung, dass in der Hauptverhandlung ein Video von der Newrozfeier 2013 in Amed gezeigt werde. Das Fest in jenem Jahr ist von besonderer Bedeutung, da hier offiziell der Beginn der Friedensverhandlungen mit der türkischen Regierung verkündet wurde. Letztere beendete jenen Prozess im Juli 2015. Die Verteidigung beschrieb, was in dem zu zeigenden Video zu sehen ist:
 Ein großer Platz, auf dem ca. eine Million Menschen Newroz feiern. Von diesem geht eine friedliche und festliche Stimmung aus. Viele tragen traditionelle Kleidung, es wird getanzt und gesungen. Angesichts der wahrscheinlich eine Million Teilnehmenden könne bei der kurdischen Bewegung von einer Volksbewegung gesprochen werden.
 Es sind auch einige Fahnen zu sehen, manche mit einem Bild von Abdullah Öcalan, andere sind Fahnen der PKK und wiederum andere tragen die kurdischen Farben. Das Bühnenprogramm ist geprägt von Musik- und Redebeiträgen. Schließlich wird die Verlesung eines Briefes von Abdullah Öcalan angekündigt, was mit großem Jubel begrüßt wird. Der Sachverständige Dr. Seufert hatte in einer Anhörung kurz über den verlesenen Brief von Öcalan berichtet, weshalb die Verteidigung das Video als ergänzende Beweisaufnahme geboten sieht.
@@ -50,8 +52,8 @@ Um dies greifbar zu machen, trug die Verteidigung die Botschaft Öcalans in Ausz
 )
 Mit dem Inhalt des Briefes von Abdullah Öcalan, den auch Dr. Seufert erwähnt hatte, lässt sich der Verteidigung folgend „die tiefgreifende ideologische und politische Neuausrichtung der PKK seit 2005 belegen und damit auch das Konstrukt der Anklage einer vermeintlichen Kontinuität des ideologischen Fundaments und der Ziele der PKK, die von 1978 bis heute gezogen wird, widerlegen und zeigen, dass es eine dauerhafte Abkehr vom Ziel eines eigenen mit Waffengewalt durchzusetzenden kurdischen Staats gegeben hat.“
 
+### Anträge zur völkerrechtlichen Bewertung von türkischen Invasionen
 
-**Anträge zur völkerrechtlichen Bewertung von türkischen Invasionen**
 Auch in einem weiteren Antrag bezog sich die Verteidigung auf Ausführungen des Sachverständigen Dr. Seufert, die türkischen Invasionen in Rojava und Nordirak betreffend und damit das Territorium souveräner Nachbarstaaten der Türkei. Auffallend ist, dass die Invasionen seitens der Türkei verharmlosend als „Operationen“ bezeichnet werden. Es wurden türkische Angriffe angeführt, die vor und während des angeblichen Tatzeitraums von Kenan Ayaz durchgeführt wurden. So zum Beispiel die „Operation Schutzschild Euphrat“, die vom 24. August 2016 bis März 2017 durchgeführt wurde. Im Fokus standen hier westlich des Euphrats gelegenen syrische Gebiete. Angeblich sollte hier der IS bekämpft werden. Doch tatsächlich zielte man auf die Vertreibung der kurdischen Bevölkerung und Errichtung eines „Sicherheitsstreifens“ ab. Mit der „Operation Olivenzweig“ im Januar 2018 wurden die Stadt Afrin und die umliegende Region eingenommen. Am 9. Oktober 2019 begann die „Operation Friedensquelle“. Während dieser wurden Gebiete östlich des Euphrats angegriffen, um im Zuge der Vertreibung der kurdischen Bevölkerung einen 30 Kilometer breiten Sicherheitsstreifen zu einzurichten. Schließlich wurde auf die seit 2019 bis heute vor allem im Frühjahr stattfindenden Angriffe auf die von der PKK kontrollierten Gebiete im Nordirak unter der Operationsbezeichnung „Kralle“ verwiesen.
 Für die völkerrechtliche Bewertung beantragte die Verteidigung, Gutachten des Wissenschaftlichen Dienstes des Bundestages zu verlesen. Diese sollen der Ergänzung und Vertiefung der von Dr. Seufert gemachten Angaben dienen, die Wissenslücken aufweisen würden. Allerdings habe er bereits darauf verwiesen, dass die irakische Zentralregierung gegen die türkischen Invasionen protestiert und für diese keine Zustimmung erteilt hat. Dies sei insofern entscheidungsrelevant, da die Invasionen den vermeintlichen Tatzeitraum von Kenan Ayaz betreffen. Außerdem ergebe sich aus ihnen, dass die PKK sich im Nordirak gegen völkerrechtswidrige Angriffe des türkischen Militärs verteidigt habe.
 Der Verhandlungstag endete mit der Bekanntgabe von geänderten und ergänzten Terminen. Der 5., 8. und 12. Februar entfallen aufgrund des Selbstleseverfahrens. Der nächste Prozesstermin ist der 6. Februar 2024. Unter solidarischem Applaus verließen die Beobachter:innen des Prozesses den Besucherraum.
@@ -74,7 +76,9 @@ Kenan Ayas
 Untersuchungshaftanstalt Hamburg
 Holstenglacis 3
 20355 Hamburg
-Spenden könnt ihr an:
+
+### Spenden könnt ihr an:
+
 Rote Hilfe e.V. OG Hamburg
 Stichwort: Free Kenan
 IBAN: DE06200100200084610203

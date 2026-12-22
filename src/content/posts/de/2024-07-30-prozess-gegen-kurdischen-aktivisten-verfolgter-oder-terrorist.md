@@ -9,14 +9,16 @@ categories:
   - "nachrichten"
   - "artikel"
 featuredImage: "/wp-content/uploads/2024/06/20240607-23-06-2023-hamburg-hamburg-da-tutsak-kenan-ayaz-icin-eylem-jpg8a626c-image.jpg"
+featuredImageAlt: "Hände halten ein ausgedrucktes Foto von Kenan Ayaz in einem weißen Latz mit Grève de la faim bei einer Versammlung im Freien"
 author: "Kenan Observatory"
 wpId: "235454"
 ---
-![ ](/wp-content/uploads/2024/06/20240607-23-06-2023-hamburg-hamburg-da-tutsak-kenan-ayaz-icin-eylem-jpg8a626c-image.jpg)
+
+![Hände halten ein ausgedrucktes Foto von Kenan Ayaz in einem weißen Latz mit Grève de la faim bei einer Versammlung im Freien](/wp-content/uploads/2024/06/20240607-23-06-2023-hamburg-hamburg-da-tutsak-kenan-ayaz-icin-eylem-jpg8a626c-image.jpg)
 
 ## Seit November steht Kenan Ayaz in Hamburg vor Gericht. Ihm wird vorgeworfen, Demonstrationen für die PKK organisiert zu haben. Könnte es sich um Terrorismus handeln?
 
-### Ein Artikel von **Bartholomäus von Laffert**
+*Ein Artikel von Bartholomäus von Laffert*
 
 Der Besucherraum im Untersuchungsgefängnis Holstenglacis ist stickig und eng. Ein Mann mit blau-grün kariertem Hemd, randloser Brille und schütterem Haar sitzt hinter einer Glasscheibe. Die deutschen Sicherheitsbehörden halten ihn für einen Terroristen. Er selbst sagt: „Ich habe in meinem Leben noch nie einer Ameise etwas zuleide getan“. Kenan Ayaz, 49, ein Kurde aus der Türkei, sitzt seit 13 Monaten in Hamburg in Untersuchungshaft. Im Falle einer Verurteilung drohen ihm viereinhalb Jahre Gefängnis.
 
@@ -30,7 +32,7 @@ Kenan Ayaz
 
 Es gibt aber auch eine andere Sichtweise, nämlich dass die Gewalt der PKK eine Reaktion auf die Unterdrückung der Kurden in der Türkei ist. Dass die PKK seit Jahren um Frieden bemüht ist, während der türkische Präsident Recep Tayyip Erdoğan die Verhandlungen 2015 abbrach. Und vor allem: dass die PKK seit Mitte der 1990er Jahre keinen terroristischen Akt mehr in Deutschland begangen hat. Ist das Verfahren gegen Kenan Ayaz vor diesem Hintergrund verhältnismäßig, oder reagiert die deutsche Politik gar auf Erdoğans Wünsche?
 
-**Kein Einzelfall**
+### Kein Einzelfall
 
 Um in den Besucherraum zu gelangen, muss man sechs schwere Türen aus Eisen und Panzerglas passieren und an mehreren Sicherheitsleuten vorbeigehen. Sie werden von einem kurdischen Dolmetscher und einem LKA-Beamten begleitet, der in den nächsten 30 Minuten darauf achtet, dass das Gespräch nicht auf den Prozess oder die PKK kommt.
 
@@ -42,7 +44,7 @@ Der Fall Ayaz ist kein Einzelfall. Nach Informationen der kurdischen Nachrichten
 
 Ein weiterer Fall betrifft Mehmet Çakas. Çakas wurde am 10. April vom Oberlandesgericht Celle wegen „Mitgliedschaft in einer terroristischen Vereinigung im Ausland (PKK)“ zu zwei Jahren und zehn Monaten Haft verurteilt. Das Urteil ist noch nicht rechtskräftig. Am 13. Juni wurde die kurdische Frauenrechtlerin Gülhatun Kara in Frankreich aufgrund eines deutschen Auslieferungsersuchens festgenommen, berichtet das Portal ANF. Die Staatsanwaltschaft Koblenz bestätigt die Festnahme eines Beschuldigten in Frankreich. Aus Datenschutzgründen bleibt unklar, ob es sich um Kara handelt.
 
-**Folter im türkischen Gefängnis**
+### Folter im türkischen Gefängnis
 
 Wie fühlt es sich für Kenan Ayaz an, nach der Verfolgung in der Türkei wieder in Deutschland im Gefängnis zu sitzen? Ein Lächeln huscht über sein Gesicht. „Haben Sie sich mit meiner Biografie befasst?“, fragt Ayaz. Er hat seine Geschichte in einer persönlichen Erklärung vor Gericht erzählt.
 
@@ -56,7 +58,7 @@ Diyarbakir, 1993: Die türkische Armee stoppt eine Demonstration während des ku
 
 Nach Angaben seiner Anwältin Antonia von der Behrens wurde er aufgrund seines Geständnisses zu 15 Jahren Haft verurteilt, von denen er mehr als 11 verbüßte. Im Jahr 2009 wurde er erneut inhaftiert, nachdem er einem kurdischen Freund im Kommunalwahlkampf geholfen hatte. Nach sechs Monaten wurde er von der Anklage, Mitglied der PKK zu sein, freigesprochen und freigelassen.
 
-**Ein politisch motivierter Prozess?**
+### Ein politisch motivierter Prozess?
 
 Im Jahr 2010 wurde er zusammen mit 150 weiteren Personen im sogenannten Hauptverfahren gegen die KCK, eine Unterorganisation der PKK, angeklagt. Er flieht nach Zypern, wo er als politischer Flüchtling anerkannt wird. In den folgenden Jahren reist er immer wieder durch Europa, um Freunde und Familie zu besuchen - und um für die PKK zu arbeiten, wie ihm die deutsche Staatsanwaltschaft vorwirft.
 
@@ -68,7 +70,7 @@ Während der Krieg des türkischen Militärs gegen die PKK in der Türkei Anfang
 
 Dabei wird ein türkischer Staatsbürger getötet und mehrere Personen verletzt. Im Juni 1993 nehmen mutmaßliche PKK-Anhänger Geiseln im türkischen Generalkonsulat und fordern vom damaligen Bundeskanzler Helmut Kohl eine öffentliche Erklärung: Er solle die „Kriegshandlungen“ der türkischen Regierung gegen die Kurden verurteilen. Aufgrund der Waffenexporte betrachtete die PKK Deutschland als „Kriegsgegner Nummer zwei“. Daraufhin wurde die PKK 1993 mit einem Betätigungsverbot belegt.
 
-**Einstufung der PKK nicht mehr zeitgemäß**
+### Einstufung der PKK nicht mehr zeitgemäß
 
 Mitte der 90er Jahre kam es zu einem Wendepunkt. Der damalige PKK-Führer Abdullah Öcalan erklärte, die Organisation werde auf deutsche Interessen Rücksicht nehmen und keine Gewalt mehr auf deutschem Boden anwenden. Seitdem ist die Gewalt massiv zurückgegangen. Taten wie Mord oder Totschlag tauchen in den Berichten des Verfassungsschutzes nicht mehr auf.
 
@@ -82,7 +84,7 @@ Der Verfassungsschutz schreibt weiter: „Die PKK hat weiterhin ein ambivalentes
 
 Die Organisation richtet sich vor allem gegen rechtsextreme oder nationalistische Türken wie die Anhänger der Grauen Wölfe, die im Gegensatz zur PKK in Deutschland noch nicht als Verein verboten sind. Ob die Anschläge auf staatsnahe türkische Einrichtungen durch mutmaßliche Kurden tatsächlich von PKK-Gruppen geplant und durchgeführt wurden, geht aus dem Verfassungsschutzbericht nicht hervor.
 
-**Erdoğan freut sich über Strafprozess**
+### Erdoğan freut sich über Strafprozess
 
 Kenan Ayaz ist keiner dieser Taten angeklagt. Er wird nicht einmal direkt mit ihnen in Verbindung gebracht. Dass er dennoch in Deutschland strafrechtlich verfolgt wird, wird durch den Paragrafen 129b des deutschen Strafgesetzbuches ermöglicht. Danach können Mitglieder sogenannter krimineller und terroristischer Vereinigungen im Ausland auch in Deutschland angeklagt werden, wenn ein Teil ihrer Tätigkeit in Deutschland stattfindet oder wenn die Täter oder Opfer deutsche Staatsangehörige sind.
 
@@ -92,7 +94,7 @@ Auch während der Friedensverhandlungen zwischen der PKK und der Türkei zwische
 
 Bereits 2016, wenige Monate nachdem die EU den sogenannten Flüchtlingsdeal mit Erdoğan geschlossen hatte, sagte der türkische Präsident in einem Interview mit der ARD, er habe Angela Merkel bei einem Besuch 4.000 Akten von mutmaßlichen Terroristen geschickt. Merkel habe ihm zugesichert, dass das Gerichtsverfahren fortgesetzt werde. Bei seinem Berlin-Besuch im November 2023 freute er sich laut *FAZ* über ein Strafverfahren vor dem Oberlandesgericht Hamburg gegen einen mutmaßlichen Funktionär der kurdischen PKK, ohne jedoch den Namen von Kenan Ayaz explizit zu nennen.
 
-**Worüber hat Generalbundesanwalt Frank mit Erdoğan gesprochen?**
+### Worüber hat Generalbundesanwalt Frank mit Erdoğan gesprochen?
 
 „Es muss ein großer Zufall sein, dass der Haftantrag gegen meinen Mandanten wenige Tage vor dem NATO-Gipfel 2022 gestellt wurde, nachdem das Verfahren lange Zeit untätig war“, sagt Rechtsanwältin Antonia von der Behrens im Interview mit der taz. Auf dem Gipfel, bei dem Finnland und Schweden erstmals offiziell über die NATO-Mitgliedschaft verhandelten, hatte Erdoğan gefordert, dass insbesondere Schweden seine Anti-Terror-Gesetze verschärft.
 
@@ -104,7 +106,7 @@ Warum dieses Treffen so kurz nach dem NATO-Gipfel und während der laufenden au�
 
 Auf Nachfrage der taz verwies die Sprecherin der Bundesanwaltschaft auf die Antworten Franks auf eine Kleine Anfrage der Linkspartei vom August 2022, wonach es in dem Gespräch zwischen Frank und Erdoğan „um die Aufgaben und die Arbeit der jeweiligen Strafjustiz“ ging. Der Bundesanwalt habe mit Erdoğan kein konkretes Strafverfahren besprochen und „es ist auch darauf hinzuweisen, dass die Bundesregierung den Inhalt von vertraulichen Gesprächen mit internationalen Gesprächspartnern nicht im Detail kommentiert“.
 
-**Kritik an Deutschlands Umgang mit der PKK**
+### Kritik an Deutschlands Umgang mit der PKK
 
 Manchmal falle es ihm schwer, die Logik der deutschen Politik zu verstehen, sagt Kenan Ayaz. Auf der einen Seite stehen die Türkei und Präsident Erdoğan, die versuchen, „den radikalen Islam weltweit zu stärken“ und die bereits in der Vergangenheit islamistische Gruppen in Syrien unterstützt haben. Auf der anderen Seite stehen die PKK und die kurdischen Kampfeinheiten der YPG in Syrien, die den Islamischen Staat in Syrien besiegt haben und als einzige Partei in der Region für ein demokratisches System und für Werte wie die Gleichstellung der Geschlechter kämpfen.
 

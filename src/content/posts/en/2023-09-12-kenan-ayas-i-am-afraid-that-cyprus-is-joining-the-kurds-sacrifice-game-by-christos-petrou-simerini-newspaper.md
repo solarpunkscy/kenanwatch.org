@@ -9,10 +9,12 @@ categories:
   - "news"
   - "interviews"
 featuredImage: "/wp-content/uploads/2023/03/kenan-court.jpg"
+featuredImageAlt: "Kenan Ayaz raising two fingers from a courtroom dock, with a suited man and a thick bound volume in front of him"
 author: "Kenan Observatory"
 wpId: "173"
 ---
-![ ](/wp-content/uploads/2023/03/kenan-court.jpg)
+
+![Kenan Ayaz raising two fingers from a courtroom dock, with a suited man and a thick bound volume in front of him](/wp-content/uploads/2023/03/kenan-court.jpg)
 
 The Kurdish intellectual fighter, Kenan Ayas, from inside the Central Prison speaks to "S", as he prepares for the Court of Appeal that will take place in the next 25 days and will essentially decide his life. On the basis of a European warrant issued against him by Germany in agreement with Turkey, he was arrested on March 15 at Larnaca Airport. Last Wednesday, the Larnaca District Court decided to hand him over to the Germans on condition that they do not hand him over to Turkey and allow him to serve his possible sentence in Cyprus. Conditions which, in essence, have no binding form and therefore put in question the safety of the life of Mr Ayas, who, as he explains below, takes it for granted that if the Cypriot authorities hand him over, he will be in the hands of the Turks. Why does he believe that the Germans and the Turks are after him? What are his expectations from the Court of Appeal and what message is he sending to the Cypriot and Kurdish people from the prison where he is being held?
 

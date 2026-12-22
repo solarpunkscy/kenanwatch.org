@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-195"
 ---
+
 Die geringste Form der Unterstützung für den kurdischen Kampf gegen Unterdrückung und Verfolgung durch das türkische Regime besteht darin, die Nicht-Auslieferung des Kurden Kenan Ayas an Deutschland zu fordern, der als politischer Flüchtling anerkannt ist und seit einem Jahrzehnt auf Zypern lebt.
 
 Sollten Deutschland oder andere Länder gezwungen sein oder bereit sein, der Erpressung der Türkei nachzugeben, sollte die Republik Zypern diesem Beispiel nicht folgen.

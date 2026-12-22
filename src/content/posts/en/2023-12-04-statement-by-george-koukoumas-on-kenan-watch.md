@@ -8,10 +8,12 @@ date: "2023-12-04 14:55:00"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg"
+featuredImageAlt: "A group stands on courthouse steps holding photos of Kenan Ayaz, including signs that read Crève de la faim"
 author: "Kenan Observatory"
 wpId: "234202"
 ---
-![ ](/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg)
+
+![A group stands on courthouse steps holding photos of Kenan Ayaz, including signs that read Crève de la faim](/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg)
 
 George Koukumas,
 

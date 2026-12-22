@@ -8,10 +8,12 @@ date: "2024-06-15 19:47:01"
 categories:
   - "nea"
 featuredImage: "/wp-content/uploads/2024/06/serdar.jpg"
+featuredImageAlt: "Κίτρινο γραφικό με πορτρέτο του δημοσιογράφου Serdar Karakoç και τουρκικό κείμενο που ζητά ελευθερία για εκείνον"
 author: "Kenan Observatory"
 wpId: "235381"
 ---
-![ ](/wp-content/uploads/2024/06/serdar.jpg)
+
+![Κίτρινο γραφικό με πορτρέτο του δημοσιογράφου Serdar Karakoç και τουρκικό κείμενο που ζητά ελευθερία για εκείνον](/wp-content/uploads/2024/06/serdar.jpg)
 
 ## Ο δημοσιογράφος Serdar Karakoç, ο οποίος κρατείτο στην Ολλανδία μετά από αίτημα έκδοσης της Γερμανίας, αφέθηκε σήμερα υπό όρους ελεύθερος από το δικαστήριο.
 

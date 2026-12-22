@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-242"
 ---
+
 Der Justizminister und der Regierungssprecher zeigten sich gestern im Fernsehen überrascht, da, wie sie sagten, einige Personen forderten, dass sie im Fall des kurdischen Militanten Kenan Ayas in die Justiz eingreifen sollten. Ach, sagten sie, wenn wir uns in die Justiz einmischen würden! Wehe dem Minister, der die Richter anruft und ihnen vorschreibt, wie sie zu entscheiden haben!
 
 Tatsächlich sind wir es, die über das, was sie sagen, überrascht sind. Denn sie versuchen, ein politisches Thema – wie die politischen Argumente derjenigen, die die Strafverfolgung von Ayas kritisieren – als eine Frage der Institutionen und Befugnisse darzustellen. Niemand hat erwartet, dass sie sich in die Arbeit der Richter einmischen würden. Doch bevor der Fall vor die Richter kam, war es die Polizei, die Ayas festgenommen hat, nicht die Richter. Und vor Gericht war es die Staatsanwaltschaft, die sich für die Auslieferung an Deutschland einsetzte. Die Staatsanwaltschaft vertrat die Regierung, als sie die Richter davon zu überzeugen versuchte, dass Ayas tatsächlich ein Terrorist ist und an Deutschland ausgeliefert werden sollte.

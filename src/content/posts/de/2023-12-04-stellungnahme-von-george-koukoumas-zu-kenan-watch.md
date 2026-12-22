@@ -8,10 +8,12 @@ date: "2023-12-04 14:55:00"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg"
+featuredImageAlt: "Eine Gruppe steht auf den Gerichtsstufen und hält Fotos von Kenan Ayaz, darunter Schilder mit Crève de la faim"
 author: "Kenan Observatory"
 wpId: "fill-de-234202"
 ---
-![ ](/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg)
+
+![Eine Gruppe steht auf den Gerichtsstufen und hält Fotos von Kenan Ayaz, darunter Schilder mit Crève de la faim](/wp-content/uploads/2023/12/PHOTO-2023-11-03-16-49-10-6.jpg)
 
 George Koukumas,
 

@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "231"
 ---
+
 Through letters to the President of the European Commission, Ursula von der Leyen, the President of the European Council, Charles Michel, and the President of the European Parliament, Roberta Metsola, MEP Costas Mavridis raises the serious issue of the extradition of the Kurdish activist Kenan Ayas to Germany.
 
 In his intervention, Mr Mavridis explains that Kenan Ayas is a Kurdish activist, who was persecuted in Turkey because of his political views and his action in favour of human rights and was forced to leave because his life was in danger, while for some years now he has found refuge in Cyprus as a political refugee.

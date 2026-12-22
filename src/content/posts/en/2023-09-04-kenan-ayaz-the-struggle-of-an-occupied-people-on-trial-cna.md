@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "267"
 ---
+
 Kurdish politician Kenan Ayaz sent a message to the Cypriot people expressing his thanks for their support and solidarity.
 
 According to a statement from the Cyprus-Kurdish Solidarity Association, Kenan Ayaz expressed his respect "to the honourable Cypriot people, friends, political parties, non-governmental organisations, MPs, youth organisations who sent messages of solidarity and support, as well as to the group of fans who gave a message of solidarity with the banner they hung at the football match".

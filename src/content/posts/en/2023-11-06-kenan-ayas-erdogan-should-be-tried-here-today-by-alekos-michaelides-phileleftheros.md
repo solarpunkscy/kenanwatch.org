@@ -9,10 +9,12 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg"
+featuredImageAlt: "Protesters on stone steps hold a Cyprus flag and a German banner reading against the criminalization of the Kurdish movement, freedom for Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "233885"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
+
+![Protesters on stone steps hold a Cyprus flag and a German banner reading against the criminalization of the Kurdish movement, freedom for Kenan Ayaz](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27.jpg)
 
 The trial of Kenan Ayas began on Friday with the opening statements at the Hamburg District Court. The Kurdish fighter appeared to be thriving, despite the suffering from the particularly harsh conditions of his detention. Outside the court, a solidarity event was held by Kurdish, Cypriot and German activists. His lawyer in Cyprus, Efstathios Efstathiou, also joined the defence team, while AKEL MP and press spokesman George Koukoumas was present at the trial.
 
@@ -26,11 +28,9 @@ It was also highlighted that Kenan Ayas is one of 151 defendants in the long-run
 
 In particular, the defense team referred to a preliminary investigation against Ayas in May 2020 and a secret identity check in Cologne in November 2019. Also, a status report on the investigation of May 25, 2020, does not mention any suspicion of a crime by Kenan Ayas.
 
-
-
 Reference was also made to messages and phone calls, allegedly evidence against him, but which do not prove participation in a terrorist organisation or the commission of a criminal act. It was also noted, in a supplementary statement by the defence team, that the Cypriot public has a great interest in the development of the trial of Kenan Ayas, not only because he is a political refugee in the Republic of Cyprus, but also because of the broad sympathy for the Kurdish patriotic movement.
 
-Kenan Ayas: more a struggle for existence than a struggle for freedom
+### Kenan Ayas: more a struggle for existence than a struggle for freedom
 
 In his own statement and making a symbol of victory, Kenan Ayas apologized for speaking in Turkish, as his native language, Kurdish, was banned while he was growing up. He pointed out that the Turkish state systematically violated the dignity and identity of the Kurdish people. He stressed that the Kurdish struggle is more a struggle for existence than a struggle for freedom.
 

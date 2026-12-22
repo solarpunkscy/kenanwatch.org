@@ -9,14 +9,18 @@ categories:
   - "nachrichten"
   - "presseerklaerungen"
 featuredImage: "/wp-content/uploads/2025/11/DSC_0814.jpg"
+featuredImageAlt: "Vier Männer sitzen an einem Pressetisch mit Mikrofonen hinter einem Transparent mit Kenan Ayaz und griechischem Text für seine Freiheit"
 author: "Kenan Observatory"
 wpId: "236049"
 ---
-![ ](/wp-content/uploads/2025/11/DSC_0814.jpg)
+
+![Vier Männer sitzen an einem Pressetisch mit Mikrofonen hinter einem Transparent mit Kenan Ayaz und griechischem Text für seine Freiheit](/wp-content/uploads/2025/11/DSC_0814.jpg)
 
 Eine Pressekonferenz zur Information und Sensibilisierung über den Fall des politischen Gefangenen Kenan Ayas fand heute, Montag, den 17. November, im Pressehaus in Nikosia statt.
 
-In seiner einleitenden Stellungnahme wiederholte Alekos Michailidis im Namen der Beobachtungsstelle für den Prozess von Kenan Ayas den politischen Charakter der Auslieferung, Verurteilung und fortgesetzten Inhaftierung von Kenan Ayas, der sich seit dem 2. September 2025 in Zypern und im offenen Gefängnis befindet. Er betonte, dass Kenan aufgrund seiner Herkunft und politischen Überzeugungen gesucht, verhaftet, ausgeliefert, vor Gericht gestellt und verurteilt wurde. „Weder das Bezirksgericht Larnaka noch das Oberste Gericht noch das Hanseatische Oberlandesgericht in Hamburg noch die politische Führung der Republik Zypern hatten irgendeinen Beweis für eine strafbare Handlung des kurdischen Aktivisten vorliegen“, sagte er und hob hervor, dass das Schicksal des kurdischen Kämpfers weiterhin ungewiss sei.
+In seiner einleitenden Stellungnahme wiederholte Alekos Michailidis im Namen der Beobachtungsstelle für den Prozess von Kenan Ayas den politischen Charakter der Auslieferung, Verurteilung und fortgesetzten Inhaftierung von Kenan Ayas, der sich seit dem 2.
+
+September 2025 in Zypern und im offenen Gefängnis befindet. Er betonte, dass Kenan aufgrund seiner Herkunft und politischen Überzeugungen gesucht, verhaftet, ausgeliefert, vor Gericht gestellt und verurteilt wurde. „Weder das Bezirksgericht Larnaka noch das Oberste Gericht noch das Hanseatische Oberlandesgericht in Hamburg noch die politische Führung der Republik Zypern hatten irgendeinen Beweis für eine strafbare Handlung des kurdischen Aktivisten vorliegen“, sagte er und hob hervor, dass das Schicksal des kurdischen Kämpfers weiterhin ungewiss sei.
 
 Die sofortige Freilassung und die Bestätigung seines politischen Asylstatus seien eine dringende Notwendigkeit, so Michailidis. Jede Verzögerung durch die zyprischen Behörden werde die Republik Zypern moralisch belasten, als erkenne sie damit das Recht der Türkei an, kurdische Aktivisten zu verfolgen, zu verurteilen und europäische Staaten zu zwingen, sie inhaftiert zu halten.
 

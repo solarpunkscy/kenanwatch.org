@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "289"
 ---
+
 Cyprus is stigmatised with a shame similar to that of Greece's handing over of Ocalan to Turkey, AKEL stresses in a statement, commenting on the court decision in relation to the extradition of Kurdish militant Kenan Ayaz.
 
 The Cypriot government, AKEL adds, "must not hide behind justice, because it will not be saved from the crisis of history. The decision to execute the warrant was political, as was the decision to adopt the Turkish argumentation about who is a terrorist. The government is also responsible for the conditions of Kenan Ayaz's detention, since after he went on a hunger strike, he was punished with a ban on communication, in effect isolation. It is also responsible for today's arrests of three other Kurds who were on hunger strike outside the Supreme Court.

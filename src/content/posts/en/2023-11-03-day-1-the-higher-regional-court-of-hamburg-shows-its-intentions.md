@@ -9,40 +9,42 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg"
+featuredImageAlt: "A line of people on the Hamburg Higher Regional Court steps hold Kenan Ayaz portraits beside a white solidarity banner"
 author: "Kenan Observatory"
 wpId: "233863"
 ---
-![ ](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
+
+![A line of people on the Hamburg Higher Regional Court steps hold Kenan Ayaz portraits beside a white solidarity banner](/wp-content/uploads/2023/11/PHOTO-2023-11-03-16-50-27-3.jpg)
 
 The trial against Kurdish activist Kenan Ayaz has opened in Hamburg. Public interest in the trial is high and trial observers have travelled from Cyprus to attend. The defence explained the political background.
 
 The trial against Kenan Ayaz (official spelling: Ayas) has begun at Hamburg Higher Regional Court amid great public interest. The Kurdish activist is accused of being a member of the Kurdistan Workers' Party (PKK) in accordance with sections 129a/b of the German Criminal Code (StGB). Ayaz was arrested at Larnaca Airport in Cyprus in March 2023 on the basis of a European arrest warrant requested by the Federal Court of Justice and extradited to Germany at the beginning of June. Since then, he has been detained in Hamburg's Holstenglacis remand prison under stricter prison conditions.
 
-**Solidarity with Kenan Ayaz from Cyprus**
+### Solidarity with Kenan Ayaz from Cyprus
 
 At the start of the trial, the ‘Free Kenan’ solidarity committee called for the immediate release of Kenan Ayaz at a rally in front of the Hamburg Higher Regional Court. In a speech, Giorgos Koukoumas (AKEL), a member of parliament who had travelled from Cyprus, pointed out the political background to the trial and said that Kenan Ayaz was not accused of any acts of violence. The AKEL politician reported on the great solidarity with Ayaz and the protests against his extradition to Cyprus. He called for the PKK to be removed from the EU list of terrorist organisations and expressed his full support for the Kurdish people's struggle for dignity.
 
-**Great public interest**
+### Great public interest
 
 The hearing was observed by numerous media representatives and dozens of other people, including Cypriot MP Koukoumas, the co-chair of the Hamburg Left Party parliamentary group, Cansu Özdemir, as well as former HDP MPs Selma Irmak and Nihat Akdoğan, who are living in exile in Germany. Not all those interested were allowed into the auditorium due to a lack of space, and queues formed outside the courtroom due to the court's poor planning.
 
-**Kenan Ayaz greeted with standing ovations**
+### Kenan Ayaz greeted with standing ovations
 
 The defendant flashed the victory sign as he entered the courtroom and was greeted with standing ovations by the trial observers. During the identification procedure, the defendant, who was born in Midyad in the province of Mêrdîn (tr. Mardin), stated that the spelling of his surname as ‘Ayas’ and his date of birth (1 April 1974) had been incorrectly registered with the Turkish authorities. His mother had told him that he was only born in 1975, Ayaz explained and took the opportunity to greet the large audience.
 
-**Assignment of second public defender rejected**
+### Assignment of second public defender rejected
 
 At the beginning of the trial, Kenan Ayaz's defence demanded the appointment of a second public defender. In her counter-submission, lawyer Antonia von der Behrens argued that the criminal defence senate is made up of three judges and that the prosecution is represented by two people. Due to the size of the case file (44 volumes of TKÜ and 56 volumes of structural files), an effective defence could not be managed by a single lawyer. Presiding judge Wende-Spors refused to appoint a second defence lawyer, Stephan Kuhn. In addition to von der Behrens and Kuhn, the defence team also includes Cypriot lawyer Efstathios C. Efstathiou.
 
-**Not charged with violent offences**
+### Not charged with violent offences
 
 The indictment does not accuse Kenan Ayaz of committing an act of violence. The indictment is based solely on the fact that he communicated and met with a large number of people in northern Germany and North Rhine-Westphalia between 2018 and 2020 on behalf of the PKK, some of whom are also categorised as members of the PKK by German law enforcement authorities. He is also alleged to have organised legal demonstrations and rallies and participated in fundraising activities.
 
-**Politically motivated criminal proceedings**
+### Politically motivated criminal proceedings
 
 After the indictment was read out, the defence made a detailed opening statement in which the political nature of the proceedings was made clear. The defendant is expected to make a statement on the political charges against him on 13 November. Two witnesses have been summoned for the next day of the trial on 7 November. The other hearings are scheduled for 16 November, 23 November, 24 November, 27 November, 30 November, 5 December, 7 December, 11 December, 14 December, 19 December, 20 December and 21 December 2023, starting at 9.30 a.m. each day.
 
-**Opening statement of the defence for Kenan Ayaz**
+### Opening statement of the defence for Kenan Ayaz
 
 In the opening statement, the defence lawyers Antonia von der Behrens, Stephan Kuhn and Efstathios C. Efstathiou stated the following facts:
 

@@ -9,10 +9,12 @@ categories:
   - "die-gerichtsverfahren"
   - "deutschland-oberlandesgericht-hamburg"
 featuredImage: "/wp-content/uploads/2024/04/peace.jpg"
+featuredImageAlt: "Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult"
 author: "Kenan Observatory"
 wpId: "235024"
 ---
-![ ](/wp-content/uploads/2024/04/peace.jpg)
+
+![Kenan Ayaz lächelt und hebt am Gerichtstisch das Friedenszeichen neben zwei Anwälten, dahinter eine Mitarbeiterin am Pult](/wp-content/uploads/2024/04/peace.jpg)
 
 Im PKK-Prozess gegen den kurdischen Politiker Kenan Ayaz in Hamburg rückt das Verhalten des Verfassungsschutzes in den Fokus. Die Verteidigung hat eine schriftliche Befragung von V-Personen beantragt.
 
@@ -27,19 +29,21 @@ Die Verteidigung hatte daher am letzten Hauptverhandlungstag beantragt, wenigste
 Wie das Gericht nun über den Antrag der Verteidigung entscheidet, ist offen. Allerdings setzte das Gericht heute vorsorglich weitere Termine bis August 2024 fest, was dafür sprechen könnte, dass die Frage, welchen Stellenwert die Informationen des Verfassungsschutzes haben und wie diese aufklärt werden können, schwierig ist.
 
 Die Verhandlung wurde gegen Mittag unterbrochen und auf den 19. April vertagt. Den Prozess begleitet hat heute auch der zyprische Journalist Alekos Michaelides Phileleftheros.
-
 Weitere anberaumte Termine sind 19.4., 24.4., 2.5. 31.5. ab 13 Uhr, 6.6., 19.6. bis 13 Uhr, 27.6., 2.7., 9.7., 11.7., 17.7., 22.7 . und 19.8. Der Prozess findet im 1. Stock des OLG Hamburg am Sievekingplatz 3 statt, entweder in Saal 237 oder 288. Die Verhandlungen beginnen in der Regel um 9:30 Uhr.
 
-Postadresse und Spendenkonto
+### Postadresse und Spendenkonto
 
 Auf der Seite kenanwatch.org werden Informationen in den Sprachen Griechisch, Englisch und Deutsch über den Prozess und die Proteste auf Zypern und in Deutschland angeboten. Kenan Ayaz freut sich über Post. Briefe können auch in anderen Sprachen als Kurdisch oder Türkisch geschrieben werden, da eine Übersetzung gewährleistet ist. Zu beachten ist die Schreibweise des Behördennamens „Ayas“, damit die Briefe auch zugestellt werden.
 
 Kenan Ayas
+
 Untersuchungshaftanstalt Hamburg
+
 Holstenglacis 3
 20355 Hamburg
 
-Spendenkonto:
+### Spendenkonto:
+
 Rote Hilfe e.V. OG Hamburg
 Stichwort: Free Kenan
 IBAN: DE06200100200084610203

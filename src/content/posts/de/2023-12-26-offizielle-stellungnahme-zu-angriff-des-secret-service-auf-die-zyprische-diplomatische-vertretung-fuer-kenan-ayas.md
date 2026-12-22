@@ -8,10 +8,12 @@ date: "2023-12-26 12:42:05"
 categories:
   - "nachrichten"
 featuredImage: "/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg"
+featuredImageAlt: "Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "fill-de-234529"
 ---
-![ ](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
+
+![Demonstranten halten im Regen ein großes weißes Transparent gegen die Kriminalisierung der kurdischen Bewegung und ein kleineres Transparent zu Kenan Ayaz](/wp-content/uploads/2023/12/17-47-13-20231221-vt10hhayaz-jpegab2984-image.jpg)
 
 Im März 2023 beantragten deutsche Behörden auf Veranlassung des türkischen Staates bei den zyprischen Behörden die Auslieferung des kurdischen Kämpfers und erhielten diese auch. Als Reaktion darauf gründeten die Anwälte von Kenan Ayaz (offizieller Nachname Ayias) gemeinsam mit Aktivisten der Solidaritätsbewegung die Initiative „Kenan Ayaz Watch“ und die Website KenanWatch.org, um den Versuchen entgegenzuwirken, den Vorfall unter den Teppich zu kehren. Die Beobachtungsstelle setzt sich im Wesentlichen dafür ein, dass Kenan Ayaz – unabhängig davon, ob er verurteilt oder freigesprochen wird – nach Zypern zurückgeführt wird, wie es die vom deutschen Staat gegebenen Garantien ausdrücklich vorsehen, damit er nicht an das türkische Regime ausgeliefert wird. Zu diesem Zweck reist die Initiative nach Hamburg, um den Prozess zu beobachten und sowohl über die Anwälte als auch durch politisches Handeln einzugreifen.
 

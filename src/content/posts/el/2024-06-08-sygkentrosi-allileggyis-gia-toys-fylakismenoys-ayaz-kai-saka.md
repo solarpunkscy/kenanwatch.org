@@ -8,10 +8,12 @@ date: "2024-06-08 22:19:27"
 categories:
   - "nea"
 featuredImage: "/wp-content/uploads/2024/06/ay.jpeg"
+featuredImageAlt: "Διαδηλωτές σε γέφυρα κρατούν πορτρέτα, μωβ σημαίες, γερμανικό πανό αλληλεγγύης και πανό για τον Kadri Saka πάνω από κρεμασμένη σημαία"
 author: "Kenan Observatory"
 wpId: "235361"
 ---
-![ ](/wp-content/uploads/2024/06/ay.jpeg)
+
+![Διαδηλωτές σε γέφυρα κρατούν πορτρέτα, μωβ σημαίες, γερμανικό πανό αλληλεγγύης και πανό για τον Kadri Saka πάνω από κρεμασμένη σημαία](/wp-content/uploads/2024/06/ay.jpeg)
 
 ## Συγκέντρωση αλληλεγγύης για τους φυλακισμένους Ayaz και Saka, οι Κούρδοι συναντήθηκαν μπροστά από τη φυλακή για τους φυλακισμένους Kenan Ayaz και Kadir Saka στο Αμβούργο.
 
@@ -27,20 +29,20 @@ wpId: "235361"
 
 Η εκδήλωση αλληλεγγύης έκλεισε με τα τραγούδια του Serhado και τα συνθήματα «Bijî berxwedana zindanan».
 
-![](/wp-content/uploads/2024/06/ay-1024x682.jpeg)
+![Διαδηλωτές σε γέφυρα κρατούν πορτρέτα, μωβ σημαίες, γερμανικό πανό αλληλεγγύης και πανό για τον Kadri Saka πάνω από κρεμασμένη σημαία](/wp-content/uploads/2024/06/ay.jpeg)
 
-![](/wp-content/uploads/2024/06/ken-1024x682.jpeg)
+![Πλήθος σε κιγκλίδωμα κρατά πορτρέτα και σήματα ειρήνης πάνω από πανό Freiheit für Kadri Saka und alle Gefangenen](/wp-content/uploads/2024/06/ken.jpeg)
 
-![](/wp-content/uploads/2024/06/nas-1024x682.jpeg)
+![Από κάτω από γέφυρα, κουρδική σημαία και πανό για τον Kadri Saka κρέμονται στο κιγκλίδωμα ενώ άνθρωποι περπατούν στη σκιά](/wp-content/uploads/2024/06/nas.jpeg)
 
-![](/wp-content/uploads/2024/06/as-1024x682.jpeg)
+![Συγκέντρωση σε γέφυρα με πράσινη-κόκκινη-κίτρινη κουρδική σημαία και πανό Freiheit für Kadri Saka, με σιλουέτες στη διάβαση από κάτω](/wp-content/uploads/2024/06/as.jpeg)
 
-![](/wp-content/uploads/2024/06/e-1024x682.jpeg)
+![Άνδρας με μικρόφωνο μιλά σε συγκέντρωση ενώ άλλοι κρατούν πορτρέτα, κινητά και μωβ σημαία](/wp-content/uploads/2024/06/e.jpeg)
 
-![](/wp-content/uploads/2024/06/apo-1024x682.jpeg)
+![Λευκή πινακίδα σε μεταλλικό φράχτη γράφει Freiheit für alle politischen Gefangenen και Schluss mit der Kriminalisierung der kurdischen Bewegung](/wp-content/uploads/2024/06/apo.jpeg)
 
-![](/wp-content/uploads/2024/06/an-1024x682.jpeg)
+![Ομιλητής απευθύνεται σε πλήθος που κρατά πορτρέτα και μωβ σημαίες με πορτρέτα, κάτω από συννεφιασμένο ουρανό](/wp-content/uploads/2024/06/an.jpeg)
 
-![](/wp-content/uploads/2024/06/mas-1024x682.jpeg)
+![Γυναίκα σε κιγκλίδωμα κρατά πορτρέτα του Κενάν Αγιάζ ανάμεσα σε μωβ σημαίες με γυναικεία πορτρέτα](/wp-content/uploads/2024/06/mas.jpeg)
 
 <video controls src="https://media.kenanwatch.org/wp-content/uploads/2024/06/kenan.mp4"></video>

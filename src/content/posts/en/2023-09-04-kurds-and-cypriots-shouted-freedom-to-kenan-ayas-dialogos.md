@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "280"
 ---
+
 Kurds residing in Cyprus held a march on Thursday at 5.30 pm from Faneromeni Square via Ledra Street to Eleftherias Square and from there to the Central Prison - AKEL was also present. The demand is for the release of Kenan Ayas, who is being held in the Central Prison for his alleged involvement in a terrorist attack. Ayaz was arrested at Larnaca Airport on 15 March 2023 on a warrant from Germany while on his way to visit his family in Sweden.
 
 Kenan Ayas began an indefinite hunger strike in prison on Thursday, demanding that he not be extradited to Germany and be released. Ayas is currently in a solitary confinement cell.

@@ -9,10 +9,12 @@ categories:
   - "nea"
   - "deltia-tupou"
 featuredImage: "/wp-content/uploads/2024/06/peace.jpg"
+featuredImageAlt: "Ο Κενάν Αγιάζ χαμογελά και σηκώνει το σήμα της ειρήνης σε τραπέζι δικαστηρίου δίπλα σε δύο δικηγόρους, με υπάλληλο πίσω τους"
 author: "Kenan Observatory"
 wpId: "235411"
 ---
-![ ](/wp-content/uploads/2024/06/peace.jpg)
+
+![Ο Κενάν Αγιάζ χαμογελά και σηκώνει το σήμα της ειρήνης σε τραπέζι δικαστηρίου δίπλα σε δύο δικηγόρους, με υπάλληλο πίσω τους](/wp-content/uploads/2024/06/peace.jpg)
 
 ## Federal Public Prosecutor demands 4 years and 6 months imprisonment for Kenan Ayas
 

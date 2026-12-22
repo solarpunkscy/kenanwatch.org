@@ -8,11 +8,13 @@ date: "2026-01-28 00:15:36"
 categories:
   - "nachrichten"
   - "presseerklaerungen"
-featuredImage: "/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg"
+featuredImage: "/wp-content/uploads/2024/08/photografia.jpg"
+featuredImageAlt: "Nahaufnahme eines Flugblatts mit dem Porträt von Kenan Ayaz und den Zeilen Don't extradite Kenan Ayaz und Freedom for Kurdish politician Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "236085"
 ---
-![ ](/wp-content/uploads/2023/09/351142513_594570839442137_6968767256308757945_n.jpg)
+
+![Nahaufnahme eines Flugblatts mit dem Porträt von Kenan Ayaz und den Zeilen Don't extradite Kenan Ayaz und Freedom for Kurdish politician Kenan Ayaz](/wp-content/uploads/2024/08/photografia.jpg)
 
 Trotz öffentlicher Verpflichtungen, offizieller Entscheidungen und Zusicherungen der zuständigen Behörden bleibt Kenan Ayaz in Haft, während seine Aufenthaltserlaubnis bis heute nicht geregelt wurde. Versprechen werden nicht eingehalten. Worte werden nicht in Taten umgesetzt. Verantwortung wird weitergereicht.
 

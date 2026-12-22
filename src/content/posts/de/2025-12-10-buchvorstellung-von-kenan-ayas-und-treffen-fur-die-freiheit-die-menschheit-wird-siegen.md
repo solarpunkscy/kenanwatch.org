@@ -3,15 +3,19 @@ title: "Buchvorstellung von Kenan Ayas und Treffen für die Freiheit: Die Mensch
 lang: "de"
 translationKey: "trid-958"
 slug: "buchvorstellung-von-kenan-ayas-und-treffen-fur-die-freiheit-die-menschheit-wird-siegen"
-path: "/de/veranstaltungen/buchvorstellung-von-kenan-ayas-und-treffen-fur-die-freiheit-die-menschheit-wird-siegen"
+path: "/de/medien/kampagnen/veranstaltungen/buchvorstellung-von-kenan-ayas-und-treffen-fur-die-freiheit-die-menschheit-wird-siegen"
 date: "2025-12-10 12:00:09"
 categories:
+  - "medien"
+  - "kampagnen"
   - "veranstaltungen"
 featuredImage: "/wp-content/uploads/2025/12/book.jpg"
+featuredImageAlt: "Rotes Plakat zur Buchvorstellung von Kenan Ayaz mit griechischem Text, gestapelten Exemplaren und Angaben zur Veranstaltung am 15. Dezember 2025"
 author: "Kenan Observatory"
 wpId: "236062"
 ---
-![ ](/wp-content/uploads/2025/12/book.jpg)
+
+![Rotes Plakat zur Buchvorstellung von Kenan Ayaz mit griechischem Text, gestapelten Exemplaren und Angaben zur Veranstaltung am 15. Dezember 2025](/wp-content/uploads/2025/12/book.jpg)
 
 Mit einem großen Treffen für Widerstand und Freiheit wird die Verteidigung des kurdischen Kämpfers Kenan Ayas vorgestellt, die in einem Buch veröffentlicht wurde, um im kollektiven Gedächtnis unserer Völker zu bleiben und das gemeinsame Schicksal neu zu definieren, das der Held Theophilos Georgiadis geprägt hat.
 

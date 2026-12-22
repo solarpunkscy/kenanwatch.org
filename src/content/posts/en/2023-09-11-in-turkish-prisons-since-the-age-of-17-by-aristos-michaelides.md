@@ -9,10 +9,12 @@ categories:
   - "news"
   - "articles"
 featuredImage: "/wp-content/uploads/2023/09/17869.jpg"
+featuredImageAlt: "A crowd outside a modern court building holds flags, including a yellow portrait flag of Abdullah Öcalan"
 author: "Kenan Observatory"
 wpId: "251"
 ---
-![ ](/wp-content/uploads/2023/09/17869.jpg)
+
+![A crowd outside a modern court building holds flags, including a yellow portrait flag of Abdullah Öcalan](/wp-content/uploads/2023/09/17869.jpg)
 
 He was first arrested in 1991, at the age of 17, on charges of participating in a demonstration. It was a time when the PKK was active in the mountains and in the cities, a time when the Kurdish movement was united and relentless. Ocalan had succeeded in uniting Kurdish men and women and creating a strong movement, armed or not, both for Kurdish independence and for social emancipation. It was a time when the Kurdistan Workers' Party was not on the list of terrorist organisations. The European Union only added it - foolishly - to its own list in 2004, five years after the arrest of Abdullah Ocalan.
 

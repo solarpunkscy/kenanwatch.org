@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-267"
 ---
+
 Der kurdische Politiker Kenan Ayaz richtete eine Botschaft an das zyprische Volk, in der er sich für dessen Unterstützung und Solidarität bedankte.
 
 Laut einer Erklärung des zyprisch-kurdischen Solidaritätsvereins brachte Kenan Ayaz seinen Respekt „gegenüber dem ehrenwerten zyprischen Volk, den Freunden, politischen Parteien, Nichtregierungsorganisationen, Abgeordneten und Jugendorganisationen, die Botschaften der Solidarität und Unterstützung gesendet haben, sowie gegenüber der Gruppe von Fans, die mit dem bei dem Fußballspiel aufgehängten Transparent ein Zeichen der Solidarität gesetzt haben“, zum Ausdruck.

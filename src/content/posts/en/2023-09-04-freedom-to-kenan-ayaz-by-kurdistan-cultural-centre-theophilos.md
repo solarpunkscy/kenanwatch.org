@@ -12,6 +12,7 @@ featuredImage: null
 author: "Kenan Observatory"
 wpId: "221"
 ---
+
 FREEDOM IN CYPRUS, FREEDOM IN KURDISTAN. These words belong to our comrade Kenan Ayaz, who shouts them loudly without getting tired, during two months of unjust and illegal judicial proceedings, during which time political negotiations and transactions took place.
 
 We, Kenan and his comrades, have always kept alive our hope that the Cypriot government will stand by the side of the oppressed peoples and the Kurdish people, with whom it shares a common historical destiny.
@@ -78,8 +79,8 @@ We owe a debt of gratitude to all the honourable Cypriot people, who showed soli
 
 As our friend Kenan Ayaz said so many times, we shout FREEDOM IN CYPRUS, FREEDOM IN KURDISTAN.
 
-Long live the unity of peoples
+### Long live the unity of peoples
 
-Long live the solidarity between Cyprus and Kurdistan
+### Long live the solidarity between Cyprus and Kurdistan
 
 Down with the fascist, occupying and genocidal forces.

@@ -9,29 +9,25 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg"
+featuredImageAlt: "Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass"
 author: "Kenan Observatory"
 wpId: "235270"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
+
+![Kenan Ayaz in a courtroom raises a peace sign, with an NDR Hamburg Journal overlay and spectators behind glass](/wp-content/uploads/2023/12/signal-2023-12-19-234011_002.jpeg)
 
 Throughout the judicial process against the Kurdish politician Kenan Ayas, from the Larnaca District Court to the High Court and of course the High District Court of Hamburg, there has been a violation of his right to defend himself. One of these moments was the refusal of the president of the court allow Kenan Ayas to complete his statement regarding the expert report of Dr. Günter Seufert, a report concerning the Kurdish issue and the conflict between the Turkish state and the Kurdish resistance. It follows in full:
 
 I would like to exercise my right under Article 257, paragraph 1, of the Code of Criminal Procedure to make a statement on the expert report submitted by Dr. Seufert, and I would also like to request that Dr. Günter Seufert's texts, some of which differ in content from what he said at the hearing and some of which deepen what was said in the report, be read out. I consider this to be important because he told me on my question that his old texts are still valid, and I have already confronted him with some of them at the hearing.
 
-For these reasons I request that the following texts of Dr Günter Seufert be read out:
+### For these reasons I request that the following texts of Dr Günter Seufert be read out:
 
 - "From solving the Kurdish question to relations with Kurdistan. The Turkish government's negotiations with the PKK" (File III.7. pp. 120-126),
-
 - "The Kurds as a central factor in political development in Turkey: What next for the PKK ban?" (Annex 1, pp. 61-76),
-
 - "Conclusion: The weakness of nation states in the Middle East is forcing Europe to adopt a new Kurdish policy" (Annex 1, pp. 77-84),
-
-- An article for Zeit Online dated 13 September 2015 entitled "This will only strengthen the PKK" (https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft) (Annex 2),
-
-- Article entitled "Ties between Turks and Kurds are in danger of breaking" dated 10 September 2015 (https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen) (File III.7 pp. 127-129),
-
-- The Federal Agency for Civic Education published "Opinion: Kurds in Syria - in the middle, as always" (https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/) (Annex 3) and
-
+- An article for Zeit Online dated 13 September 2015 entitled "This will only strengthen the PKK" ([https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft](https://www.zeit.de/politik/ausland/2015-09/kurden-tuerken-konflikt-internationale-gemeinschaft)) (Annex 2),
+- Article entitled "Ties between Turks and Kurds are in danger of breaking" dated 10 September 2015 ([https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen](https://www.swp-berlin.org/publikation/band-zwischen-tuerken-und-kurden-droht-zu-zerreissen)) (File III.7 pp. 127-129),
+- The Federal Agency for Civic Education published "Opinion: Kurds in Syria - in the middle, as always" ([https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/](https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/285815/meinung-die-kurden-in-syrien-wie-immer-zwischen-allen-stuehlen/)) (Annex 3) and
 - Le Monde diplomatique article "With the Kurds, against the Kurds" of 11 January 2018 (Annex 4).
 
 I also request to read two answers of the Federal Government to a parliamentary question - printed document 19/15099 (Annex 5) and printed document 19/25656 (Annex 6) - as well as an article by Deutsche Welle of 14 November 2019 entitled "SETA: A foundation in the service of the AKP" (Annex 7).
@@ -418,7 +414,7 @@ When the expert has quoted from many places in his written report, such as the p
 
 The expert said that the Convention does not contain the phrase "human dignity is inviolable". He judged from this perspective. He insisted on this very much. He took it as a fundamental measure. But in the sixth article of the convention, under the title of Fundamental Rights and Freedoms, it is stated as follows:
 
-"Fundamental Rights and Freedoms
+### "Fundamental Rights and Freedoms
 
 The Founding Declaration and Principles of the KCK Charter are the essence of fundamental rights and freedoms. A society composed of different communities and groups and based on the equality of these groups is a democratic society. The KCK observes the exercise of individual rights together with collective rights. It is based on maintaining the balance between the individual and society. It guarantees all rights and freedoms within a multicultural, democratic nation based on democratic law.
 

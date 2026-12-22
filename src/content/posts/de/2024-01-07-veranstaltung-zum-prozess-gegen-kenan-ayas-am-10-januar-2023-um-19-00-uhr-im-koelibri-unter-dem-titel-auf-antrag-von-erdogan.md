@@ -10,10 +10,12 @@ categories:
   - "kampagnen"
   - "veranstaltungen"
 featuredImage: "/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg"
+featuredImageAlt: "Lila Veranstaltungsplakat für einen Vortrag am 10. Januar 2024 zum Verfahren gegen Kenan Ayas im Kölibri, Kenan Ayas hebt das Friedenszeichen"
 author: "Kenan Observatory"
 wpId: "fill-de-234715"
 ---
-![ ](/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg)
+
+![Lila Veranstaltungsplakat für einen Vortrag am 10. Januar 2024 zum Verfahren gegen Kenan Ayas im Kölibri, Kenan Ayas hebt das Friedenszeichen](/wp-content/uploads/2024/01/signal-2024-01-07-190217.jpeg)
 
 Nach seiner Auslieferung aus Zypern wegen angeblicher Beteiligung an der PKK befindet sich der kurdische Politiker und Aktivist Kenan Ayas seit Anfang Juni 2023 in Untersuchungshaft im UHA Holstenglacis. Bei der Veranstaltung werden sein zyprischer Verteidiger, zyprische Abgeordnete und ein Journalist auf das Verfahren eingehen, das zu einem politischen Streitpunkt zwischen Deutschland und Zypern geworden ist. Sie werden auf den breiten Widerstand in Zypern gegen die Auslieferung von Kenan Ayas und die Unterstützung der kurdischen Freiheitsbewegung eingehen, sowie ihre Sichtweise auf das deutsche Strafverfahren vor dem Oberlandesgericht Hamburg.
 
@@ -25,12 +27,12 @@ Dies ist keine Überraschung, da Kenan Ayas aufgrund seiner kurdischen Identitä
 
 Auch die zyprische Bevölkerung unterstützt den kurdischen Freiheitskampf aufgrund ihrer eigenen Erfahrungen mit den ungerechten türkischen Regimes. Die deutsche Einstufung der friedlichen Aktionen eines kurdischen Aktivisten als „Terrorismus“ ist für viele unverständlich. Daher hat sich in Zypern eine breite Bewegung gebildet, um sich gegen die Auslieferung von Kenan Ayas zu wehren, was in den Medien große Beachtung fand. Der Slogan „Bringt Kenan zurück nach Zypern“ ist allgegenwärtig.
 
-Die Veranstaltung umfasst Beiträge aus zyprischer Perspektive:
+### Die Veranstaltung umfasst Beiträge aus zyprischer Perspektive:
 
 Konstantinos Efstathiou, Rechtsanwalt und sozialistischer Abgeordneter des zyprischen Parlaments
 
 Alekos Michailidis, Journalist und Mitglied des Zentrums zur Überwachung der Menschenrechte im Zusammenhang mit dem Prozess gegen Kenan Ayas
 
-Moderation: Cansu Özdemir
+### Moderation: Cansu Özdemir
 
 Solidaritätskomitee für die Freiheit von Kenan Ayas

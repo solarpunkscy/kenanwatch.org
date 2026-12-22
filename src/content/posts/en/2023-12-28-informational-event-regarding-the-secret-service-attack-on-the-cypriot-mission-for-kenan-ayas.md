@@ -10,19 +10,19 @@ categories:
   - "campaigns"
   - "events"
 featuredImage: "/wp-content/uploads/2023/12/info-event-secret-service-attack.jpeg"
+featuredImageAlt: "Green poster announcing a 30 December informational event about the secret-service attack on the Cypriot mission for Kenan Ayaz"
 author: "Kenan Observatory"
 wpId: "234612"
 ---
+
 On Saturday 30/12 at 4 p.m. we invite you all to "Theophilus" cultural centre for an update regarding the secret service attack and the trial of the political prisoner Kenan Ayas.
 
-Speakers:
+### Speakers
 
 - Lawyer
-
 - Kurdistan Cultural Centre
-
 - kenanwatch.org
 
 Observatory for the trial of Kenan Ayas
 
-![info-event-secret-service-attack](/wp-content/uploads/2023/12/info-event-secret-service-attack.jpeg)
+![Green poster announcing a 30 December informational event about the secret-service attack on the Cypriot mission for Kenan Ayaz](/wp-content/uploads/2023/12/info-event-secret-service-attack.jpeg)

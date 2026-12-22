@@ -8,10 +8,12 @@ date: "2024-04-25 01:45:07"
 categories:
   - "news"
 featuredImage: "/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg"
+featuredImageAlt: "Two Berlin police officers stand in front of a wall covered with PKK Verbot posters calling for freedom for Kenan"
 author: "Kenan Observatory"
 wpId: "235092"
 ---
-![ ](/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg)
+
+![Two Berlin police officers stand in front of a wall covered with PKK Verbot posters calling for freedom for Kenan](/wp-content/uploads/2023/12/signal-2023-12-19-234011_004.jpeg)
 
 We strongly condemn the raid by the Belgian police on the Brussels-based Kurdish media "Sterk tv", "Medya News" and "The Voice of Kurdistan". These raids were carried out while the 'Kurdish Journalism Day' was being celebrated and without any justification. These are raids orchestrated by the Turkish Erdogan regime, in a growing effort to silence Kurds around the world.
 
@@ -48,7 +50,3 @@ We condemn the silence of the European institutions in the face of the silencing
 **Elina Stamatiou, journalist**
 
 **Adamos Efstathiou, head of the Board of Directors of Omonia 29 May**
-
-****
-
-****

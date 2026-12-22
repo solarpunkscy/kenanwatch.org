@@ -8,7 +8,25 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "src" / "data"
+CONTENT = ROOT / "src" / "content"
 PUBLIC = ROOT / "public"
+
+
+def content_paths() -> set[str]:
+    reserved: set[str] = set()
+    for folder in ("posts", "pages"):
+        for md in (CONTENT / folder).rglob("*.md"):
+            text = md.read_text(encoding="utf-8")
+            if not text.startswith("---"):
+                continue
+            end = text.find("\n---", 3)
+            if end == -1:
+                continue
+            for line in text[3:end].splitlines():
+                if line.startswith("path:"):
+                    reserved.add(line.split(":", 1)[1].strip().strip('"').strip("'"))
+                    break
+    return reserved
 
 
 def alias_for(category: dict) -> str | None:
@@ -36,10 +54,7 @@ def main() -> None:
             aliases[alias] = category["path"]
 
     # Exact post/page paths win over aliases if they ever collide.
-    reserved = set()
-    for name in ("posts.json", "pages.json"):
-        for item in json.loads((DATA / name).read_text(encoding="utf-8")):
-            reserved.add(item["path"])
+    reserved = content_paths()
     for category in categories:
         reserved.add(category["path"])
     reserved.update({"/", "/el", "/de"})

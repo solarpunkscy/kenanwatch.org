@@ -9,10 +9,12 @@ categories:
   - "trial"
   - "germany-federal-court-of-justice"
 featuredImage: "/wp-content/uploads/2024/04/peace.jpg"
+featuredImageAlt: "Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them"
 author: "Kenan Observatory"
 wpId: "235017"
 ---
-![ ](/wp-content/uploads/2024/04/peace.jpg)
+
+![Kenan Ayaz smiles and raises a peace sign at a courtroom table beside two lawyers, with a clerk at a desk behind them](/wp-content/uploads/2024/04/peace.jpg)
 
 In the trial of the PKK against the Kurdish politician Kenan Ayaz in Hamburg, the behavior of The Office for the Protection of the Constitution comes to the fore. The defense has requested a written examination of the informants.
 The trial against Kurdish politician Kenan Ayaz continued on Wednesday at the Higher Regional Court in Hamburg. Today's short hearing was characterized by the reading of statements by the Federal Attorney General and court rulings. As usual, the court rejected almost all of the defense's motions. Nevertheless, the court was forced to correct three judgments it issued during the previous main hearing, because in them it had made it too obvious, that the Court itself had long ago formed a judgment about Kenan Ayaz and considered him guilty from the beginning.
@@ -29,16 +31,19 @@ The hearing adjourned around noon and was postponed to April 19. The process was
 
 Further scheduled dates are: April 19, April 24, May 2. 31 May until 13:00, 6 June, 19 June until 13:00, 27 June, 2 July, 9 July, 11 July, 17 July, 22 July. and August 19. The trial takes place on the 1st floor of the OLG Hamburg at Sievekingplatz 3, in either room 237 or room 288. Sessions usually start at 9:30 am.
 
-Mailing address and donation account
+### Mailing address and donation account
 
 The website kenanwatch.org provides information in Greek, English and German about the trial and protests in Cyprus and Germany. Kenan Ayaz receives mail. Letters can also be written in languages other than Kurdish or Turkish, as translation is guaranteed. Please note the spelling of the name "Ayas" so that the letters are delivered.
 
 Kenan Agias
+
 Hamburg detention centre
+
 Holstenglacis 3
 20355 Hamburg
 
-Donation account:
+### Donation account:
+
 Rote Hilfe e.V. OG Hamburg
 Keyword: Free Kenan
 IBAN: DE06200100200084610203
