@@ -1,0 +1,55 @@
+[
+  {
+    "id": 9001,
+    "lang": "de",
+    "name": "Medien",
+    "slug": "medien",
+    "slugs": ["medien"],
+    "path": "/de/category/medien",
+    "parent": 0,
+    "trid": 330
+  },
+  {
+    "id": 9002,
+    "lang": "de",
+    "name": "Kampagnen",
+    "slug": "kampagnen",
+    "slugs": ["medien", "kampagnen"],
+    "path": "/de/category/medien/kampagnen",
+    "parent": 9001,
+    "trid": 341
+  },
+  {
+    "id": 9003,
+    "lang": "de",
+    "name": "Europäischer Gerichtshof für Menschenrechte",
+    "slug": "europaeischer-gerichtshof-fuer-menschenrechte",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "europaeischer-gerichtshof-fuer-menschenrechte"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/europaeischer-gerichtshof-fuer-menschenrechte",
+    "parent": 100,
+    "trid": 335
+  },
+  {
+    "id": 9004,
+    "lang": "de",
+    "name": "EGMR: Regel 39",
+    "slug": "egmr-regel-39",
+    "slugs": ["die-gerichtsverfahren", "egmr-regel-39"],
+    "path": "/de/category/die-gerichtsverfahren/egmr-regel-39",
+    "parent": 100,
+    "trid": 334
+  },
+  {
+    "id": 110,
+    "lang": "de",
+    "name": "Veranstaltungen",
+    "slug": "veranstaltungen",
+    "slugs": ["medien", "kampagnen", "veranstaltungen"],
+    "path": "/de/category/medien/kampagnen/veranstaltungen",
+    "parent": 9002,
+    "trid": 785
+  }
+]

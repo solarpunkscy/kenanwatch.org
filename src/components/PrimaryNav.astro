@@ -1,0 +1,58 @@
+---
+import { PRIMARY_NAV } from "../lib/nav";
+import { UI, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  currentPath: string;
+}
+
+const { lang, currentPath } = Astro.props;
+const ui = UI[lang];
+const items = PRIMARY_NAV[lang];
+
+function isCurrent(href: string): boolean {
+  if (href === "/" || href === "/el" || href === "/de") {
+    return currentPath === href;
+  }
+  return currentPath === href || currentPath.startsWith(`${href}/`);
+}
+---
+<nav class="primary" aria-label="Primary" data-primary-nav>
+  <button
+    type="button"
+    class="nav-toggle"
+    aria-expanded="false"
+    aria-controls="primary-nav-panel"
+  >
+    {ui.menu}
+  </button>
+  <ul id="primary-nav-panel" class="nav-list">
+    {items.map((item) => (
+      <li class:list={["nav-item", { "has-children": !!item.children?.length }]}>
+        <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>{item.label}</a>
+        {item.children?.length ? (
+          <ul class="sub-menu">
+            {item.children.map((child) => (
+              <li>
+                <a href={child.href} aria-current={isCurrent(child.href) ? "page" : undefined}>{child.label}</a>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+      </li>
+    ))}
+  </ul>
+</nav>
+<script>
+  const root = document.querySelector("[data-primary-nav]");
+  const toggle = root?.querySelector(".nav-toggle");
+  const panel = root?.querySelector("#primary-nav-panel");
+  if (toggle instanceof HTMLButtonElement && panel instanceof HTMLElement) {
+    toggle.addEventListener("click", () => {
+      const open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", open ? "false" : "true");
+      root?.classList.toggle("is-open", !open);
+    });
+  }
+</script>

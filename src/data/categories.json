@@ -1,0 +1,542 @@
+[
+  {
+    "id": 4,
+    "lang": "en",
+    "name": "For Kenan",
+    "slug": "six-articles-for-kenan",
+    "slugs": [
+      "news",
+      "six-articles-for-kenan"
+    ],
+    "path": "/category/news/six-articles-for-kenan",
+    "parent": 12,
+    "trid": 329
+  },
+  {
+    "id": 5,
+    "lang": "en",
+    "name": "Media",
+    "slug": "media",
+    "slugs": [
+      "media"
+    ],
+    "path": "/category/media",
+    "parent": 0,
+    "trid": 330
+  },
+  {
+    "id": 6,
+    "lang": "en",
+    "name": "The Trial",
+    "slug": "trial",
+    "slugs": [
+      "trial"
+    ],
+    "path": "/category/trial",
+    "parent": 0,
+    "trid": 331
+  },
+  {
+    "id": 7,
+    "lang": "en",
+    "name": "Cyprus: Larnaca District Court",
+    "slug": "cyprus-larnaca-district-court",
+    "slugs": [
+      "trial",
+      "cyprus-larnaca-district-court"
+    ],
+    "path": "/category/trial/cyprus-larnaca-district-court",
+    "parent": 6,
+    "trid": 332
+  },
+  {
+    "id": 8,
+    "lang": "en",
+    "name": "Cyprus: Supreme Court",
+    "slug": "cyprus-supreme-court",
+    "slugs": [
+      "trial",
+      "cyprus-supreme-court"
+    ],
+    "path": "/category/trial/cyprus-supreme-court",
+    "parent": 6,
+    "trid": 333
+  },
+  {
+    "id": 9,
+    "lang": "en",
+    "name": "European Court Human Rights: RULE 39",
+    "slug": "european-court-human-rights-rule-39",
+    "slugs": [
+      "trial",
+      "european-court-human-rights-rule-39"
+    ],
+    "path": "/category/trial/european-court-human-rights-rule-39",
+    "parent": 6,
+    "trid": 334
+  },
+  {
+    "id": 10,
+    "lang": "en",
+    "name": "European Court Human Rights",
+    "slug": "european-court-human-rights",
+    "slugs": [
+      "trial",
+      "european-court-human-rights"
+    ],
+    "path": "/category/trial/european-court-human-rights",
+    "parent": 6,
+    "trid": 335
+  },
+  {
+    "id": 11,
+    "lang": "en",
+    "name": "Germany: Federal Court of Justice",
+    "slug": "germany-federal-court-of-justice",
+    "slugs": [
+      "trial",
+      "germany-federal-court-of-justice"
+    ],
+    "path": "/category/trial/germany-federal-court-of-justice",
+    "parent": 6,
+    "trid": 336
+  },
+  {
+    "id": 12,
+    "lang": "en",
+    "name": "News",
+    "slug": "news",
+    "slugs": [
+      "news"
+    ],
+    "path": "/category/news",
+    "parent": 0,
+    "trid": 337
+  },
+  {
+    "id": 13,
+    "lang": "en",
+    "name": "Interviews",
+    "slug": "interviews",
+    "slugs": [
+      "news",
+      "interviews"
+    ],
+    "path": "/category/news/interviews",
+    "parent": 12,
+    "trid": 338
+  },
+  {
+    "id": 14,
+    "lang": "en",
+    "name": "Articles",
+    "slug": "articles",
+    "slugs": [
+      "news",
+      "articles"
+    ],
+    "path": "/category/news/articles",
+    "parent": 12,
+    "trid": 339
+  },
+  {
+    "id": 15,
+    "lang": "en",
+    "name": "Press Releases",
+    "slug": "press-releases",
+    "slugs": [
+      "news",
+      "press-releases"
+    ],
+    "path": "/category/news/press-releases",
+    "parent": 12,
+    "trid": 340
+  },
+  {
+    "id": 16,
+    "lang": "en",
+    "name": "Campaigns",
+    "slug": "campaigns",
+    "slugs": [
+      "media",
+      "campaigns"
+    ],
+    "path": "/category/media/campaigns",
+    "parent": 5,
+    "trid": 341
+  },
+  {
+    "id": 54,
+    "lang": "el",
+    "name": "Άρθρα",
+    "slug": "arthra",
+    "slugs": [
+      "nea",
+      "arthra"
+    ],
+    "path": "/el/kathgoria/nea/arthra",
+    "parent": 64,
+    "trid": 339
+  },
+  {
+    "id": 55,
+    "lang": "el",
+    "name": "Δελτία Τύπου",
+    "slug": "deltia-tupou",
+    "slugs": [
+      "nea",
+      "deltia-tupou"
+    ],
+    "path": "/el/kathgoria/nea/deltia-tupou",
+    "parent": 64,
+    "trid": 340
+  },
+  {
+    "id": 58,
+    "lang": "el",
+    "name": "Συνεντεύξεις",
+    "slug": "sunenteukseis",
+    "slugs": [
+      "nea",
+      "sunenteukseis"
+    ],
+    "path": "/el/kathgoria/nea/sunenteukseis",
+    "parent": 64,
+    "trid": 338
+  },
+  {
+    "id": 59,
+    "lang": "el",
+    "name": "Για τον Κενάν",
+    "slug": "gia-ton-kenan",
+    "slugs": [
+      "nea",
+      "gia-ton-kenan"
+    ],
+    "path": "/el/kathgoria/nea/gia-ton-kenan",
+    "parent": 64,
+    "trid": 329
+  },
+  {
+    "id": 60,
+    "lang": "el",
+    "name": "Κύπρος: Ανώτατο Δικαστήριο",
+    "slug": "kupros-anwtato-dikasthrio",
+    "slugs": [
+      "h-dikh",
+      "kupros-anwtato-dikasthrio"
+    ],
+    "path": "/el/kathgoria/h-dikh/kupros-anwtato-dikasthrio",
+    "parent": 63,
+    "trid": 333
+  },
+  {
+    "id": 61,
+    "lang": "el",
+    "name": "Κύπρος: Επαρχιακό Δικαστήριο Λάρνακας",
+    "slug": "kupros-eparxiako-dikasthrio-larnakas",
+    "slugs": [
+      "h-dikh",
+      "kupros-eparxiako-dikasthrio-larnakas"
+    ],
+    "path": "/el/kathgoria/h-dikh/kupros-eparxiako-dikasthrio-larnakas",
+    "parent": 63,
+    "trid": 332
+  },
+  {
+    "id": 63,
+    "lang": "el",
+    "name": "Η Δίκη",
+    "slug": "h-dikh",
+    "slugs": [
+      "h-dikh"
+    ],
+    "path": "/el/kathgoria/h-dikh",
+    "parent": 0,
+    "trid": 331
+  },
+  {
+    "id": 64,
+    "lang": "el",
+    "name": "Νέα",
+    "slug": "nea",
+    "slugs": [
+      "nea"
+    ],
+    "path": "/el/kathgoria/nea",
+    "parent": 0,
+    "trid": 337
+  },
+  {
+    "id": 65,
+    "lang": "el",
+    "name": "Αρχείων Πολυμέσων",
+    "slug": "arxeiwn-polumeswn",
+    "slugs": [
+      "arxeiwn-polumeswn"
+    ],
+    "path": "/el/kathgoria/arxeiwn-polumeswn",
+    "parent": 0,
+    "trid": 330
+  },
+  {
+    "id": 66,
+    "lang": "el",
+    "name": "Καμπάνιες",
+    "slug": "kampanies",
+    "slugs": [
+      "arxeiwn-polumeswn",
+      "kampanies"
+    ],
+    "path": "/el/kathgoria/arxeiwn-polumeswn/kampanies",
+    "parent": 65,
+    "trid": 341
+  },
+  {
+    "id": 67,
+    "lang": "el",
+    "name": "Ευρωπαϊκό Δικαστήριο Ανθρωπίνων Δικαιωμάτων: Κανόνας 39",
+    "slug": "eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn-kanonas-39",
+    "slugs": [
+      "h-dikh",
+      "eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn-kanonas-39"
+    ],
+    "path": "/el/kathgoria/h-dikh/eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn-kanonas-39",
+    "parent": 63,
+    "trid": 334
+  },
+  {
+    "id": 68,
+    "lang": "el",
+    "name": "Γερμανία: Ομοσπονδιακό Δικαστήριο Δικαιοσύνης",
+    "slug": "germania-omospondiako-dikasthrio-dikaiosunhs",
+    "slugs": [
+      "h-dikh",
+      "germania-omospondiako-dikasthrio-dikaiosunhs"
+    ],
+    "path": "/el/kathgoria/h-dikh/germania-omospondiako-dikasthrio-dikaiosunhs",
+    "parent": 63,
+    "trid": 336
+  },
+  {
+    "id": 69,
+    "lang": "el",
+    "name": "Ευρωπαϊκό Δικαστήριο Ανθρωπίνων Δικαιωμάτων",
+    "slug": "eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn",
+    "slugs": [
+      "h-dikh",
+      "eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn"
+    ],
+    "path": "/el/kathgoria/h-dikh/eurwpaiko-dikasthrio-anthrwpinwn-dikaiwmatwn",
+    "parent": 63,
+    "trid": 335
+  },
+  {
+    "id": 86,
+    "lang": "de",
+    "name": "Für Kenan",
+    "slug": "fuer-kenan",
+    "slugs": [
+      "nachrichten",
+      "fuer-kenan"
+    ],
+    "path": "/de/category/nachrichten/fuer-kenan",
+    "parent": 88,
+    "trid": 329
+  },
+  {
+    "id": 88,
+    "lang": "de",
+    "name": "Nachrichten",
+    "slug": "nachrichten",
+    "slugs": [
+      "nachrichten"
+    ],
+    "path": "/de/category/nachrichten",
+    "parent": 0,
+    "trid": 337
+  },
+  {
+    "id": 89,
+    "lang": "de",
+    "name": "Interviews",
+    "slug": "interviews-de",
+    "slugs": [
+      "nachrichten",
+      "interviews-de"
+    ],
+    "path": "/de/category/nachrichten/interviews-de",
+    "parent": 88,
+    "trid": 338
+  },
+  {
+    "id": 90,
+    "lang": "de",
+    "name": "Artikel",
+    "slug": "artikel",
+    "slugs": [
+      "nachrichten",
+      "artikel"
+    ],
+    "path": "/de/category/nachrichten/artikel",
+    "parent": 88,
+    "trid": 339
+  },
+  {
+    "id": 91,
+    "lang": "de",
+    "name": "Presseerklärungen",
+    "slug": "presseerklaerungen",
+    "slugs": [
+      "nachrichten",
+      "presseerklaerungen"
+    ],
+    "path": "/de/category/nachrichten/presseerklaerungen",
+    "parent": 88,
+    "trid": 340
+  },
+  {
+    "id": 100,
+    "lang": "de",
+    "name": "Die Gerichtsverfahren",
+    "slug": "die-gerichtsverfahren",
+    "slugs": [
+      "die-gerichtsverfahren"
+    ],
+    "path": "/de/category/die-gerichtsverfahren",
+    "parent": 0,
+    "trid": 331
+  },
+  {
+    "id": 101,
+    "lang": "de",
+    "name": "Zypern: Bezirksgericht Larnaca",
+    "slug": "zypern-bezirksgericht-larnaca",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "zypern-bezirksgericht-larnaca"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/zypern-bezirksgericht-larnaca",
+    "parent": 100,
+    "trid": 332
+  },
+  {
+    "id": 102,
+    "lang": "de",
+    "name": "Zypern: Oberster Gerichtshof",
+    "slug": "zypern-oberster-gerichtshof",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "zypern-oberster-gerichtshof"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/zypern-oberster-gerichtshof",
+    "parent": 100,
+    "trid": 333
+  },
+  {
+    "id": 103,
+    "lang": "de",
+    "name": "Deutschland: Oberlandesgericht Hamburg",
+    "slug": "deutschland-oberlandesgericht-hamburg",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "deutschland-oberlandesgericht-hamburg"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/deutschland-oberlandesgericht-hamburg",
+    "parent": 100,
+    "trid": 336
+  },
+  {
+    "id": 108,
+    "lang": "en",
+    "name": "Events",
+    "slug": "events",
+    "slugs": [
+      "media",
+      "campaigns",
+      "events"
+    ],
+    "path": "/category/media/campaigns/events",
+    "parent": 16,
+    "trid": 785
+  },
+  {
+    "id": 109,
+    "lang": "el",
+    "name": "Εκδηλώσεις",
+    "slug": "ekdiloseis",
+    "slugs": [
+      "arxeiwn-polumeswn",
+      "kampanies",
+      "ekdiloseis"
+    ],
+    "path": "/el/kathgoria/arxeiwn-polumeswn/kampanies/ekdiloseis",
+    "parent": 66,
+    "trid": 785
+  },
+  {
+    "id": 110,
+    "lang": "de",
+    "name": "Veranstaltungen",
+    "slug": "veranstaltungen",
+    "slugs": [
+      "medien",
+      "kampagnen",
+      "veranstaltungen"
+    ],
+    "path": "/de/category/medien/kampagnen/veranstaltungen",
+    "parent": 9002,
+    "trid": 785
+  },
+  {
+    "id": 9001,
+    "lang": "de",
+    "name": "Medien",
+    "slug": "medien",
+    "slugs": [
+      "medien"
+    ],
+    "path": "/de/category/medien",
+    "parent": 0,
+    "trid": 330
+  },
+  {
+    "id": 9002,
+    "lang": "de",
+    "name": "Kampagnen",
+    "slug": "kampagnen",
+    "slugs": [
+      "medien",
+      "kampagnen"
+    ],
+    "path": "/de/category/medien/kampagnen",
+    "parent": 9001,
+    "trid": 341
+  },
+  {
+    "id": 9003,
+    "lang": "de",
+    "name": "Europäischer Gerichtshof für Menschenrechte",
+    "slug": "europaeischer-gerichtshof-fuer-menschenrechte",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "europaeischer-gerichtshof-fuer-menschenrechte"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/europaeischer-gerichtshof-fuer-menschenrechte",
+    "parent": 100,
+    "trid": 335
+  },
+  {
+    "id": 9004,
+    "lang": "de",
+    "name": "EGMR: Regel 39",
+    "slug": "egmr-regel-39",
+    "slugs": [
+      "die-gerichtsverfahren",
+      "egmr-regel-39"
+    ],
+    "path": "/de/category/die-gerichtsverfahren/egmr-regel-39",
+    "parent": 100,
+    "trid": 334
+  }
+]

@@ -1,0 +1,11 @@
+/feed
+  Content-Type: application/rss+xml; charset=utf-8
+
+/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
+
+/el/feed
+  Content-Type: application/rss+xml; charset=utf-8
+
+/de/feed
+  Content-Type: application/rss+xml; charset=utf-8

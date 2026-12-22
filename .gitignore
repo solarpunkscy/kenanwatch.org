@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.export/
+*.wpress
+.env
+.DS_Store
+.wrangler/
+.scratch/
+__pycache__/
+*.py[cod]

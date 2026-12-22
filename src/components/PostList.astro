@@ -1,0 +1,37 @@
+---
+import { formatDate, type Lang } from "../lib/site";
+
+interface Post {
+  data: {
+    title: string;
+    path: string;
+    date: string;
+    featuredImage?: string | null;
+    lang: Lang;
+  };
+}
+
+interface Props {
+  posts: Post[];
+  lang: Lang;
+}
+
+const { posts, lang } = Astro.props;
+---
+<div class="post-list">
+  {posts.map((post) => (
+    <article class="post-card">
+      {post.data.featuredImage ? (
+        <a href={post.data.path}>
+          <img src={post.data.featuredImage} alt="" />
+        </a>
+      ) : (
+        <div></div>
+      )}
+      <div>
+        <p class="meta">{formatDate(post.data.date, lang)}</p>
+        <h2><a href={post.data.path}>{post.data.title}</a></h2>
+      </div>
+    </article>
+  ))}
+</div>

@@ -1,0 +1,94 @@
+---
+import "../styles/global.css";
+import PrimaryNav from "../components/PrimaryNav.astro";
+import { footerCategoryColumns } from "../lib/nav";
+import { LANG_LABEL, sortAlternates, UI, type Alternate, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  path: string;
+  alternates?: Alternate[];
+}
+
+const { lang, title, description, path, alternates = [] } = Astro.props;
+const ui = UI[lang];
+const canonical = new URL(path === "/" ? "/" : path, Astro.site);
+const switcher = sortAlternates(
+  alternates.length ? alternates : [{ lang, path }],
+);
+const footerColumns = footerCategoryColumns(lang);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | {ui.siteTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/wp-content/uploads/2023/09/cropped-Kenan-Logo-Black-Transparent-512p-x-512p.png" />
+    <link rel="alternate" type="application/rss+xml" title={ui.siteTitle} href={ui.feedPath} />
+    {switcher.map((item) => (
+      <link rel="alternate" hreflang={item.lang} href={new URL(item.path === "/" ? "/" : item.path, Astro.site)} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={new URL("/", Astro.site)} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href={ui.homePath}>
+          <img src="/wp-content/uploads/2023/09/Kenan-Logo-Black-Transparent.png" alt="" />
+          <span>
+            <strong>{ui.siteTitle}</strong>
+            <span>{ui.tagline}</span>
+          </span>
+        </a>
+        <PrimaryNav lang={lang} currentPath={path} />
+        <nav class="langs" aria-label={ui.language}>
+          {switcher.map((item) => (
+            <a href={item.path} aria-current={item.lang === lang ? "true" : "false"}>{LANG_LABEL[item.lang]}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-col">
+          <strong>{ui.siteTitle}</strong>
+          <ul>
+            <li><a href={ui.aboutPath}>{ui.about}</a></li>
+            <li><a href={ui.helpPath}>{ui.help}</a></li>
+            <li><a href={ui.feedPath}>{ui.rss}</a></li>
+          </ul>
+        </div>
+        {footerColumns.map((column) => (
+          <div class="footer-col">
+            <strong><a href={column.href}>{column.label}</a></strong>
+            <ul>
+              {column.children?.map((child) => (
+                <li><a href={child.href}>{child.label}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div class="footer-col">
+          <strong>{ui.language}</strong>
+          <ul>
+            {switcher.map((item) => (
+              <li>
+                <a href={item.path} aria-current={item.lang === lang ? "true" : undefined}>
+                  {LANG_LABEL[item.lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

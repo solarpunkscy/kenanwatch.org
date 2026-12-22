@@ -1,0 +1,22 @@
+{
+  "name": "kenanwatch-org",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "python3 scripts/write_category_aliases.py && astro build && python3 scripts/decode_static_paths.py",
+    "preview": "astro preview",
+    "convert": "PYTHONPATH=scripts python3 scripts/convert_wp.py && python3 scripts/write_category_aliases.py && python3 scripts/merge_fills.py",
+    "merge-fills": "python3 scripts/merge_fills.py",
+    "scan-gaps": "python3 scripts/scan_translation_gaps.py",
+    "fill-gaps": "python3 scripts/fill_de_gaps.py",
+    "fill-el-gaps": "python3 scripts/fill_el_gaps.py",
+    "copy-media": "python3 scripts/copy_media.py"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.11",
+    "@astrojs/sitemap": "^3.2.1",
+    "astro": "^5.7.10"
+  }
+}

@@ -1,0 +1,35 @@
+---
+import Base from "../layouts/Base.astro";
+import { NOT_FOUND_ALTERNATES, UI, type Lang } from "../lib/site";
+
+interface Props {
+  lang: Lang;
+  path: string;
+  redirectPrefixedMisses?: boolean;
+}
+
+const { lang, path, redirectPrefixedMisses = false } = Astro.props;
+const ui = UI[lang];
+---
+<Base lang={lang} title={ui.notFoundTitle} path={path} alternates={NOT_FOUND_ALTERNATES}>
+  <article class="post">
+    <h1>{ui.notFoundTitle}</h1>
+    <p>{ui.notFoundBody}</p>
+    <p><a href={ui.homePath}>{ui.home}</a></p>
+  </article>
+  {redirectPrefixedMisses && (
+    <script is:inline>
+      (function () {
+        var path = location.pathname;
+        if (path === "/404" || path === "/404.html") return;
+        if (path === "/el" || path.indexOf("/el/") === 0) {
+          location.replace("/el/404");
+          return;
+        }
+        if (path === "/de" || path.indexOf("/de/") === 0) {
+          location.replace("/de/404");
+        }
+      })();
+    </script>
+  )}
+</Base>

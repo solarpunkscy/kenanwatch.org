@@ -1,0 +1,80 @@
+[
+  {
+    "title": "About",
+    "lang": "en",
+    "translationKey": "about",
+    "slug": "about",
+    "path": "/about",
+    "date": "2023-09-02 12:41:21",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "63",
+    "kind": "page"
+  },
+  {
+    "title": "Το Παρατηρητήριο",
+    "lang": "el",
+    "translationKey": "about",
+    "slug": "to-parathrhthrio",
+    "path": "/el/to-parathrhthrio",
+    "date": "2023-09-02 12:41:21",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "825",
+    "kind": "page"
+  },
+  {
+    "title": "Über uns",
+    "lang": "de",
+    "translationKey": "about",
+    "slug": "ueber-uns",
+    "path": "/de/ueber-uns",
+    "date": "2023-09-02 12:41:21",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "234150",
+    "kind": "page"
+  },
+  {
+    "title": "How you can help",
+    "lang": "en",
+    "translationKey": "help",
+    "slug": "how-to-help",
+    "path": "/how-to-help",
+    "date": "2023-09-23 22:03:12",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "232591",
+    "kind": "page"
+  },
+  {
+    "title": "Πώς μπορείς να βοηθήσεις",
+    "lang": "el",
+    "translationKey": "help",
+    "slug": "pws-mporeis-na-bohthhseis",
+    "path": "/el/pws-mporeis-na-bohthhseis",
+    "date": "2023-09-23 22:03:12",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "232708",
+    "kind": "page"
+  },
+  {
+    "title": "Wie ihr helfen könnt",
+    "lang": "de",
+    "translationKey": "help",
+    "slug": "wie-ihr-helfen-koennt",
+    "path": "/de/wie-ihr-helfen-koennt",
+    "date": "2026-12-21T00:00:00",
+    "categories": [],
+    "featuredImage": null,
+    "author": "Kenan Observatory",
+    "wpId": "new-de-help",
+    "kind": "page"
+  }
+]

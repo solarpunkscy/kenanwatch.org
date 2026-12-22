@@ -1,0 +1,141 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import PostList from "../components/PostList.astro";
+import {
+  allCategories,
+  categoryAlternates,
+  categoryTrailFor,
+  formatDate,
+  sortAlternates,
+  stripPath,
+  UI,
+  type Alternate,
+  type Lang,
+} from "../lib/site";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("posts");
+  const pages = await getCollection("pages");
+  const reserved = new Set(["el", "de"]);
+
+  const postPaths = posts
+    .filter((post) => !reserved.has(stripPath(post.data.path)))
+    .map((post) => ({
+      params: { path: stripPath(post.data.path) },
+      props: { kind: "post" as const, id: post.id },
+    }));
+
+  const pagePaths = pages.map((page) => ({
+    params: { path: stripPath(page.data.path) },
+    props: { kind: "page" as const, id: page.id },
+  }));
+
+  const categoryPaths = allCategories.map((category) => ({
+    params: { path: stripPath(category.path) },
+    props: { kind: "category" as const, id: String(category.id) },
+  }));
+
+  return [...postPaths, ...pagePaths, ...categoryPaths];
+}
+
+const { kind, id } = Astro.props;
+const posts = await getCollection("posts");
+const pages = await getCollection("pages");
+
+function translationsFor(key: string, currentLang: Lang, currentPath: string) {
+  const matches = posts
+    .filter((post) => post.data.translationKey === key)
+    .map((post) => ({ lang: post.data.lang, path: post.data.path }));
+  if (!matches.some((item) => item.lang === currentLang)) {
+    matches.push({ lang: currentLang, path: currentPath });
+  }
+  return sortAlternates(matches);
+}
+
+let lang: Lang = "en";
+let title = "";
+let path = "/";
+let alternates: Alternate[] = [];
+let content: any = null;
+let categoryPosts: typeof posts = [];
+let categoryName = "";
+let date = "";
+let featuredImage: string | null | undefined;
+let categoryTrail: { name: string; path: string }[] = [];
+
+if (kind === "post") {
+  const post = posts.find((entry) => entry.id === id)!;
+  lang = post.data.lang;
+  title = post.data.title;
+  path = post.data.path;
+  date = post.data.date;
+  featuredImage = post.data.featuredImage;
+  categoryTrail = categoryTrailFor(lang, post.data.categories);
+  alternates = translationsFor(post.data.translationKey, lang, path);
+  content = await render(post);
+} else if (kind === "page") {
+  const page = pages.find((entry) => entry.id === id)!;
+  lang = page.data.lang;
+  title = page.data.title;
+  path = page.data.path;
+  const pageMatches = pages
+    .filter((entry) => entry.data.translationKey === page.data.translationKey)
+    .map((entry) => ({ lang: entry.data.lang, path: entry.data.path }));
+  alternates = sortAlternates(pageMatches);
+  content = await render(page);
+} else {
+  const category = allCategories.find((entry) => String(entry.id) === id)!;
+  lang = category.lang;
+  title = category.name;
+  path = category.path;
+  categoryName = category.name;
+  categoryPosts = posts
+    .filter((post) => post.data.lang === lang && category.slugs.every((slug) => post.data.categories.includes(slug)))
+    .sort((a, b) => b.data.date.localeCompare(a.data.date));
+  alternates = categoryAlternates(category);
+}
+
+const ui = UI[lang];
+const Content = content?.Content;
+---
+<Base lang={lang} title={title} path={path} alternates={alternates}>
+  {kind === "category" ? (
+    <section class="archive">
+      <p class="meta">{ui.category}</p>
+      <h1>{categoryName}</h1>
+      <PostList posts={categoryPosts} lang={lang} />
+    </section>
+  ) : (
+    <article class="post">
+      {kind === "post" && (
+        <p class="meta">
+          {formatDate(date, lang)} · {ui.published}
+          {categoryTrail.length > 0 && (
+            <span class="category-trail">
+              {" · "}
+              {categoryTrail.map((item, index) => (
+                <span>
+                  {index > 0 && <span aria-hidden="true"> → </span>}
+                  <a href={item.path}>{item.name}</a>
+                </span>
+              ))}
+            </span>
+          )}
+        </p>
+      )}
+      <h1>{title}</h1>
+      {alternates.length > 1 && (
+        <nav class="switcher" aria-label={ui.language}>
+          {alternates.map((item) => (
+            <a href={item.path}>{item.lang.toUpperCase()}</a>
+          ))}
+        </nav>
+      )}
+      {kind === "page" && featuredImage && <img src={featuredImage} alt="" />}
+      <div class="content">
+        {Content && <Content />}
+      </div>
+    </article>
+  )}
+</Base>
