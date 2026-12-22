@@ -27,32 +27,42 @@ function isCurrent(href: string): boolean {
   >
     {ui.menu}
   </button>
-  <ul id="primary-nav-panel" class="nav-list">
-    {items.map((item) => (
-      <li class:list={["nav-item", { "has-children": !!item.children?.length }]}>
-        <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>{item.label}</a>
-        {item.children?.length ? (
-          <ul class="sub-menu">
-            {item.children.map((child) => (
-              <li>
-                <a href={child.href} aria-current={isCurrent(child.href) ? "page" : undefined}>{child.label}</a>
-              </li>
-            ))}
-          </ul>
-        ) : null}
-      </li>
-    ))}
-  </ul>
+  <div class="nav-panel" id="primary-nav-panel">
+    <ul class="nav-list">
+      {items.map((item) => (
+        <li class:list={["nav-item", { "has-children": !!item.children?.length }]}>
+          <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>{item.label}</a>
+          {item.children?.length ? (
+            <ul class="sub-menu">
+              {item.children.map((child) => (
+                <li>
+                  <a href={child.href} aria-current={isCurrent(child.href) ? "page" : undefined}>{child.label}</a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </li>
+      ))}
+    </ul>
+  </div>
 </nav>
 <script>
   const root = document.querySelector("[data-primary-nav]");
   const toggle = root?.querySelector(".nav-toggle");
   const panel = root?.querySelector("#primary-nav-panel");
+  const mobileNav = window.matchMedia("(max-width: 820px)");
   if (toggle instanceof HTMLButtonElement && panel instanceof HTMLElement) {
+    const syncPanel = () => {
+      const open = toggle.getAttribute("aria-expanded") === "true";
+      panel.inert = mobileNav.matches && !open;
+    };
+    syncPanel();
     toggle.addEventListener("click", () => {
       const open = toggle.getAttribute("aria-expanded") === "true";
       toggle.setAttribute("aria-expanded", open ? "false" : "true");
       root?.classList.toggle("is-open", !open);
+      syncPanel();
     });
+    mobileNav.addEventListener("change", syncPanel);
   }
 </script>

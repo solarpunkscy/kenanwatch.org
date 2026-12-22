@@ -8,13 +8,10 @@ date: "2023-09-04 16:12:43"
 categories:
   - "news"
   - "articles"
-featuredImage: "/wp-content/uploads/2023/09/deafult-featured-image.jpg"
-featuredImageAlt: "A mostly blank white field with a small cropped fragment of a poster along the top edge"
+featuredImage: null
 author: "Kenan Observatory"
 wpId: "318"
 ---
-
-![A mostly blank white field with a small cropped fragment of a poster along the top edge](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
 
 The Kurdish fighter Kenan Ayas, who remains in custody at the Central Prison, is going on an indefinite hunger strike from this morning, pending the decision of the Supreme Court on the appeal regarding his extradition to Germany. The 49-year-old Kurd is being prosecuted on charges of being a member of a terrorist organisation, namely the Kurdistan Workers' Party (PKK). On 19 April, the Larnaca District Court approved his extradition to the German authorities, while the position of his defence remains that there is no evidence against him of any criminal offence. Also, if Kenan Ayas is extradited to Germany, his life and dignity are at risk, as a successive extradition to Turkey is possible.
 

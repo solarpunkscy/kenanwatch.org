@@ -8,13 +8,10 @@ date: "2023-09-04 16:12:43"
 categories:
   - "nachrichten"
   - "artikel"
-featuredImage: "/wp-content/uploads/2023/09/deafult-featured-image.jpg"
-featuredImageAlt: "Eine weitgehend leere weiße Fläche mit einem kleinen angeschnittenen Plakatausschnitt am oberen Rand"
+featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-318"
 ---
-
-![Eine weitgehend leere weiße Fläche mit einem kleinen angeschnittenen Plakatausschnitt am oberen Rand](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
 
 Der kurdische Kämpfer Kenan Ayas, der sich weiterhin im Zentralgefängnis in Haft befindet, tritt ab heute Vormittag in einen unbefristeten Hungerstreik, bis das Oberste Gericht über die Berufung bezüglich seiner Auslieferung an Deutschland entschieden hat. Der 49-jährige Kurde wird wegen der Mitgliedschaft in einer terroristischen Vereinigung, nämlich der Kurdischen Arbeiterpartei (PKK), strafrechtlich verfolgt. Am 19. April genehmigte das Bezirksgericht Larnaca seine Auslieferung an die deutschen Behörden, während die Verteidigung weiterhin den Standpunkt vertritt, dass keine Beweise für eine Straftat gegen ihn vorliegen. Zudem sind im Falle einer Auslieferung von Kenan Ayas an Deutschland sein Leben und seine Würde gefährdet, da eine weitere Auslieferung an die Türkei möglich ist.
 

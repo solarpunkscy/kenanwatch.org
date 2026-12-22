@@ -76,7 +76,7 @@ Every content image uses `![descriptive alt](/wp-content/uploads/...)`: nonempty
   - `src/content/posts/en/2023-12-28-rap-live-solidarity-for-kenan-ayas.md`
   - `src/content/posts/el/2023-12-28-rap-live-allileggyis-gia-kenan-ayias.md`
   - `src/content/posts/de/2023-12-28-rap-live-solidaritaet-mit-kenan-ayas.md`
-- `deafult-featured-image.jpg` keeps that path. Its alt describes the photo in that **Post**’s language.
+- **Posts** that used the **Placeholder Featured Image** `deafult-featured-image.jpg` become photo-less: `featuredImage` is null, `featuredImageAlt` is omitted, and the body **Lead Image** is removed. The unused media files stay under `/wp-content/uploads/`.
 - PDF references become Markdown links with visible text from that **Post**, site-root path: `[…](/wp-content/uploads/2025/08/….pdf)`. The 6 August 2025 press-release group is the current case.
 
 A person writes descriptive alt in that **Post**’s language, looking at the file under `public/wp-content/uploads/`. WordPress media-library alt is an optional hint. Dump captions stay unused. Filename-stem alts are replaced.

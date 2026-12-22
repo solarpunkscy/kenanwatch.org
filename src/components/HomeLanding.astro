@@ -18,8 +18,11 @@ const leadExcerpt = lead?.body ? excerptFromMarkdown(lead.body) : "";
 ---
 <Base lang={lang} title={ui.home} description={ui.tagline} path={ui.homePath} alternates={HOME_ALTERNATES}>
   <section class="home-status">
-    <h1>{ui.siteTitle}</h1>
-    <p>{ui.status}</p>
+    <h1>
+      <span class="visually-hidden">{ui.siteTitle}. </span>
+      {ui.statusLines[0]}
+    </h1>
+    <p>{ui.statusLines[1]}</p>
   </section>
 
   {lead && (

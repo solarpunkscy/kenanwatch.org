@@ -8,13 +8,10 @@ date: "2023-09-04 13:54:45"
 categories:
   - "nachrichten"
   - "artikel"
-featuredImage: "/wp-content/uploads/2023/09/deafult-featured-image.jpg"
-featuredImageAlt: "Eine weitgehend leere weiße Fläche mit einem kleinen angeschnittenen Plakatausschnitt am oberen Rand"
+featuredImage: null
 author: "Kenan Observatory"
 wpId: "fill-de-295"
 ---
-
-![Eine weitgehend leere weiße Fläche mit einem kleinen angeschnittenen Plakatausschnitt am oberen Rand](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
 
 Wie aus einer Erklärung vom Sonntagmorgen hervorgeht, beantragt die AKEL die Aufnahme des Themas „Umgang mit dem Fall Kenan Ayaz“ in die Parlamentsdebatte.
 

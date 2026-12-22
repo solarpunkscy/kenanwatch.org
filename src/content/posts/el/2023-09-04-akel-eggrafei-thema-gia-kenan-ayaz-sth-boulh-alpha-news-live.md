@@ -8,13 +8,10 @@ date: "2023-09-04 13:54:45"
 categories:
   - "nea"
   - "arthra"
-featuredImage: "/wp-content/uploads/2023/09/deafult-featured-image.jpg"
-featuredImageAlt: "Ένα σχεδόν κενό λευκό πεδίο με ένα μικρό κομμένο απόσπασμα αφίσας στο πάνω άκρο"
+featuredImage: null
 author: "Kenan Observatory"
 wpId: "345"
 ---
-
-![Ένα σχεδόν κενό λευκό πεδίο με ένα μικρό κομμένο απόσπασμα αφίσας στο πάνω άκρο](/wp-content/uploads/2023/09/deafult-featured-image.jpg)
 
 Προς συζήτηση στη Βουλή εγγράφει το ΑΚΕΛ το θέμα της διαχείρισης της υπόθεσης Κενάν Αγιάζ, σύμφωνα με ανακοίνωσή του το πρωί της Κυριακής.
 

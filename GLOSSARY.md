@@ -36,6 +36,18 @@ _Avoid_: Previous post, next post (as sequential labels)
 A published article in one language, with one canonical hierarchical URL.
 _Avoid_: Article (as the content type name), entry
 
+**Featured Image**:
+A **Post** photo used as that **Post**'s archive-card image. It may be the same file as the **Lead Image**.
+_Avoid_: Thumbnail, hero
+
+**Lead Image**:
+The first body photo of a **Post** or **Page**.
+_Avoid_: Featured image (when meaning the body photo), hero
+
+**Placeholder Featured Image**:
+A stand-in photo for a **Post** that had no real photo of its own. In this archive that stand-in is a nearly blank field. It is not a **Conversion Artifact**, because it was published on the **Post**.
+_Avoid_: Default featured image, fallback image, Conversion Artifact
+
 **Page**:
 A standing site page such as About or How you can help, not listed in category archives.
 _Avoid_: Static page (redundant here)
